@@ -60,7 +60,7 @@ async function sendMessage({
         content: {
             post: {
                 "zh_cn": {
-                    "title": "🚀 New Rabby Debug Package comes 🌟",
+                    "title": "🚀 New TxCity Debug Package comes 🌟",
                     "content": [
                         [
                             { "tag": "text", "text": `Download URL: ` },

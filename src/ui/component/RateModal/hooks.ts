@@ -138,11 +138,11 @@ export function useTotalBalanceTextForRate() {
     const totalBalanceText = !top10Values.length
       ? '-'
       : ensurePrefix(
-          top10TotalBalance.toLocaleString('en-US', {
-            maximumFractionDigits: 2,
-          }),
-          '$'
-        );
+        top10TotalBalance.toLocaleString('en-US', {
+          maximumFractionDigits: 2,
+        }),
+        '$'
+      );
 
     return {
       accountsTop10Values: top10Values,
@@ -222,19 +222,19 @@ export function useRateModal() {
         ...(!needFeedbackText
           ? [`${starText} (${balanceText}; ${versionText}) `]
           : [
-              `Comment: ${feedbackText}`,
-              `Rate: ${starText} `,
-              `Total Balance: ${balanceText}`,
-              `Client Version: ${versionText}`,
-            ]),
+            `Comment: ${feedbackText}`,
+            `Rate: ${starText} `,
+            `Total Balance: ${balanceText}`,
+            `Client Version: ${versionText}`,
+          ]),
       ]
         .concat(
           appIsDev
             ? [
-                '  ',
-                '(Test Only Below) -----------------------',
-                `UseAgent: ${window.navigator.userAgent}`,
-              ]
+              '  ',
+              '(Test Only Below) -----------------------',
+              `UseAgent: ${window.navigator.userAgent}`,
+            ]
             : []
         )
         .filter(Boolean)
@@ -254,7 +254,7 @@ export function useRateModal() {
           });
           needFeedbackText &&
             ga4.fireEvent('Rate_SubmitAdvice', {
-              event_category: 'Rate Rabby',
+              event_category: 'Rate TxCity',
             });
         }
       } catch (error) {
@@ -273,7 +273,7 @@ export function useRateModal() {
   );
 
   const openAppRateUrl = useCallback(() => {
-    ga4.fireEvent('Rate_JumpWebStore', { event_category: 'Rate Rabby' });
+    ga4.fireEvent('Rate_JumpWebStore', { event_category: 'Rate TxCity' });
     openTrustedExternalWebsiteInTab('chromeStoreReviewsUrl');
   }, [rateModalState.userStar]);
 

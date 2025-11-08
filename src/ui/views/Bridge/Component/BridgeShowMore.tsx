@@ -43,7 +43,7 @@ const PreferMEVGuardSwitch = styled(Switch)`
   height: 12px;
 
   &.ant-switch-checked {
-    background-color: var(--r-blue-default, #7084ff);
+    background-color: var(--r-green-default, #15f5ba);
     .ant-switch-handle {
       left: calc(100% - 10px - 1px);
       top: 1px;
@@ -260,7 +260,7 @@ export const BridgeShowMore = ({
               className={clsx(
                 'flex items-center gap-4 cursor-pointer',
                 isBestQuote &&
-                  'border-[0.5px] border-solid border-rabby-blue-default rounded-[4px] pr-[5px]'
+                'border-[0.5px] border-solid border-rabby-green-default rounded-[4px] pr-[5px]'
               )}
               style={bestQuoteStyle}
               onClick={openQuotesList}
@@ -277,7 +277,7 @@ export const BridgeShowMore = ({
                   alt={sourceName}
                 />
               )}
-              <span className="text-12 text-rabby-blue-default font-medium">
+              <span className="text-12 text-rabby-green-default font-medium">
                 {sourceName}
               </span>
               {!sourceLogo && !sourceName ? (
@@ -317,7 +317,7 @@ export const BridgeShowMore = ({
               'text-12 font-medium',
               isWrapToken
                 ? 'text-r-neutral-foot'
-                : 'text-r-blue-default cursor-pointer'
+                : 'text-r-green-default cursor-pointer'
             )}
             onClick={openFeePopup}
           >
@@ -447,9 +447,9 @@ export const DirectSignGasInfo = ({
   const gasCostUsd =
     ctx?.gasMethod === 'gasAccount'
       ? calcGasAccountUsd(
-          (gasAccountCost?.estimate_tx_cost || 0) +
-            Number(gasAccountCost?.gas_cost || 0)
-        )
+        (gasAccountCost?.estimate_tx_cost || 0) +
+        Number(gasAccountCost?.gas_cost || 0)
+      )
       : gasCostUsdStr;
 
   const showGasContent = !!ctx?.txsCalc?.length && !loading && !noQuote;
@@ -507,8 +507,8 @@ export const DirectSignGasInfo = ({
   const disabledProcess = payGasByGasAccount
     ? !gasAccountCanPay
     : useGasLess
-    ? false
-    : !ctx?.txsCalc?.length ||
+      ? false
+      : !ctx?.txsCalc?.length ||
       !!ctx.checkErrors?.some((e) => e.level === 'forbidden');
 
   // Gasless 切换
@@ -615,7 +615,7 @@ export const DirectSignGasInfo = ({
                 className={clsx(
                   'cursor-pointer',
                   'cursor text-12 font-medium flex items-center gap-4',
-                  disabledProcess ? 'text-r-red-default' : 'text-r-blue-default'
+                  disabledProcess ? 'text-r-red-default' : 'text-r-green-default'
                 )}
                 onClick={() => {
                   setGasModalVisible(true);
@@ -738,7 +738,7 @@ export const RecommendFromToken = ({
             className={clsx(
               'flex items-center gap-6',
               'px-8 py-6 mx-6',
-              'text-r-blue-default',
+              'text-r-green-default',
               'bg-rabby-blue-light1 rounded-[6px]'
             )}
           >

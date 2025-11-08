@@ -12,7 +12,8 @@
   .ant-tabs {
     overflow: visible;
   }
-  .activities_tabs.ant-tabs .ant-tabs-top > .ant-tabs-nav {
+
+  .activities_tabs.ant-tabs .ant-tabs-top>.ant-tabs-nav {
     margin-bottom: 20px;
   }
 
@@ -27,7 +28,7 @@
       height: 36px;
     }
 
-    .ant-tabs-tab + .ant-tabs-tab {
+    .ant-tabs-tab+.ant-tabs-tab {
       margin-left: 0;
     }
 
@@ -39,12 +40,14 @@
 
   .activities_tabs.ant-tabs .ant-tabs-tab {
     background-color: #e5e9ef;
+
     .tab-title {
       color: #707280;
     }
 
     &.ant-tabs-tab-active {
-      background-color: var(--r-blue-default, #7084ff);
+      background-color: var(--r-green-default, #15f5ba);
+
       .tab-title {
         color: white;
       }

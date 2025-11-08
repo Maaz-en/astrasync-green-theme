@@ -26,11 +26,13 @@
     display: flex;
     align-items: center;
     margin: 0 auto 24px;
+
     .icon {
       width: 32px;
       height: 32px;
       margin-right: 12px;
     }
+
     .title {
       font-size: 20px;
       color: var(--r-neutral-title-1);
@@ -62,18 +64,22 @@
     .ant-tabs-nav {
       margin-bottom: 24px;
     }
+
     .ant-tabs-nav::before {
       display: none;
     }
+
     .ant-tabs-nav-list {
       margin: auto;
       background: var(--r-neutral-line);
       border-radius: 8px;
       padding: 4px;
     }
+
     .ant-tabs-ink-bar {
       display: none;
     }
+
     .ant-tabs-tab {
       padding: 7px 34px;
       border-radius: 6px;
@@ -81,10 +87,12 @@
       font-size: 15px;
       transition: all 0.3s ease-in-out;
       margin: 0;
+
       &.ant-tabs-tab-active {
         background: var(--r-neutral-bg-1);
+
         .ant-tabs-tab-btn {
-          color: var(--r-blue-default);
+          color: var(--r-green-default);
         }
       }
     }
@@ -97,31 +105,37 @@
   .ant-table {
     background: var(--r-neutral-bg-2);
   }
+
   .ant-table-cell {
     height: 55px;
     padding: 0 16px;
     background-color: var(--r-neutral-card-1);
     color: var(--r-neutral-title-1);
   }
-  tr > td {
+
+  tr>td {
     border-bottom: 1px solid var(--r-neutral-bg-2);
   }
+
   .ant-table-header {
     border-top-left-radius: 6px;
     border-top-right-radius: 6px;
   }
+
   .ant-table-body {
     border-bottom-left-radius: 6px;
     border-bottom-right-radius: 6px;
   }
+
   &.is-win32 .ant-table-body {
     .chromelike-scrollbar();
   }
+
   .ant-table-thead {
     font-size: 12px;
     line-height: 14px;
     background: var(--r-neutral-card-3);
-    
+
     .ant-table-cell {
       padding: 8px 16px;
       background: var(--r-neutral-card-3);
@@ -151,15 +165,19 @@
       }
     }
   }
+
   .ant-table-tbody {
     background-color: var(--r-neutral-bg-2);
+
     .ant-empty-description {
       color: var(--r-neutral-foot);
     }
   }
-  .ant-table-tbody > tr.ant-table-row:hover > td {
+
+  .ant-table-tbody>tr.ant-table-row:hover>td {
     background-color: var(--r-blue-light-1);
   }
+
   .ant-table-cell-scrollbar {
     box-shadow: none;
   }
@@ -224,6 +242,7 @@
       padding: 0;
       display: flex;
       align-items: center;
+
       .icon {
         margin-right: 12px;
       }
@@ -234,21 +253,26 @@
     &--disabled {
       color: var(--r-neutral-foot);
     }
+
     .label {
       display: flex;
       align-items: center;
     }
+
     .text {
       margin-right: 4px;
     }
+
     .input-group {
       display: flex;
       align-items: center;
       width: auto;
     }
+
     .icon {
       cursor: pointer;
     }
+
     .alias-input {
       margin-right: 8px;
       flex: 1;
@@ -273,6 +297,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
+
       &:last-child {
         margin-right: 0;
       }
@@ -283,7 +308,7 @@
 .AdvancedSettings {
   .group {
     margin-bottom: 40px;
-   
+
     .label {
       color: var(--r-neutral-title-1);
       font-size: 15px;
@@ -371,13 +396,14 @@
   position: relative;
   margin-right: 16px;
   transition: all 0.3s ease-in-out;
+
   &:last-child {
     margin-right: 0;
   }
 
   &--selected {
     background: var(--r-blue-light-1);
-    color: var(--r-blue-default);
+    color: var(--r-green-default);
   }
 
   &--on-chain::before {
@@ -398,35 +424,42 @@
   line-height: 20px;
   border-radius: 90px;
   background-color: var(--r-neutral-line);
+
   .icon {
     position: absolute;
     top: 6px;
     left: 5px;
   }
+
   .icon-loading {
     position: absolute;
     left: 1px;
     top: 2px;
 
     path {
-      stroke: var(--r-blue-default, #7084ff);
+      stroke: var(--r-green-default, #15f5ba);
     }
   }
+
   &.ant-switch-checked {
-    background-color: var(--r-blue-default, #7084ff);
+    background-color: var(--r-green-default, #15f5ba);
+
     .ant-switch-handle {
       left: calc(100% - 22px);
+
       &::before {
         border-color: rgba(134, 151, 255, 0.2);
         box-shadow: 0px 1px 2px rgba(29, 40, 109, 0.1);
       }
     }
   }
+
   .ant-switch-handle {
     width: 24px;
     height: 24px;
     top: -2px;
     left: -2px;
+
     &::before {
       border-radius: 50%;
       border: 1px solid #D9DEE5;
@@ -436,7 +469,7 @@
 }
 
 .hd-manager-switch-modal {
-  width: 520px!important;
+  width: 520px !important;
 
   .ant-modal-confirm-body .ant-modal-confirm-content {
     color: var(--r-neutral-title-1);
@@ -447,4 +480,3 @@
     line-height: 24px;
   }
 }
-  

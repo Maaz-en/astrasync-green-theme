@@ -112,7 +112,7 @@ export function GasLessNotEnough({
             cursor: 'pointer',
             padding: '7px 8px',
             borderRadius: 6,
-            background: 'var(--r-blue-default, #7084FF)',
+            background: 'var(--r-green-default, #15f5ba)',
             boxShadow: '0px 1px 4px 0px rgba(65, 89, 188, 0.33)',
           }}
           className="text-r-neutral-title2"
@@ -236,15 +236,15 @@ function FreeGasReady({
       className={clsx(
         'gas-ready security-level-tip text-transparent',
         directSubmit
-          ? 'mt-8 bg-r-blue-light-1 border border-solid border-rabby-blue-default h-[40px]'
+          ? 'mt-8 bg-r-blue-light1 border border-solid border-rabby-green-default h-[40px]'
           : 'bg-transparent py-0 pt-[18px] h-[46px]'
       )}
       style={
         freeGasText || directSubmit
           ? {}
           : {
-              backgroundImage: `url(${GasLessBg})`,
-            }
+            backgroundImage: `url(${GasLessBg})`,
+          }
       }
     >
       {logo ? (
@@ -255,7 +255,7 @@ function FreeGasReady({
       <span
         className="flex-1"
         style={{
-          color: color || 'var(--r-blue-default, #7084FF)',
+          color: color || 'var(--r-green-default, #15f5ba)',
           fontSize: '13px',
           fontWeight: '500',
         }}
@@ -283,7 +283,7 @@ export function GasLessActivityToSign({
 
   const themeColor = gasLessConfig
     ? (isDarkTheme ? gasLessConfig?.dark_color : gasLessConfig?.theme_color) ||
-      'var(--r-blue-default, #7084FF)'
+    'var(--r-green-default, #15f5ba)'
     : undefined;
 
   return (
@@ -315,8 +315,8 @@ export function GasLessActivityToSign({
             directSubmit
               ? 'mt-8 rounded-[8px] border border-solid bg-r-red-light border-rabby-red-default'
               : themeColor
-              ? 'bg-transparent text-transparent'
-              : 'bg-r-neutral-card2 text-r-neutral-card2'
+                ? 'bg-transparent text-transparent'
+                : 'bg-r-neutral-card2 text-r-neutral-card2'
           )}
         >
           {gasLessConfig?.logo ? (
@@ -365,11 +365,11 @@ export function GasLessActivityToSign({
 export const GasLessAnimatedWrapper = styled.div`
   &.gasLess,
   .gasLess {
-    background-color: var(--r-blue-disable);
+    background-color: var(--rb-green-disable);
     background-image: url(${LogoImage}),
       linear-gradient(
-        var(--r-blue-default, #7084ff),
-        var(--r-blue-default, #7084ff)
+        var(--r-green-default, #15f5ba),
+        var(--r-green-default, #15f5ba)
       );
     background-repeat: no-repeat;
     background-size: 10%, 200%;
@@ -459,7 +459,7 @@ export function GasAccountTips({
     if (
       gasAccountCost?.err_msg &&
       gasAccountCost?.err_msg?.toLowerCase() !==
-        GAS_ACCOUNT_INSUFFICIENT_TIP?.toLowerCase()
+      GAS_ACCOUNT_INSUFFICIENT_TIP?.toLowerCase()
     ) {
       return {
         tip: gasAccountCost.err_msg,

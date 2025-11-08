@@ -51,8 +51,8 @@ export const AddressItem = ({
         'bg-r-neutral-card2',
         disabled
           ? 'cursor-not-allowed opacity-70'
-          : 'hover:border-rabby-blue-default hover:bg-r-blue-light1 cursor-pointer',
-        checked && 'border-rabby-blue-default bg-r-blue-light1'
+          : 'hover:border-rabby-green-default hover:bg-r-blue-light1 cursor-pointer',
+        checked && 'border-rabby-green-default bg-r-blue-light1'
       )}
       onClick={() => {
         if (disabled) {
@@ -96,7 +96,7 @@ export const AddressItem = ({
             {t('page.signTx.safeAdminSigned')}
           </span>
         ) : checked ? (
-          <div className="text-r-blue-default">
+          <div className="text-r-green-default">
             <RcIconChecked />
           </div>
         ) : (

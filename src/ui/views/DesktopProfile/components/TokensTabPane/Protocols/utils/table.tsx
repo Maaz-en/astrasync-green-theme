@@ -53,7 +53,7 @@ export function getTokens(
                 'text-r-neutral-title1 text-14 whitespace-nowrap overflow-ellipsis overflow-hidden',
                 'no-underline',
                 !!token?.id && !!token?.chain
-                  ? 'cursor-pointer hover:text-r-blue-default hover:underline '
+                  ? 'cursor-pointer hover:text-r-green-default hover:underline '
                   : ''
               )}
             />
@@ -111,7 +111,7 @@ export function TokensAmount({
                   'text-r-neutral-title1 text-14 whitespace-nowrap overflow-ellipsis overflow-hidden',
                   'no-underline',
                   !!v?.id && !!v?.chain
-                    ? 'cursor-pointer hover:text-r-blue-default hover:underline '
+                    ? 'cursor-pointer hover:text-r-green-default hover:underline '
                     : ''
                 )}
               />{' '}

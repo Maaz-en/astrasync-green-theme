@@ -16,6 +16,7 @@ body {
 
 [lang='zh-CN'],
 [lang='zh-HK'] {
+
   html&,
   html& body {
     font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto,
@@ -24,6 +25,7 @@ body {
 }
 
 [lang='ja'] {
+
   html&,
   html& body {
     font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto,
@@ -60,7 +62,7 @@ button:focus {
 
 .create-new-header {
   position: relative;
-  background: var(--r-blue-default, #7084ff);
+  background: var(--r-green-default, #15f5ba);
   padding: 32px 20px;
 
   .unlock-logo {
@@ -77,6 +79,7 @@ button:focus {
       left: 50%;
       transform: translateX(-50%);
     }
+
     .rabby-container {
       padding: 16px 20px 32px;
       height: 100%;
@@ -84,15 +87,18 @@ button:focus {
       overflow: hidden;
     }
   }
+
   .icon-back {
     margin-bottom: 40px;
     cursor: pointer;
   }
+
   .rabby-logo {
     width: 120px;
     margin-left: 12px;
     opacity: 0.6;
   }
+
   .mask {
     position: absolute;
     user-select: none;
@@ -113,10 +119,11 @@ button:focus {
       background-color: #fff;
       bottom: 0 !important;
 
-      & > div {
+      &>div {
         width: 400px !important;
         margin: 0 auto;
         border-top: 0;
+
         .ant-btn {
           height: 42px !important;
         }
@@ -158,6 +165,7 @@ button:focus {
   @media (min-width: 600px) {
     top: calc(50% + 24px - 100px) !important;
   }
+
   .ledger-banner {
     position: absolute;
     bottom: -230px;
@@ -179,10 +187,12 @@ button:focus {
 .import-watchmode {
   min-height: 100%;
   background-color: #f5f6fa;
+
   .tags {
     margin: -4px 0 16px;
     padding: 0 20px;
     display: flex;
+
     li {
       padding: 5px 10px;
       border: 1px solid @color-border;
@@ -192,9 +202,11 @@ button:focus {
       color: #707880;
     }
   }
+
   .ant-form-item {
     margin-bottom: 16px;
   }
+
   &__button {
     display: flex;
     justify-content: center;
@@ -206,12 +218,14 @@ button:focus {
     border-radius: 6px;
     cursor: pointer;
     user-select: none;
+
     .icon {
       width: 14px;
       height: 14px;
       margin-right: 8px;
     }
   }
+
   .ens-search {
     position: absolute;
     padding: 4px;
@@ -223,6 +237,7 @@ button:focus {
     margin-left: -180px;
     cursor: pointer;
     user-select: none;
+
     &__inner {
       background-color: var(--r-blue-light-1, #eef1ff);
       border-radius: 4px;
@@ -236,13 +251,16 @@ button:focus {
       color: var(--r-neutral-title-1, #192945);
     }
   }
+
   .icon-checked {
     width: 24px;
     height: 24px;
   }
+
   .ant-input-affix-wrapper {
     line-height: 1;
     border-radius: 6px;
+
     .ant-input {
       border-radius: 0;
     }
@@ -254,9 +272,11 @@ button:focus {
     background-color: #fff;
     height: 365px;
   }
+
   .ant-drawer-body {
     padding-top: 32px;
   }
+
   .guide {
     color: var(--r-neutral-title-1, #192945);
     font-weight: 500;
@@ -266,6 +286,7 @@ button:focus {
     width: 239px;
     margin: 0 auto 24px;
   }
+
   .symbol {
     display: flex;
     justify-content: center;
@@ -274,21 +295,25 @@ button:focus {
     line-height: 15px;
     color: #3b99fd;
     margin-bottom: 16px;
+
     .icon {
       width: 15px;
       height: 15px;
       margin-right: 6px;
     }
   }
+
   .qrcode {
     padding: 10px;
     border: 1px solid @color-border;
     border-radius: 12px;
     margin: 0 auto;
     width: 200px;
+
     canvas {
       margin: 0;
     }
+
     video {
       margin: 0;
       object-fit: cover;
@@ -296,6 +321,7 @@ button:focus {
       background-color: @color-comment-2;
     }
   }
+
   .icon-arrow-down {
     width: 28px;
     height: 28px;
@@ -307,6 +333,7 @@ button:focus {
   border-color: transparent;
   border-width: 1px;
   transition: border 0.2s;
+
   &:hover {
     border-color: #b0bdff;
   }
@@ -321,6 +348,7 @@ button:focus {
 .refresh-toast {
   color: #fff;
   font-size: 12px;
+
   .anticon-info-circle {
     display: none;
   }
@@ -345,6 +373,7 @@ button:focus {
   html.page-notification {
     background: var(--r-neutral-bg-3, #f7fafc);
     overflow: hidden;
+
     body {
       max-width: 400px;
       margin: 0 auto;
@@ -366,15 +395,17 @@ button:focus {
 
 .rabby-btn-ghost.ant-btn-primary.ant-btn-background-ghost:hover {
   // background: #f3f5fe !important;
-  background: var(--r-blue-light-2, #eef1ff) !important;
-  color: var(--r-blue-default, #7084ff);
+  background: var(--rb-green-light-2, #58c66966) !important;
+  color: var(--r-green-default, #15f5ba);
   box-shadow: none;
+
   &::before {
     opacity: 0;
   }
 }
+
 .rabby-btn-ghost.ant-btn-primary.ant-btn-background-ghost:disabled {
-  color: var(--r-blue-default, #7084ff) !important;
+  color: var(--r-green-default, #15f5ba) !important;
 }
 
 .input-password-popup {
@@ -397,11 +428,13 @@ button:focus {
   &2 {
     .ant-input-darkmode2();
   }
+
   &-withborder {
     .ant-input-darkmode-withborder();
   }
 
   &.rabby-input-pure-bg {
+
     .ant-input,
     .ant-input-affix-wrapper {
       background-color: var(--r-neutral-card-1, #fff) !important;
@@ -409,6 +442,7 @@ button:focus {
   }
 
   .ant-form-item-has-error .ant-input {
+
     &,
     &:hover {
       background-color: var(--r-neutral-card-1, #fff) !important;
@@ -416,6 +450,7 @@ button:focus {
     }
   }
 }
+
 .text-gradient {
   background: linear-gradient(132.94deg, #2abb7f 5.01%, #fe6949 95.5%);
   -webkit-background-clip: text;
@@ -429,22 +464,28 @@ button:focus {
   border-radius: 16px;
   overflow: hidden;
   padding-bottom: 0;
+
   .ant-modal-confirm-title {
     font-size: 16px;
   }
+
   .ant-modal-confirm-content {
     padding: 0;
   }
+
   .ant-modal-confirm-content,
   .ant-modal-content {
     background: var(--r-neutral-bg-1);
   }
+
   .ant-modal-content {
     box-shadow: none;
   }
+
   .ant-modal-body {
     padding: 20px;
   }
+
   .ant-modal-confirm-content {
     margin-bottom: 0 !important;
   }
@@ -460,9 +501,11 @@ button:focus {
   ::-webkit-scrollbar {
     display: none;
   }
+
   .ant-modal-content {
     border: none;
   }
+
   .ant-modal-body {
     // position: relative;
     // overflow: hidden;

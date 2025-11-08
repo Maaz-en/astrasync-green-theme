@@ -397,9 +397,8 @@ export const PerpsDepositAmountPopup: React.FC<PerpsDepositAmountPopupProps> = (
         </div>
         <div className="px-16">
           <div
-            className={`flex flex-col bg-r-neutral-card1 rounded-[8px] ${
-              type === 'withdraw' ? 'h-[140px]' : 'h-[140px]'
-            }`}
+            className={`flex flex-col bg-r-neutral-card1 rounded-[8px] ${type === 'withdraw' ? 'h-[140px]' : 'h-[140px]'
+              }`}
           >
             <div className="h-[140px] flex items-center justify-center flex-col">
               <input
@@ -437,7 +436,7 @@ export const PerpsDepositAmountPopup: React.FC<PerpsDepositAmountPopupProps> = (
                     ),
                   })}
                   <div
-                    className="text-r-blue-default bg-r-blue-light1 rounded-[4px] px-6 py-2 cursor-pointer"
+                    className="text-r-green-default bg-r-blue-light1 rounded-[4px] px-6 py-2 cursor-pointer"
                     onClick={() => {
                       setUsdValue(
                         new BigNumber(availableBalance)
@@ -458,7 +457,7 @@ export const PerpsDepositAmountPopup: React.FC<PerpsDepositAmountPopupProps> = (
                     ),
                   })}
                   <div
-                    className="text-r-blue-default bg-r-blue-light1 rounded-[4px] px-6 py-2 cursor-pointer"
+                    className="text-r-green-default bg-r-blue-light1 rounded-[4px] px-6 py-2 cursor-pointer"
                     onClick={handleMax}
                   >
                     Max
@@ -476,11 +475,10 @@ export const PerpsDepositAmountPopup: React.FC<PerpsDepositAmountPopupProps> = (
                 setTokenVisible(true);
               }
             }}
-            className={`mt-12 bg-r-neutral-card1 rounded-[8px] w-full flex items-center justify-between text-13 text-r-neutral-body px-16 h-[48px] border border-transparent ${
-              type === 'withdraw'
-                ? ''
-                : 'hover:bg-r-blue-light1 hover:border-rabby-blue-default cursor-pointer'
-            }`}
+            className={`mt-12 bg-r-neutral-card1 rounded-[8px] w-full flex items-center justify-between text-13 text-r-neutral-body px-16 h-[48px] border border-transparent ${type === 'withdraw'
+              ? ''
+              : 'hover:bg-r-blue-light1 hover:border-rabby-green-default cursor-pointer'
+              }`}
           >
             <div className="text-r-neutral-title-1 font-medium text-13">
               {type === 'deposit'

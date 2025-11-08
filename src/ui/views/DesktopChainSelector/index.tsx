@@ -73,7 +73,7 @@ export const DesktopChainSelector: React.FC<Props> = ({
             className={clsx(
               'flex items-center gap-[4px] cursor-pointer',
               'text-[13px] leading-[16px] text-rb-neutral-secondary',
-              'hover:text-r-blue-default'
+              'hover:text-r-green-default'
             )}
           >
             {t('component.DesktopChainSelector.allChains')}

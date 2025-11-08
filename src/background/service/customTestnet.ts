@@ -147,7 +147,7 @@ class CustomTestnetService {
     Object.values(this.store.customTestnet).forEach((chain) => {
       const config =
         rpcStorage.customRPC[chain.enum] &&
-        rpcStorage.customRPC[chain.enum]?.enable
+          rpcStorage.customRPC[chain.enum]?.enable
           ? { ...chain, rpcUrl: rpcStorage.customRPC[chain.enum].url }
           : chain;
       const client = createClientByChain(config);
@@ -185,7 +185,7 @@ class CustomTestnetService {
         return {
           error: {
             key: 'id',
-            message: 'Chain already integrated by Rabby Wallet',
+            message: 'Chain already integrated by TxCity Wallet',
             status: 'alreadySupported',
           },
         };
@@ -933,10 +933,10 @@ class CustomTestnetService {
     tokenId: string | bigint;
   }): Promise<
     | {
-        name?: string;
-        image?: string;
-        description?: string;
-      }
+      name?: string;
+      image?: string;
+      description?: string;
+    }
     | undefined
   > => {
     const client = this.getClient(chainId);
@@ -979,11 +979,11 @@ class CustomTestnetService {
     tokenId: string | bigint;
   }): Promise<
     | {
-        name?: string;
-        image?: string;
-        description?: string;
-        decimals?: number;
-      }
+      name?: string;
+      image?: string;
+      description?: string;
+      decimals?: number;
+    }
     | undefined
   > => {
     const client = this.getClient(chainId);

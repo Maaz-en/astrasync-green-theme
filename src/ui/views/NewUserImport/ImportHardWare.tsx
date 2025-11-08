@@ -33,7 +33,7 @@ export const NewUserImportHardware = () => {
       <Trans i18nKey="page.newUserImport.importBitBox02.tip1" t={t}>
         1. Install the
         <a
-          className="ml-2 underline text-r-blue-default"
+          className="ml-2 underline text-r-green-default"
           href="https://bitbox.swiss/download/#bridge"
           target="_blank"
           rel="noreferrer"

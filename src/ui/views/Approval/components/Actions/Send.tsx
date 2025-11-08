@@ -17,7 +17,7 @@ import ViewMore from './components/ViewMore';
 import { SecurityListItem } from './components/SecurityListItem';
 import { SubCol, SubRow, SubTable } from './components/SubTable';
 import { ALIAS_ADDRESS } from '@/constant';
-import RabbyChainLogo from '@/ui/assets/rabby-chain-logo.png';
+import RabbyChainLogo from '@/ui/assets/tx-city-logo.jpeg';
 import { Chain } from '@/types/chain';
 
 const Wrapper = styled.div`

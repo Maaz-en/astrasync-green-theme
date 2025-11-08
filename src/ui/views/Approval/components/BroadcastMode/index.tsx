@@ -108,10 +108,10 @@ const Wrapper = styled(Card)`
           cursor: pointer;
 
           &:hover {
-            border-color: var(--r-blue-default, #7084ff);
+            border-color: var(--r-green-default, #15f5ba);
           }
           &.is-selected {
-            border-color: var(--r-blue-default, #7084ff);
+            border-color: var(--r-green-default, #15f5ba);
             background: var(--r-blue-light-1, #eef1ff);
           }
         }
@@ -134,11 +134,11 @@ const OptionList = styled.div`
     }
 
     &.is-selected {
-      border: 1px solid var(--r-blue-default, #7084ff);
+      border: 1px solid var(--r-green-default, #15f5ba);
       background: var(--r-blue-light-1, #eef1ff);
     }
     &:not(.is-disabled):hover {
-      border: 1px solid var(--r-blue-default, #7084ff);
+      border: 1px solid var(--r-green-default, #15f5ba);
     }
 
     &.is-disabled {
@@ -266,19 +266,19 @@ export const BroadcastMode = ({
     disabled?: boolean;
     tips?: string;
   }[] = [
-    {
-      title: t('page.signTx.BroadcastMode.instant.title'),
-      desc: t('page.signTx.BroadcastMode.instant.desc'),
-      value: 'default',
-    },
-    {
-      title: t('page.signTx.BroadcastMode.mev.title'),
-      desc: t('page.signTx.BroadcastMode.mev.desc'),
-      value: 'mev',
-      disabled: disabledMap.mev.disabled,
-      tips: disabledMap.mev.tips,
-    },
-  ];
+      {
+        title: t('page.signTx.BroadcastMode.instant.title'),
+        desc: t('page.signTx.BroadcastMode.instant.desc'),
+        value: 'default',
+      },
+      {
+        title: t('page.signTx.BroadcastMode.mev.title'),
+        desc: t('page.signTx.BroadcastMode.mev.desc'),
+        value: 'mev',
+        disabled: disabledMap.mev.disabled,
+        tips: disabledMap.mev.tips,
+      },
+    ];
 
   const deadlineOptions = [
     {
@@ -339,7 +339,7 @@ export const BroadcastMode = ({
                             className={clsx(
                               'deadline-option',
                               item.value === value.lowGasDeadline &&
-                                'is-selected'
+                              'is-selected'
                             )}
                             onClick={(e) => {
                               e.stopPropagation();

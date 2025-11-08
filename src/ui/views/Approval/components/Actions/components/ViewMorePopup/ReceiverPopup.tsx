@@ -6,7 +6,7 @@ import { Table, Col, Row } from '../Table';
 import * as Values from '../Values';
 import LogoWithText from '../LogoWithText';
 import { ellipsisTokenSymbol, getTokenSymbol } from '@/ui/utils/token';
-import RabbyChainLogo from '@/ui/assets/rabby-chain-logo.png';
+import RabbyChainLogo from '@/ui/assets/tx-city-logo.jpeg';
 import { ALIAS_ADDRESS } from '@/constant';
 
 export interface ReceiverData {
@@ -108,22 +108,22 @@ export const ReceiverPopup: React.FC<Props> = ({ data }) => {
               {((data.contract && !contractOnCurrentChain) ||
                 data.name ||
                 contractOnCurrentChain?.multisig) && (
-                <ul className="desc-list">
-                  {contractOnCurrentChain &&
-                    contractOnCurrentChain.multisig && (
-                      <li>MultiSig: {contractOnCurrentChain.multisig.name}</li>
+                  <ul className="desc-list">
+                    {contractOnCurrentChain &&
+                      contractOnCurrentChain.multisig && (
+                        <li>MultiSig: {contractOnCurrentChain.multisig.name}</li>
+                      )}
+                    {data.contract && !contractOnCurrentChain && (
+                      <li>{t('page.signTx.send.notOnThisChain')}</li>
                     )}
-                  {data.contract && !contractOnCurrentChain && (
-                    <li>{t('page.signTx.send.notOnThisChain')}</li>
-                  )}
-                  {data.name && !isLabelAddress && (
-                    <li>
-                      {data.name.replace(/^Token: /, 'Token ') +
-                        ' contract address'}
-                    </li>
-                  )}
-                </ul>
-              )}
+                    {data.name && !isLabelAddress && (
+                      <li>
+                        {data.name.replace(/^Token: /, 'Token ') +
+                          ' contract address'}
+                      </li>
+                    )}
+                  </ul>
+                )}
             </div>
           </Row>
         </Col>

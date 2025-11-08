@@ -1,10 +1,10 @@
 {
   "appName": {
-    "message": "Rabby Wallet",
+    "message": "TxCity Wallet",
     "description": "The name of the application"
   },
   "appDescription": {
-    "message": "Your go-to wallet for Ethereum and EVM",
+    "message": "Wallet for your Agents",
     "description": "The description of the application"
   }
 }

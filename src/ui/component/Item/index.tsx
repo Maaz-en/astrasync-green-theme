@@ -43,7 +43,7 @@ const ItemWrapper = styled.div<{
       ? css`
           &:hover {
             background-color: ${p.hoverBgColor};
-            border-color: var(--r-blue-default, #7084ff);
+            border-color: var(--r-green-default, #15f5ba);
           }
         `
       : ''}
@@ -84,7 +84,7 @@ export const Item = (props: PropsWithChildren<ItemProps>) => {
     px = 16,
     py = 15,
     bgColor = 'var(--r-neutral-card-1, #fff)',
-    hoverBgColor = 'var(--r-blue-light-2, #eef1ff)',
+    hoverBgColor = 'var(--rb-green-light-2, #58c66966) ',
     className = '',
     leftIconClassName = '',
     rightIconClassName = '',
@@ -124,7 +124,7 @@ export const Item = (props: PropsWithChildren<ItemProps>) => {
 const BlueHeaderWrapper = styled.div<{ fixed?: boolean }>`
   position: relative;
   height: 56px;
-  background: var(--r-blue-default, #7084ff);
+  background: var(--r-green-default, #15f5ba);
   display: flex;
   justify-content: center;
   align-items: center;

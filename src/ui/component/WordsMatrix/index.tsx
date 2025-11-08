@@ -28,7 +28,7 @@ const CloseIcon = styled.img.attrs({
 `;
 
 const FocusingBox = styled.div`
-  border: 1px solid var(--r-blue-default, #7084ff);
+  border: 1px solid var(--r-green-default, #15f5ba);
   border-radius: 6px;
 `;
 

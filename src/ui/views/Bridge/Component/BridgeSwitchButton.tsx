@@ -27,7 +27,7 @@ export const BridgeSwitchBtn = ({
         'w-[32px] h-[32px] rounded-[900px]',
         'bg-r-neutral-bg-1 text-rabby-neutral-foot',
         'border-[0.5px] border-solid border-rabby-neutral-line',
-        'hover:border-rabby-blue-default hover:bg-rabby-blue-light1 hover:text-rabby-blue-default',
+        'hover:border-rabby-green-default hover:bg-rabby-blue-light1 hover:text-rabby-green-default',
         className
       )}
       {...others}
@@ -39,7 +39,7 @@ export const BridgeSwitchBtn = ({
           animationDuration: '0.5s!important',
         }}
         className={clsx(
-          'text-r-blue-default',
+          'text-r-green-default',
           'absolute w-[32px] h-[32px] left-0 top-0 transition-opacity ',
           loading ? 'opacity-100 loading-spin' : 'opacity-0'
         )}

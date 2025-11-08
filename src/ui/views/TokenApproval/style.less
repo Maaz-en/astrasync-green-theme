@@ -4,9 +4,11 @@
   .page();
   padding: 0 16px;
   position: relative;
+
   .chain-tag-selector {
     margin-bottom: -10px;
   }
+
   .card-risk-amount {
     padding: 14px;
     border-radius: 6px;
@@ -23,11 +25,13 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
+
       img {
         width: 12px;
         display: inline-block;
       }
     }
+
     &-content {
       text-align: center;
       font-weight: 500;
@@ -37,13 +41,16 @@
       .ellipsis();
     }
   }
+
   &-list {
     border-radius: 6px;
     background-color: #fff;
+
     &-header {
       display: flex;
       justify-content: space-between;
     }
+
     .column-title {
       padding: 12px;
       font-size: 12px;
@@ -58,23 +65,27 @@
       display: flex;
       align-items: center;
       gap: 8px;
+
       .placeholder {
         font-size: 13px;
         line-height: 15px;
         color: #707880;
         opacity: 0.4;
       }
+
       &:hover {
-        border: 1px solid var(--r-blue-default, #7084ff);
+        border: 1px solid var(--r-green-default, #15f5ba);
         box-sizing: border-box;
         border-radius: 6px;
       }
     }
   }
+
   &-body {
     height: 336px;
     overflow: auto;
   }
+
   &-item {
     display: flex;
     align-items: center;
@@ -84,10 +95,12 @@
     gap: 8px;
     overflow: hidden;
     cursor: pointer;
+
     &:hover {
       background: var(--r-blue-light-1, #eef1ff);
-      border: 1px solid var(--r-blue-default, #7084ff);
+      border: 1px solid var(--r-green-default, #15f5ba);
     }
+
     &-icon {
       width: 24px;
       height: 24px;
@@ -95,6 +108,7 @@
       border-radius: 50%;
       flex-shrink: 0;
     }
+
     &-risk,
     &-title {
       font-weight: 500;
@@ -103,32 +117,40 @@
       color: @color-title;
       .ellipsis();
     }
+
     &-title {
       max-width: 200px;
       margin-bottom: 2px;
     }
+
     &-desc {
       font-size: 12px;
       line-height: 14px;
       color: #707880;
       .ellipsis();
     }
+
     &-risk {
       margin-left: auto;
     }
+
     &-arrow {
       flex-shrink: 0;
+
       path {
         fill: #707880;
       }
     }
   }
+
   &-card {
     border: 1px solid @color-border;
     border-radius: 6px;
+
     &:not(:last-child) {
       margin-bottom: 20px;
     }
+
     &-header {
       background-color: @color-border;
       padding: 12px;
@@ -137,12 +159,14 @@
       gap: 12px;
       align-items: center;
     }
+
     &-icon {
       width: 32px;
       height: 32px;
       object-fit: cover;
       border-radius: 50%;
     }
+
     &-title {
       font-weight: 500;
       font-size: 15px;
@@ -152,6 +176,7 @@
       .ellipsis();
       max-width: 300px;
     }
+
     &-desc {
       font-size: 14px;
       line-height: 16px;
@@ -159,11 +184,13 @@
       color: @color-comment-1;
       .ellipsis();
     }
+
     &-body {
       background-color: #fff;
       border-radius: 6px;
     }
   }
+
   &-tag {
     background: @color-border;
     border-radius: 2px;
@@ -172,11 +199,13 @@
     color: @color-comment-1;
     padding: 2px 4px;
   }
+
   &-project {
     &-list {
       &-header {
         display: flex;
         justify-content: space-between;
+
         .column-title {
           padding: 12px;
           font-size: 12px;
@@ -185,6 +214,7 @@
         }
       }
     }
+
     &-item {
       display: flex;
       align-items: center;
@@ -194,17 +224,21 @@
       gap: 8px;
       overflow: hidden;
       min-height: 53px;
+
       &:hover {
         background: var(--r-blue-light-1, #eef1ff);
-        border: 1px solid var(--r-blue-default, #7084ff);
+        border: 1px solid var(--r-green-default, #15f5ba);
+
         .token-approval-project-item-risk-amount,
         .token-approval-project-item-risk-usd {
           display: none;
         }
+
         .token-approval-project-item-right .ant-btn {
           display: block;
         }
       }
+
       &-icon {
         width: 24px;
         height: 24px;
@@ -212,6 +246,7 @@
         border-radius: 2px;
         flex-shrink: 0;
       }
+
       &-title {
         font-weight: 500;
         font-size: 13px;
@@ -221,12 +256,14 @@
         max-width: 200px;
         margin-bottom: 2px;
       }
+
       &-desc {
         font-size: 12px;
         line-height: 14px;
         color: #707880;
         .ellipsis();
       }
+
       &-risk-usd {
         font-weight: 500;
         font-size: 13px;
@@ -236,6 +273,7 @@
         margin-bottom: 2px;
         .ellipsis();
       }
+
       &-risk-amount {
         font-size: 12px;
         line-height: 14px;
@@ -243,11 +281,13 @@
         text-align: right;
         .ellipsis();
       }
+
       &-right {
         margin-left: auto;
         display: flex;
         flex-direction: column;
         justify-content: center;
+
         .ant-btn {
           display: none;
           background-color: rgba(236, 81, 81, 0.1) !important;
@@ -259,6 +299,7 @@
           line-height: 14px;
           font-weight: normal;
           box-shadow: none !important;
+
           &::before {
             display: none !important;
           }
@@ -270,6 +311,7 @@
   &-popup-search {
     .ant-drawer-body {
       padding-top: 0;
+
       header {
         position: sticky;
         top: 0;
@@ -279,36 +321,44 @@
         z-index: 1;
       }
     }
+
     .ant-input-affix-wrapper::before {
       height: 16px;
     }
+
     .ant-input-affix-wrapper-focused {
-      border-color: var(--r-blue-default, #7084ff) !important;
+      border-color: var(--r-green-default, #15f5ba) !important;
       background-color: var(--r-blue-light-1, #eef1ff) !important;
     }
+
     .ant-input-affix-wrapper-lg {
       padding: 12px;
       border-radius: 6px;
       border: 1px solid @color-border;
       background-color: @color-bg;
       transition: border-color 0.3s;
+
       .ant-input {
         border-radius: 0;
         background-color: transparent;
       }
+
       &:hover,
       &.active {
-        border-color: var(--r-blue-default, #7084ff);
+        border-color: var(--r-green-default, #15f5ba);
       }
     }
   }
+
   &-popup-card {
     .ant-drawer-body {
       padding: 0;
     }
+
     .token-approval {
       &-card {
         border: none;
+
         &-header {
           padding: 20px;
           border-radius: 16px 16px 0 0;
@@ -322,6 +372,7 @@
           padding-bottom: 12px;
         }
       }
+
       &-project-item {
         padding-left: 20px;
         padding-right: 20px;

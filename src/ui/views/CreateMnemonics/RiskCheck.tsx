@@ -40,7 +40,7 @@ const RiskCheck = () => {
   return (
     <Card title={t('page.newUserImport.createNewAddress.title')}>
       <RcIconTips className="w-[54px] h-[49px] mx-auto mt-[24px]" />
-      <div className="mt-[22px] mb-[26px] text-[16px] font-normal text-center text-rabby-blue-default">
+      <div className="mt-[22px] mb-[26px] text-[16px] font-normal text-center text-rabby-green-default">
         {t('page.newUserImport.createNewAddress.desc')}
       </div>
       <div className="flex flex-col gap-16">
@@ -50,7 +50,7 @@ const RiskCheck = () => {
             className={clsx('flex justify-start gap-8', 'px-12')}
           >
             <IconDotCC
-              className="mt-6 text-rabby-blue-default flex-shrink-0"
+              className="mt-6 text-rabby-green-default flex-shrink-0"
               viewBox="0 0 8 8"
             />
             <span className="text-15 text-r-neutral-title1 font-normal">

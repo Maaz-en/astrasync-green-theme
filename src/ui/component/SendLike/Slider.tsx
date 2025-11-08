@@ -8,12 +8,12 @@ const StyledSlider = styled(Slider)`
   }
 
   &:hover .ant-slider-rail {
-    background-color: var(--r-blue-light-2);
+    background-color: var(--rb-green-light-2);
   }
 
   .ant-slider-track,
   &:hover .ant-slider-track {
-    background: var(--r-blue-default, #7084ff);
+    background: var(--r-green-default, #15f5ba);
   }
 
   &:hover > .ant-slider-handle {
@@ -46,7 +46,7 @@ const StyledSlider = styled(Slider)`
     &::after {
       width: 12px;
       height: 12px;
-      background-color: var(--r-blue-default, #7084ff);
+      background-color: var(--r-green-default, #15f5ba);
     }
 
     &:hover {

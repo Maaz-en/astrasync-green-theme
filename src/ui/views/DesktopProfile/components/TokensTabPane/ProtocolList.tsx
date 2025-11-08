@@ -183,7 +183,7 @@ const ProtocolItem = ({
               openInTab(protocol.site_url, false);
             }}
           >
-            <span className="name inline-flex items-center text-15 font-medium text-r-blue-default">
+            <span className="name inline-flex items-center text-15 font-medium text-r-green-default">
               {protocol.name}
             </span>
             {!!isAppChain && (

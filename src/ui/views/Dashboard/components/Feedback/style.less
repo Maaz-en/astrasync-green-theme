@@ -18,6 +18,7 @@
   .content {
     flex: 1;
   }
+
   .field {
     background: var(--r-neutral-card-2, rgba(255, 255, 255, 0.06));
     border-radius: 6px;
@@ -27,6 +28,7 @@
     padding: 0 16px;
     border: 1px solid transparent;
     min-height: 52px;
+
     .title {
       color: var(--r-neutral-title-1, #F7FAFC);
       font-size: 15px;
@@ -34,7 +36,7 @@
       font-weight: 500;
     }
 
-    .title + .desc {
+    .title+.desc {
       margin-top: 4px;
     }
 
@@ -42,10 +44,12 @@
       height: 64px;
       align-items: flex-start;
       padding: 14px 16px 14px;
+
       .field-slot {
         overflow: visible;
         flex-wrap: wrap;
       }
+
       .desc {
         width: 100%;
         font-weight: 400;
@@ -57,27 +61,33 @@
         white-space: nowrap;
       }
     }
-    & + .field {
+
+    &+.field {
       margin-top: 8px;
     }
+
     &.default-wallet-field {
       padding-top: 20px;
       height: 72px;
       align-items: flex-start;
+
       .default-wallet-title {
         line-height: 20px;
       }
     }
+
     &:hover,
     &.checked {
       background-color: rgba(134, 151, 255, 0.2);
-      border: 1px solid var(--r-blue-default, #7084ff);
+      border: 1px solid var(--r-green-default, #15f5ba);
     }
+
     .not-default-tip {
       color: @color-red;
       font-size: 12px;
       line-height: 14px;
     }
+
     .left-icon,
     .right-icon {
       align-self: center;
@@ -89,6 +99,7 @@
         height: 24px;
       }
     }
+
     .right-icon {
       .icon {
         width: 16px;

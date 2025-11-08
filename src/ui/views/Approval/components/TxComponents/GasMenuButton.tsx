@@ -31,8 +31,8 @@ const MenuButtonStyled = styled.div`
   cursor: pointer;
 
   &:hover {
-    border-color: var(--r-blue-default, #7084ff);
-    background: var(--r-blue-light1, #eef1ff);
+    border-color: #58c66945;
+    background: #58c66945;
   }
 `;
 
@@ -47,7 +47,7 @@ const MenuItemStyled = styled(Menu.Item)`
   border-color: transparent;
 
   &:hover {
-    background: var(--r-blue-light1, #eef1ff);
+    background: #58c66945;
   }
 `;
 
@@ -142,10 +142,10 @@ export const GasLevelIcon: React.FC<{
     level === 'slow'
       ? GasLevelNormalSVG
       : level === 'normal'
-      ? GasLevelFastSVG
-      : level === 'fast'
-      ? GasLevelInstantSVG
-      : GasLevelCustomSVG;
+        ? GasLevelFastSVG
+        : level === 'fast'
+          ? GasLevelInstantSVG
+          : GasLevelCustomSVG;
   return (
     <div>
       <GasLevelSVG
@@ -153,9 +153,9 @@ export const GasLevelIcon: React.FC<{
           overWriteClass
             ? overWriteClass
             : {
-                'text-r-neutral-body': !isActive,
-                'text-r-blue-default': isActive,
-              }
+              'text-r-neutral-body': !isActive,
+              'text-r-green-default': isActive,
+            }
         )}
       />
     </div>
@@ -201,7 +201,7 @@ export const GasMenuButton: React.FC<Props> = ({
                     }
                   }}
                   className={clsx({
-                    'bg-r-blue-light-1 border-r-blue-default': isSelected,
+                    'bg-r-blue-light1 border-r-blue-default': isSelected,
                   })}
                 >
                   <GasLevelIcon isActive={isSelected} level={gas.level} />
@@ -222,7 +222,7 @@ export const GasMenuButton: React.FC<Props> = ({
                       </LevelPriceStyled>
                     )}
                   </LevelTextWrapStyled>
-                  {isSelected && <CheckSVG className="text-r-blue-default" />}
+                  {isSelected && <CheckSVG className="text-r-green-default" />}
                   {!isSelected && gas.level === 'custom' && (
                     <RcIconArrowRight className="text-r-neutral-foot" />
                   )}
@@ -232,9 +232,9 @@ export const GasMenuButton: React.FC<Props> = ({
           </Menu.ItemGroup>
         </MenuStyled>
       }
-      // getPopupContainer={() =>
-      //   document.querySelector('.js-rabby-popup-container') || document.body
-      // }
+    // getPopupContainer={() =>
+    //   document.querySelector('.js-rabby-popup-container') || document.body
+    // }
     >
       {selectedGas ? (
         <MenuButtonStyled>

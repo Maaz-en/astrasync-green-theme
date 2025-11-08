@@ -119,8 +119,8 @@ export const SwapTokenItem = (props: SwapTokenItemProps) => {
         valueLoading
           ? formatUsdValue(0)
           : formatUsdValue(
-              new BigNumber(value || 0).times(token.price || 0).toString(10)
-            ),
+            new BigNumber(value || 0).times(token.price || 0).toString(10)
+          ),
       ];
     }
     return [0, formatUsdValue(0)];
@@ -199,7 +199,7 @@ export const SwapTokenItem = (props: SwapTokenItemProps) => {
               tooltipVisible={false}
               disabled={!token || disabled}
             />
-            <span className="absolute top-1/2 -right-12 transform -translate-y-1/2 w-[38px] text-13 text-r-blue-default font-medium">
+            <span className="absolute top-1/2 -right-12 transform -translate-y-1/2 w-[38px] text-13 text-r-green-default font-medium">
               {slider}%
             </span>
           </div>

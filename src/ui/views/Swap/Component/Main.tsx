@@ -67,8 +67,8 @@ const isDesktop = getUiType().isDesktop;
 const getContainer = isTab
   ? '.js-rabby-popup-container'
   : isDesktop
-  ? '.js-rabby-desktop-swap-container'
-  : undefined;
+    ? '.js-rabby-desktop-swap-container'
+    : undefined;
 
 const getDisabledTips: SelectChainItemProps['disabledTips'] = (ctx) => {
   const chainItem = findChainByServerID(ctx.chain.serverId);
@@ -224,8 +224,8 @@ export const Main = () => {
                   )
                     .div(
                       10 **
-                        (activeProvider?.quote.toTokenDecimals ||
-                          receiveToken.decimals)
+                      (activeProvider?.quote.toTokenDecimals ||
+                        receiveToken.decimals)
                     )
                     .toNumber(),
                   slippage: new BigNumber(slippage).div(100).toNumber(),
@@ -241,8 +241,8 @@ export const Main = () => {
                 toAmount: new BigNumber(activeProvider?.quote.toTokenAmount)
                   .div(
                     10 **
-                      (activeProvider?.quote.toTokenDecimals ||
-                        receiveToken.decimals)
+                    (activeProvider?.quote.toTokenDecimals ||
+                      receiveToken.decimals)
                   )
                   .toNumber(),
                 slippage: new BigNumber(slippage).div(100).toNumber(),
@@ -306,8 +306,8 @@ export const Main = () => {
                 )
                   .div(
                     10 **
-                      (activeProvider?.quote.toTokenDecimals ||
-                        receiveToken.decimals)
+                    (activeProvider?.quote.toTokenDecimals ||
+                      receiveToken.decimals)
                   )
                   .toNumber(),
                 slippage: new BigNumber(slippage).div(100).toNumber(),
@@ -323,8 +323,8 @@ export const Main = () => {
               toAmount: new BigNumber(activeProvider?.quote.toTokenAmount)
                 .div(
                   10 **
-                    (activeProvider?.quote.toTokenDecimals ||
-                      receiveToken.decimals)
+                  (activeProvider?.quote.toTokenDecimals ||
+                    receiveToken.decimals)
                 )
                 .toNumber(),
               slippage: new BigNumber(slippage).div(100).toNumber(),
@@ -368,14 +368,14 @@ export const Main = () => {
 
   const swapBtnDisabled = isSupportedChain
     ? quoteLoading ||
-      !payToken ||
-      !receiveToken ||
-      !amountAvailable ||
-      inSufficient ||
-      !activeProvider
+    !payToken ||
+    !receiveToken ||
+    !amountAvailable ||
+    inSufficient ||
+    !activeProvider
     : externalDapps.length
-    ? false
-    : true;
+      ? false
+      : true;
 
   const isShowMoreVisible = useMemo(
     () =>
@@ -772,7 +772,7 @@ export const Main = () => {
             hideTestnetTab={true}
             chainRenderClassName={clsx(
               'text-[13px] font-medium border-0',
-              'before:border-transparent hover:before:border-rabby-blue-default'
+              'before:border-transparent hover:before:border-rabby-green-default'
             )}
             drawerHeight={540}
             showClosableIcon
@@ -942,7 +942,7 @@ export const Main = () => {
           </div>
         )}
         {approveHash ||
-        Boolean(!isShowMoreVisible && !activeProvider?.quote) ? (
+          Boolean(!isShowMoreVisible && !activeProvider?.quote) ? (
           <div className="mx-20 mt-20">
             <PendingTxItem
               type={
@@ -972,8 +972,8 @@ export const Main = () => {
               !isSupportedChain && externalDapps.length < 1
                 ? undefined
                 : inSufficient && activeProvider
-                ? undefined
-                : false
+                  ? undefined
+                  : false
             }
           >
             {canUseDirectSubmitTx && currentAccount?.type ? (

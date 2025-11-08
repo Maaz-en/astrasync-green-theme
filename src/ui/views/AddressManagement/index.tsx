@@ -212,10 +212,10 @@ const AddressManagement = () => {
       >
         <RcIconAddAddress
           viewBox="0 0 20 20"
-          className={clsx('text-r-blue-default w-[20px] h-[20px] ')}
+          className={clsx('text-r-green-default w-[20px] h-[20px] ')}
         />
 
-        <span className="text-13 text-r-blue-default font-medium">
+        <span className="text-13 text-r-green-default font-medium">
           {t('page.manageAddress.addNewAddress')}
         </span>
       </div>
@@ -421,7 +421,7 @@ const AddressManagement = () => {
           <RcIconAddAddress
             viewBox="0 0 20 20"
             className={clsx(
-              'text-r-blue-default w-[20px] h-[20px] cursor-pointer'
+              'text-r-green-default w-[20px] h-[20px] cursor-pointer'
             )}
             onClick={gotoAddAddress}
           />

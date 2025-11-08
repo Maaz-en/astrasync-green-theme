@@ -38,20 +38,20 @@ async function bundle() {
   const { version } = await prompt({
     type: 'input',
     name: 'version',
-    message: '[Rabby] Please input the release version:',
+    message: '[TxCity] Please input the release version:',
     initial: plus1Version,
   });
 
   const isMV3 = await new BooleanPrompt({
-    message: '[Rabby] Do you want to release to MV3? (y/N)',
+    message: '[TxCity] Do you want to release to MV3? (y/N)',
   }).run();
 
   const isDebug = await new BooleanPrompt({
-    message: '[Rabby] Do you want to build a debug version? (y/N)',
+    message: '[TxCity] Do you want to build a debug version? (y/N)',
   }).run();
 
   const isRelease = await new BooleanPrompt({
-    message: '[Rabby] Do you want to release? (y/N)',
+    message: '[TxCity] Do you want to release? (y/N)',
   }).run();
 
   const buildStr = isDebug ? 'build:debug' : 'build:pro';
@@ -69,7 +69,7 @@ async function bundle() {
   shell.rm('-rf', './dist-mv2/*.js.map');
   return [version, isDebug, isRelease, isMV3];
 }
-async function packed([version, isDebug,, isMV3]) {
+async function packed([version, isDebug, , isMV3]) {
   import('./zip.mjs').then((re) => {
     re.createZipTask(
       isMV3 ? 'dist/**' : 'dist-mv2/**',

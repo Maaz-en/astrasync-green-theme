@@ -34,7 +34,7 @@ const queue = new PQueue({ interval: 1000, intervalCap: 8, concurrency: 8 }); //
 const OuterInput = styled.div`
   border: 1px solid var(--r-neutral-line);
   &:hover {
-    border: 1px solid var(--r-blue-default, #7084ff);
+    border: 1px solid var(--r-green-default, #15f5ba);
     cursor: text;
   }
 `;
@@ -450,9 +450,9 @@ const SendPoly = () => {
                   type="primary"
                   className={`
                   bg-r-neutral-card1 mt-[12px] w-full shadow-none h-[48px] border-transparent 
-                  hover:border-rabby-blue-default hover:bg-r-blue-light-1 hover:before:hidden`}
+                  hover:border-rabby-green-default hover:bg-r-blue-light1 hover:before:hidden`}
                 >
-                  <div className="flex items-center justify-center space-x-6 text-r-blue-default">
+                  <div className="flex items-center justify-center space-x-6 text-r-green-default">
                     <IconAdd />
                     <span
                       className="text-[13px] font-medium"

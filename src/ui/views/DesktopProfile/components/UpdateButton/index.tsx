@@ -46,7 +46,7 @@ export const UpdateButton: React.FC<{
         onClick={handleClick}
         className={clsx(
           'cursor-pointer text-r-neutral-foot',
-          'hover:text-r-blue-default',
+          'hover:text-r-green-default',
           isUpdating ? 'animate-spin' : ''
         )}
       />

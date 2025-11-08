@@ -48,7 +48,7 @@ const StyledInputWrapper = styled.div`
     background: var(--r-neutral-card1, #ffffff) !important;
     &:hover,
     &:focus {
-      border-color: var(--r-blue-default) !important;
+      border-color: var(--r-green-default) !important;
     }
   }
   .ant-input-clear-icon {

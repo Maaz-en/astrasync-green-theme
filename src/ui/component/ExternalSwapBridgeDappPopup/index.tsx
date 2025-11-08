@@ -62,7 +62,7 @@ const Item = ({ name, url, logo }: SwapBridgeExternalDappInfo) => {
         'cursor-pointer',
         'rounded-[6px] p-16 pt-12',
         'border border-solid border-transparent',
-        'hover:border-rabby-blue-default hover:bg-r-blue-light1'
+        'hover:border-rabby-green-default hover:bg-r-blue-light1'
       )}
       onClick={openDapp}
     >
@@ -159,8 +159,8 @@ const SwapBridgeDappPopupInner = ({
 
       {loading
         ? Array.from({ length: 2 })
-            .fill(1)
-            .map((_, idx) => <ItemLoading key={idx} />)
+          .fill(1)
+          .map((_, idx) => <ItemLoading key={idx} />)
         : null}
     </div>
   );

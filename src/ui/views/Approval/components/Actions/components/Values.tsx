@@ -327,8 +327,8 @@ const AddressWrapper = styled.div`
       color: var(--r-neutral-foot, #6a7587);
     }
     &:hover {
-      border-color: var(--r-blue-default, #7084ff);
-      background-color: var(--r-blue-light1, #eef1ff);
+      border-color: #58c66945;
+      background-color: #58c66945;
     }
   }
 `;
@@ -394,7 +394,7 @@ const AddressWithCopy = ({
       >
         <span
           className={clsx({
-            'cursor-pointer group-hover:underline hover:text-r-blue-default':
+            'cursor-pointer group-hover:underline hover:text-r-green-default':
               hasHover && !isHoverToolbar,
           })}
         >
@@ -407,14 +407,14 @@ const AddressWithCopy = ({
             onClick={handleClickContractId}
             width={iconWidth}
             height={iconWidth}
-            className="ml-6 cursor-pointer text-r-neutral-foot hover:text-r-blue-default"
+            className="ml-6 cursor-pointer text-r-neutral-foot hover:text-r-green-default"
           />
         )}
         <IconAddressCopy
           onClick={handleCopyContractAddress}
           width={iconWidth}
           height={iconWidth}
-          className="ml-6 cursor-pointer icon-copy text-r-neutral-foot hover:text-r-blue-default"
+          className="ml-6 cursor-pointer icon-copy text-r-neutral-foot hover:text-r-green-default"
         />
       </div>
     </AddressWrapper>
@@ -475,7 +475,7 @@ const TokenSymbol = ({
   return (
     <span
       className={clsx(
-        'hover:text-r-blue-default cursor-pointer',
+        'hover:text-r-green-default cursor-pointer',
         !disableHover && 'group-hover:underline'
       )}
       onClick={handleClickTokenSymbol}

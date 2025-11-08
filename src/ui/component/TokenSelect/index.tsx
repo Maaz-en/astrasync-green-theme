@@ -73,14 +73,14 @@ interface CommonProps {
   value?: string;
   loading?: boolean;
   tokenRender?:
-    | (({
-        token,
-        openTokenModal,
-      }: {
-        token?: TokenItem;
-        openTokenModal: () => void;
-      }) => React.ReactNode)
-    | React.ReactNode;
+  | (({
+    token,
+    openTokenModal,
+  }: {
+    token?: TokenItem;
+    openTokenModal: () => void;
+  }) => React.ReactNode)
+  | React.ReactNode;
   disabledTips?: React.ReactNode;
   drawerHeight?: string | number;
   supportChains?: CHAINS_ENUM[];
@@ -224,9 +224,9 @@ const TokenSelect = forwardRef<
       () =>
         queryConds?.keyword && isSwapTo
           ? wallet.openapi.searchTokensV2({
-              q: queryConds?.keyword,
-              chain_id: queryConds.chainServerId || '',
-            })
+            q: queryConds?.keyword,
+            chain_id: queryConds.chainServerId || '',
+          })
           : Promise.resolve([] as TokenItemWithEntity[]),
       [queryConds?.keyword, isSwapTo, queryConds?.chainServerId]
     );
@@ -234,19 +234,19 @@ const TokenSelect = forwardRef<
     const availableToken = useMemo(() => {
       const allTokens = queryConds.chainServerId
         ? allDisplayTokens.filter(
-            (token) => token.chain === queryConds.chainServerId
-          )
+          (token) => token.chain === queryConds.chainServerId
+        )
         : allDisplayTokens;
       return uniqBy(
         queryConds.keyword
           ? isSwapTo
             ? remoteSwapToSearchTokens
-                ?.filter((e) => e.chain === queryConds.chainServerId)
-                .filter((e) =>
-                  isAddress(queryConds.keyword, { strict: false })
-                    ? true
-                    : !!e.is_core
-                )
+              ?.filter((e) => e.chain === queryConds.chainServerId)
+              .filter((e) =>
+                isAddress(queryConds.keyword, { strict: false })
+                  ? true
+                  : !!e.is_core
+              )
             : searchedTokenByQuery.map(abstractTokenToTokenItem)
           : allTokens,
         (token) => {
@@ -277,8 +277,8 @@ const TokenSelect = forwardRef<
       !!(queryConds.keyword
         ? isSearchLoading || remoteSwapToSearchTokensLoading
         : useSwapTokenList
-        ? swapTokenListLoading
-        : isLoadingAllTokens) || initLoading;
+          ? swapTokenListLoading
+          : isLoadingAllTokens) || initLoading;
 
     const handleSearchTokens = React.useCallback(async (ctx) => {
       setQueryConds({
@@ -422,7 +422,7 @@ const SelectTips = styled.div`
   width: 150px;
   height: 32px;
   color: #fff;
-  background: var(--r-blue-default, #7084ff);
+  background: var(--r-green-default, #15f5ba);
   border-radius: 4px;
   font-weight: 500;
   font-size: 20px;

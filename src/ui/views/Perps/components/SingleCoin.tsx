@@ -280,25 +280,25 @@ export const PerpsSingleCoin = () => {
     () =>
       currentPosition
         ? {
-            pnl: Number(currentPosition.position.unrealizedPnl || 0),
-            positionValue: Number(currentPosition.position.positionValue || 0),
-            size: Math.abs(Number(currentPosition.position.szi || 0)),
-            marginUsed: Number(currentPosition.position.marginUsed || 0),
-            side:
-              Number(currentPosition.position.szi || 0) > 0 ? 'Long' : 'Short',
-            type: currentPosition.position.leverage.type,
-            leverage: Number(currentPosition.position.leverage.value || 1),
-            entryPrice: Number(currentPosition.position.entryPx || 0),
-            liquidationPrice: Number(
-              currentPosition.position.liquidationPx || 0
-            ).toFixed(currentAssetCtx?.pxDecimals || 2),
-            autoClose: false, // This would come from SDK
-            direction:
-              Number(currentPosition.position.szi || 0) > 0 ? 'Long' : 'Short',
-            pnlPercent:
-              Number(currentPosition.position.returnOnEquity || 0) * 100,
-            fundingPayments: currentPosition.position.cumFunding.sinceOpen,
-          }
+          pnl: Number(currentPosition.position.unrealizedPnl || 0),
+          positionValue: Number(currentPosition.position.positionValue || 0),
+          size: Math.abs(Number(currentPosition.position.szi || 0)),
+          marginUsed: Number(currentPosition.position.marginUsed || 0),
+          side:
+            Number(currentPosition.position.szi || 0) > 0 ? 'Long' : 'Short',
+          type: currentPosition.position.leverage.type,
+          leverage: Number(currentPosition.position.leverage.value || 1),
+          entryPrice: Number(currentPosition.position.entryPx || 0),
+          liquidationPrice: Number(
+            currentPosition.position.liquidationPx || 0
+          ).toFixed(currentAssetCtx?.pxDecimals || 2),
+          autoClose: false, // This would come from SDK
+          direction:
+            Number(currentPosition.position.szi || 0) > 0 ? 'Long' : 'Short',
+          pnlPercent:
+            Number(currentPosition.position.returnOnEquity || 0) * 100,
+          fundingPayments: currentPosition.position.cumFunding.sinceOpen,
+        }
         : null,
     [currentPosition, currentAssetCtx]
   );
@@ -351,10 +351,10 @@ export const PerpsSingleCoin = () => {
           Sentry.captureException(
             new Error(
               'Auto close position cancel error' +
-                'cancelOrders: ' +
-                JSON.stringify(cancelOrders) +
-                'res: ' +
-                JSON.stringify(res)
+              'cancelOrders: ' +
+              JSON.stringify(cancelOrders) +
+              'res: ' +
+              JSON.stringify(res)
             )
           );
         }
@@ -363,8 +363,8 @@ export const PerpsSingleCoin = () => {
         Sentry.captureException(
           new Error(
             'Auto close position cancel error' +
-              'error: ' +
-              JSON.stringify(error)
+            'error: ' +
+            JSON.stringify(error)
           )
         );
       }
@@ -438,7 +438,7 @@ export const PerpsSingleCoin = () => {
               {formatUsdValue(availableBalance, BigNumber.ROUND_DOWN)}
             </span>
             <div
-              className="text-r-blue-default text-13 cursor-pointer px-16 py-10 rounded-[8px] bg-r-blue-light-1"
+              className="text-r-green-default text-13 cursor-pointer px-16 py-10 rounded-[8px] bg-r-blue-light1"
               onClick={() => {
                 setAmountVisible(true);
               }}
@@ -522,7 +522,7 @@ export const PerpsSingleCoin = () => {
                 <Switch
                   className="mt-[2px]"
                   checked={hasAutoClose}
-                  // onChange={handleAutoCloseSwitch}
+                // onChange={handleAutoCloseSwitch}
                 />
               </div>
 
@@ -608,7 +608,7 @@ export const PerpsSingleCoin = () => {
             <span className="text-r-neutral-title-1 font-medium">
               {formatUsdValueKMB(
                 Number(currentAssetCtx?.openInterest || 0) *
-                  Number(currentAssetCtx?.markPx || 0)
+                Number(currentAssetCtx?.markPx || 0)
               )}
             </span>
           </div>

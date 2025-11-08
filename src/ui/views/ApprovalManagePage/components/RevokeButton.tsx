@@ -71,7 +71,7 @@ export const RevokeButton: React.FC<Props> = ({
             values={{ count: revokeSummary.statics.txCount }}
           >
             A total of{' '}
-            <span className="text-r-blue-default">
+            <span className="text-r-green-default">
               {revokeSummary.statics.txCount}
             </span>{' '}
             signature is required

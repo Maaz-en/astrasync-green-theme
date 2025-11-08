@@ -219,11 +219,11 @@ export const RevokeApprovalModal = (props: {
         const itemName = !maybeContractForNFT
           ? getTokenSymbol(spenderHost)
           : 'inner_id' in spenderHost
-          ? ensureSuffix(
+            ? ensureSuffix(
               spenderHost.contract_name || 'Unknown',
               ` #${spenderHost.inner_id}`
             )
-          : spenderHost.contract_name || 'Unknown';
+            : spenderHost.contract_name || 'Unknown';
         /**
          * @description
          * 1. In general, the items from [host].spenders/[host].spender have same properties about nft/nft-collection/amounts, so we just need to check the first of them
@@ -253,7 +253,7 @@ export const RevokeApprovalModal = (props: {
           <div
             key={index}
             className={clsx(
-              'relative px-[16px] h-[56px] bg-r-neutral-card1 cursor-pointer border border-transparent  hover:border-rabby-blue-default  hover:bg-r-blue-light1 hover:bg-opacity-[0.1] hover:rounded-[6px] hover:z-10',
+              'relative px-[16px] h-[56px] bg-r-neutral-card1 cursor-pointer border border-transparent  hover:border-rabby-green-default  hover:bg-r-blue-light1 hover:bg-opacity-[0.1] hover:rounded-[6px] hover:z-10',
               isLastOne && 'rounded-b-[6px]',
               'first:mt-0 first:rounded-t-[6px] dark:bg-[#292c37] dark:hover:bg-r-blue-light1'
             )}
@@ -274,7 +274,7 @@ export const RevokeApprovalModal = (props: {
               className={clsx(
                 'flex justify-between items-center h-[100%]',
                 !isLastOne &&
-                  'border-b-rabby-neutral-line border-b-[0.5px] border-b-solid'
+                'border-b-rabby-neutral-line border-b-[0.5px] border-b-solid'
               )}
             >
               {'logo_url' in spenderHost ? (
@@ -342,17 +342,17 @@ export const RevokeApprovalModal = (props: {
                   className="mr-[8px]"
                   {...(spenderValues
                     ? {
-                        amountValue: spenderValues.displayAmountText,
-                        balanceNumText: spenderValues.balanceNumText,
-                        balanceUnitText: spenderValues.balanceUnitText,
-                        minWidthLimit: spenderValues.isCollectionHasNFTs,
-                      }
+                      amountValue: spenderValues.displayAmountText,
+                      balanceNumText: spenderValues.balanceNumText,
+                      balanceUnitText: spenderValues.balanceUnitText,
+                      minWidthLimit: spenderValues.isCollectionHasNFTs,
+                    }
                     : {
-                        amountValue:
-                          'amount' in spenderHost ? spenderHost.amount : '',
-                        balanceNumText: '',
-                        balanceUnitText: '',
-                      })}
+                      amountValue:
+                        'amount' in spenderHost ? spenderHost.amount : '',
+                      balanceNumText: '',
+                      balanceUnitText: '',
+                    })}
                 />
                 <ThemeIcon
                   src={
@@ -375,9 +375,9 @@ export const RevokeApprovalModal = (props: {
       const fullName =
         spender.type === 'nft' && spender.nftToken
           ? ensureSuffix(
-              spender.name || 'Unknown',
-              ` #${spender.nftToken.inner_id}`
-            )
+            spender.name || 'Unknown',
+            ` #${spender.nftToken.inner_id}`
+          )
           : spender.name || 'Unknown';
 
       const spendValues = spender ? getSpenderApprovalAmount(spender) : null;
@@ -389,7 +389,7 @@ export const RevokeApprovalModal = (props: {
         <div
           key={spender.id}
           className={clsx(
-            'relative px-[16px] bg-r-neutral-card1 cursor-pointer border border-transparent hover:border-rabby-blue-default  hover:bg-r-blue-light1 hover:bg-opacity-[0.1] hover:rounded-[6px] hover:z-10',
+            'relative px-[16px] bg-r-neutral-card1 cursor-pointer border border-transparent hover:border-rabby-green-default  hover:bg-r-blue-light1 hover:bg-opacity-[0.1] hover:rounded-[6px] hover:z-10',
             isLastOne && 'rounded-b-[6px]',
             'first:rounded-t-[6px]',
             !risky ? 'h-[51px] ' : 'flex-col pt-[13px]'
@@ -411,7 +411,7 @@ export const RevokeApprovalModal = (props: {
             className={clsx(
               'flex justify-between items-center h-[100%]',
               !isLastOne &&
-                'border-b-rabby-neutral-line border-b-[0.5px] border-b-solid'
+              'border-b-rabby-neutral-line border-b-[0.5px] border-b-solid'
             )}
           >
             <div className="flex w-full justify-between items-center">
@@ -522,9 +522,9 @@ export const RevokeApprovalModal = (props: {
       maskStyle={
         isDesktop
           ? {
-              background: 'rgba(0, 0, 0, 0.30)',
-              backdropFilter: 'blur(8px)',
-            }
+            background: 'rgba(0, 0, 0, 0.30)',
+            backdropFilter: 'blur(8px)',
+          }
           : undefined
       }
     >

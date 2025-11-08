@@ -20,7 +20,7 @@ const TokenRenderWrapper = styled.div`
   border: 1px solid transparent;
   cursor: pointer;
   &:hover {
-    background: var(--r-blue-light2, #eef1ff);
+    background: #58c66945;
   }
   .token {
     display: flex;

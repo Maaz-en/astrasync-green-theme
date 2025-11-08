@@ -21,7 +21,7 @@ const Row: React.FC<{
         border-solid
         border-transparent
         hover:bg-r-blue-light1
-        hover:border-rabby-blue-default
+        hover:border-rabby-green-default
       "
       onClick={onClick}
     >

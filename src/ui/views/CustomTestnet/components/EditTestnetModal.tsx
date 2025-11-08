@@ -141,7 +141,7 @@ export const EditCustomTestnetModal = ({
         zIndex: zIndex || 1001,
       }}
       maskStyle={maskStyle}
-      // isSupportDarkMode
+    // isSupportDarkMode
     >
       <Wrapper>
         <PageHeader className="pt-0" forceShowBack={false} canBack={false}>
@@ -154,7 +154,7 @@ export const EditCustomTestnetModal = ({
                 'flex items-center gap-[8px]',
                 'bg-r-blue-light1 p-[15px] cursor-pointer rounded-[6px]',
                 'mb-[20px] border-[1px] border-transparent',
-                'hover:border-rabby-blue-default hover:bg-r-blue-light1'
+                'hover:border-rabby-green-default hover:bg-r-blue-light1'
               )}
               onClick={() => {
                 setIsShowAddFromChainList(true);

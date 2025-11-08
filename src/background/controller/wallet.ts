@@ -461,16 +461,16 @@ export class WalletController extends BaseController {
         Sentry.captureException(
           new Error(
             'postGasStationOrder failed, params: ' +
-              JSON.stringify({
-                userAddr: account.address,
-                fromChainId: others.chainServerId,
-                fromTxId: txId,
-                toChainId: toChainId,
-                toTokenAmount,
-                fromTokenId: others.tokenId,
-                fromTokenAmount: fromTokenAmount,
-                fromUsdValue,
-              })
+            JSON.stringify({
+              userAddr: account.address,
+              fromChainId: others.chainServerId,
+              fromTxId: txId,
+              toChainId: toChainId,
+              toTokenAmount,
+              fromTokenId: others.tokenId,
+              fromTokenAmount: fromTokenAmount,
+              fromUsdValue,
+            })
           )
         );
       }
@@ -568,11 +568,11 @@ export class WalletController extends BaseController {
         $ctx:
           needApprove && pay_token_id !== chainObj.nativeTokenAddress
             ? {
-                ga: {
-                  ...$ctx?.ga,
-                  source: 'approvalAndSwap|swap',
-                },
-              }
+              ga: {
+                ...$ctx?.ga,
+                source: 'approvalAndSwap|swap',
+              },
+            }
             : $ctx,
         method: 'eth_sendTransaction',
         params: [
@@ -695,11 +695,11 @@ export class WalletController extends BaseController {
           $ctx:
             needApprove && pay_token_id !== chainObj.nativeTokenAddress
               ? {
-                  ga: {
-                    ...$ctx?.ga,
-                    source: 'approvalAndSwap|swap',
-                  },
-                }
+                ga: {
+                  ...$ctx?.ga,
+                  source: 'approvalAndSwap|swap',
+                },
+              }
               : $ctx,
           method: 'eth_sendTransaction',
           params: [
@@ -819,11 +819,11 @@ export class WalletController extends BaseController {
         $ctx:
           shouldApprove && payTokenId !== chainObj.nativeTokenAddress
             ? {
-                ga: {
-                  ...$ctx?.ga,
-                  source: 'approvalAndBridge|bridge',
-                },
-              }
+              ga: {
+                ...$ctx?.ga,
+                source: 'approvalAndBridge|bridge',
+              },
+            }
             : $ctx,
         method: 'eth_sendTransaction',
         params: [
@@ -942,11 +942,11 @@ export class WalletController extends BaseController {
           $ctx:
             shouldApprove && payTokenId !== chainObj.nativeTokenAddress
               ? {
-                  ga: {
-                    ...$ctx?.ga,
-                    source: 'approvalAndBridge|bridge',
-                  },
-                }
+                ga: {
+                  ...$ctx?.ga,
+                  source: 'approvalAndBridge|bridge',
+                },
+              }
               : $ctx,
           method: 'eth_sendTransaction',
           params: [
@@ -3716,8 +3716,8 @@ export class WalletController extends BaseController {
       keyring = new Keyring(
         (await hasBridge(type))
           ? {
-              bridge: await getKeyringBridge(type),
-            }
+            bridge: await getKeyringBridge(type),
+          }
           : undefined
       );
       isNew = true;
@@ -5044,7 +5044,7 @@ export class WalletController extends BaseController {
   };
 
   /**
-   * disable some functions when Rabby server is busy
+   * disable some functions when TxCity server is busy
    * disable approval management and transaction history when level is 1
    * disable total balance refresh and level 1 content when level is 2
    */
@@ -5096,13 +5096,13 @@ export class WalletController extends BaseController {
           id: account?.address,
           invite_code: code,
         })
-      )?.text; //`${account?.address} Claims Rabby Points`;
+      )?.text; //`${account?.address} Claims TxCity Points`;
     } else {
       verifyText = (
         await wallet.openapi.getRabbySignatureTextV2({
           id: account?.address,
         })
-      )?.text; //`Rabby Wallet wants you to sign in with your address:\n${account?.address}`;
+      )?.text; //`TxCity Wallet wants you to sign in with your address:\n${account?.address}`;
     }
 
     const msg = `0x${Buffer.from(
@@ -5437,14 +5437,14 @@ export class WalletController extends BaseController {
   gasMarketV2 = async (
     params:
       | {
-          chain: Chain;
-          tx: Tx;
-          customGas?: number;
-        }
+        chain: Chain;
+        tx: Tx;
+        customGas?: number;
+      }
       | {
-          chainId: string;
-          customGas?: number;
-        }
+        chainId: string;
+        customGas?: number;
+      }
   ) => {
     let chainId: string;
     let tx: Tx | undefined;

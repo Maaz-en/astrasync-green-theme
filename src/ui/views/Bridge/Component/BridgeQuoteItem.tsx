@@ -97,19 +97,19 @@ export const BridgeQuoteItem = (props: QuoteItemProps) => {
           props.onlyShow
             ? 'bg-transparent h-auto'
             : props.inSufficient
-            ? 'h-[88px] p-16 pt-[20px] bg-transparent border-[1px] border-solid border-rabby-neutral-line'
-            : clsx(
+              ? 'h-[88px] p-16 pt-[20px] bg-transparent border-[1px] border-solid border-rabby-neutral-line'
+              : clsx(
                 'h-[88px] p-16 pt-[20px] cursor-pointer',
                 'bg-r-neutral-card1 border-[1px] border-solid border-transparent hover:bg-rabby-blue-light1',
-                ' hover:after:absolute hover:after:rounded-md hover:after:inset-[-1px] hover:after:border hover:after:border-rabby-blue-default hover:after:pointer-events-none'
+                ' hover:after:absolute hover:after:rounded-md hover:after:inset-[-1px] hover:after:border hover:after:border-rabby-green-default hover:after:pointer-events-none'
               )
         )}
         style={
           props.onlyShow || props.inSufficient
             ? {}
             : {
-                boxShadow: '0px 2px 8px rgba(0, 0, 0, 0.05)',
-              }
+              boxShadow: '0px 2px 8px rgba(0, 0, 0, 0.05)',
+            }
         }
         onClick={handleClick}
       >
@@ -209,7 +209,7 @@ export const BridgeQuoteItem = (props: QuoteItemProps) => {
               'rounded-tl-[4px] rounded-br-[4px] px-[6px] py-[1px]',
               'text-12 font-medium',
               props.isBestQuote
-                ? 'text-r-blue-default bg-light-r-blue-light2'
+                ? 'text-r-green-default bg-light-r-blue-light2'
                 : 'text-r-red-default bg-r-red-light'
             )}
           >

@@ -35,7 +35,7 @@ const Wrapper = styled.div`
     border-radius: 2px;
     background: var(--r-blue-light-1, #eef1ff);
 
-    color: var(--r-blue-default, #7084ff);
+    color: var(--r-green-default, #15f5ba);
     font-size: 13px;
     font-weight: 500;
     border: 1px solid transparent;
@@ -43,9 +43,9 @@ const Wrapper = styled.div`
 
     &:hover,
     &:active {
-      border: 1px solid var(--r-blue-default, #7084ff);
-      border: 0.5px solid var(--r-blue-default, #7084ff);
-      background: var(--r-blue-light-2, #dee3fc);
+      border: 1px solid var(--r-green-default, #15f5ba);
+      border: 0.5px solid var(--r-green-default, #15f5ba);
+      background: var(--rb-green-light-2, #58c66966);
     }
 
     cursor: pointer;
@@ -165,7 +165,7 @@ export const MempoolList = ({
                   <div>
                     {item.check_success ? (
                       <div
-                        className="flex items-center gap-[6px] font-medium text-r-blue-default break-all"
+                        className="flex items-center gap-[6px] font-medium text-r-green-default break-all"
                         title={item.name || item.rpc}
                       >
                         <img src={IconCheck} alt="" />

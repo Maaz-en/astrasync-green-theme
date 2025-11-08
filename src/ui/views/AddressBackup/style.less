@@ -4,7 +4,7 @@
   overflow: auto;
 
   header {
-    background-color: var(--r-blue-default, #7084ff);
+    background-color: var(--r-green-default, #15f5ba);
     text-align: center;
     padding: 18px 20px;
     font-weight: 500;
@@ -68,13 +68,16 @@
 
     &-mask {
       height: 100%;
+
       svg {
         width: 20px;
         height: 20px;
+
         path {
           fill: var(--r-neutral-body, #D3D8E0);
         }
       }
+
       font-weight: 400;
       font-size: 14px;
       line-height: 18px;
@@ -89,6 +92,7 @@
       cursor: pointer;
     }
   }
+
   .mask {
     background: rgba(0, 0, 0, 0.9);
     opacity: 0.9;
@@ -113,6 +117,7 @@
     z-index: 10;
     cursor: pointer;
   }
+
   .copy {
     display: flex;
     align-items: center;
@@ -131,6 +136,7 @@
     background-color: var(--r-neutral-bg-1, #fff);
     text-align: center;
     position: fixed;
-    left: 0; bottom: 0;
+    left: 0;
+    bottom: 0;
   }
 }

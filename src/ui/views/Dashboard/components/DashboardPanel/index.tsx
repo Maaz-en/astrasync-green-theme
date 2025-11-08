@@ -350,22 +350,22 @@ export const DashboardPanel: React.FC<{ onSettingClick?(): void }> = ({
         </div>
       ) : null,
     } as IPanelItem,
-    points: {
-      icon: RcIconPointsCC,
-      eventKey: 'Rabby Points',
-      content: t('page.dashboard.home.panel.rabbyPoints'),
-      onClick: () => {
-        setIsShowRabbyPoints(true);
-      },
-    } as IPanelItem,
-    mobile: {
-      icon: RcIconMobileSyncCC,
-      eventKey: 'Rabby Mobile',
-      content: t('page.dashboard.home.panel.mobile'),
-      onClick: () => {
-        openInternalPageInTab('sync');
-      },
-    } as IPanelItem,
+    // points: {
+    //   icon: RcIconPointsCC,
+    //   eventKey: 'Rabby Points',
+    //   content: t('page.dashboard.home.panel.rabbyPoints'),
+    //   onClick: () => {
+    //     setIsShowRabbyPoints(true);
+    //   },
+    // } as IPanelItem,
+    // mobile: {
+    //   icon: RcIconMobileSyncCC,
+    //   eventKey: 'Rabby Mobile',
+    //   content: t('page.dashboard.home.panel.mobile'),
+    //   onClick: () => {
+    //     openInternalPageInTab('sync');
+    //   },
+    // } as IPanelItem,
     perps: {
       icon: RcIconPerpsCC,
       eventKey: 'Perps',
@@ -396,14 +396,14 @@ export const DashboardPanel: React.FC<{ onSettingClick?(): void }> = ({
         history.push('/perps');
       },
     } as IPanelItem,
-    searchDapp: {
-      icon: RcIconSearchCC,
-      eventKey: 'Search Dapp',
-      content: t('page.dashboard.home.panel.searchDapp'),
-      onClick: () => {
-        openInternalPageInTab('dapp-search');
-      },
-    } as IPanelItem,
+    // searchDapp: {
+    //   icon: RcIconSearchCC,
+    //   eventKey: 'Search Dapp',
+    //   content: t('page.dashboard.home.panel.searchDapp'),
+    //   onClick: () => {
+    //     openInternalPageInTab('dapp-search');
+    //   },
+    // } as IPanelItem,
     dapps: {
       icon: RcIconDappsCC,
       eventKey: 'Dapps ',
@@ -425,39 +425,39 @@ export const DashboardPanel: React.FC<{ onSettingClick?(): void }> = ({
   const pickedPanelKeys = useMemo<(keyof typeof panelItems)[]>(() => {
     return isGnosis
       ? [
-          'swap',
-          'send',
-          'bridge',
-          'receive',
-          'transactions',
-          'security',
-          'perps',
-          'points',
-          'mobile',
-          'nft',
-          'gasAccount',
-          'searchDapp',
-          'dapps',
-          'manageAddress',
-          'more',
-        ]
+        'swap',
+        'send',
+        'bridge',
+        'receive',
+        'transactions',
+        'security',
+        'perps',
+        // 'points',
+        // 'mobile',
+        'nft',
+        'gasAccount',
+        // 'searchDapp',
+        'dapps',
+        'manageAddress',
+        'more',
+      ]
       : [
-          'swap',
-          'send',
-          'bridge',
-          'receive',
-          'transactions',
-          'security',
-          'perps',
-          'points',
-          'mobile',
-          'nft',
-          'gasAccount',
-          'searchDapp',
-          'dapps',
-          'manageAddress',
-          'more',
-        ];
+        'swap',
+        'send',
+        'bridge',
+        'receive',
+        'transactions',
+        'security',
+        'perps',
+        // 'points',
+        // 'mobile',
+        'nft',
+        'gasAccount',
+        // 'searchDapp',
+        'dapps',
+        'manageAddress',
+        'more',
+      ];
   }, [isGnosis]);
 
   const ref = useRef<HTMLDivElement | null>(null);
@@ -478,8 +478,8 @@ export const DashboardPanel: React.FC<{ onSettingClick?(): void }> = ({
         style={
           isDarkTheme
             ? {
-                backgroundColor: 'rgb(41,43,57)',
-              }
+              backgroundColor: 'rgb(41,43,57)',
+            }
             : undefined
         }
       >

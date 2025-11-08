@@ -436,7 +436,7 @@ class NotificationService extends Events {
   };
 
   private addLastRejectDapp() {
-    // not Rabby dapp
+    // not TxCity dapp
     if (this.currentApproval?.data?.params?.$ctx) return;
     const origin = this.getOrigin();
     if (!origin) {

@@ -25,9 +25,11 @@
       left: 0;
       right: 0;
       z-index: 1;
+
       .token-with-chain .chain-symbol {
         display: none;
       }
+
       .token-symbol {
         font-weight: 500;
         font-size: 20px;
@@ -35,6 +37,7 @@
         text-align: center;
         color: var(--r-neutral-title-1, #192945);
       }
+
       .address {
         display: flex;
         align-items: center;
@@ -69,14 +72,14 @@
 
         &-primary {
           background: rgba(134, 151, 255, 0.2);
-          color: var(--r-blue-default, #7084ff);
+          color: var(--r-green-default, #15f5ba);
           display: flex;
           align-items: center;
 
           &-btn {
             flex-shrink: 0;
             margin-left: auto;
-            background: var(--r-blue-default, #7084ff);
+            background: var(--r-green-default, #15f5ba);
             border-radius: 4px;
             width: 36px;
             height: 36px;
@@ -118,15 +121,18 @@
     &-title {
       margin-bottom: 4px;
     }
+
     &-content {
       display: flex;
       align-items: center;
       gap: 8px;
     }
+
     &-value {
       font-size: 15px;
       font-weight: 500;
       color: var(--r-neutral-title-1, #192945);
+
       &-usd {
         margin-top: 2px;
         color: var(--r-neutral-foot, #6A7587);

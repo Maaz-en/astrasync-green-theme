@@ -64,7 +64,7 @@ const SearchWrapper = styled.div`
     }
 
     &-focused {
-      border: 1px solid var(--r-blue-default, #7084ff);
+      border: 1px solid var(--r-green-default, #15f5ba);
     }
   }
   .ant-input-group-addon {
@@ -88,7 +88,7 @@ const SearchWrapper = styled.div`
 `;
 
 export const DappSearchPage = () => {
-  useTitle('Dapp Search - Rabby Wallet');
+  useTitle('Dapp Search - TxCity Wallet');
   const [searchValue, setSearchValue] = React.useState<string>('');
   const [chain, setChain] = React.useState<CHAINS_ENUM>();
   const chainInfo = useMemo(() => {
@@ -271,7 +271,7 @@ export const DappSearchPage = () => {
                       key={item}
                       className={clsx(
                         'px-[15px] py-[7px] bg-r-neutral-card1 rounded-[8px] border-[1px] border-transparent',
-                        'hover:border-rabby-blue-default hover:bg-r-blue-light1 cursor-pointer',
+                        'hover:border-rabby-green-default hover:bg-r-blue-light1 cursor-pointer',
                         'text-r-neutral-body text-[13px] leading-[16px]'
                       )}
                       onMouseDown={() => {

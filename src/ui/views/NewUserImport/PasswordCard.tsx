@@ -47,7 +47,7 @@ const Container = styled.div`
 
   .ant-input:focus,
   .ant-input-focused {
-    border-color: var(--r-blue-default, #7084ff);
+    border-color: var(--r-green-default, #15f5ba);
   }
 
   .ant-form-item-has-error {
@@ -61,7 +61,7 @@ const Container = styled.div`
     &:hover,
     &-focused,
     &-focused:hover {
-      border: 2px solid var(--r-blue-default, #7084ff);
+      border: 2px solid var(--r-green-default, #15f5ba);
       border-right-width: 2px !important;
       border-bottom-width: 2px !important;
     }
@@ -151,7 +151,7 @@ export const PasswordCard: React.FC<Props> = ({ onSubmit, step, onBack }) => {
               <h1 className="text-r-neutral-title1 text-center font-semibold text-[28px] leading-[29px] mb-[9px]">
                 {t('page.newUserImport.PasswordCard.title')}
               </h1>
-              <p className="text-center text-rabby-blue-default font-normal text-[16px] leading-[20px] mx-28">
+              <p className="text-center text-rabby-green-default font-normal text-[16px] leading-[20px] mx-28">
                 {t('page.newUserImport.PasswordCard.desc')}
               </p>
             </hgroup>
@@ -241,7 +241,7 @@ export const PasswordCard: React.FC<Props> = ({ onSubmit, step, onBack }) => {
                 !form.getFieldValue('confirmPassword') ||
                 form.isFieldsValidating([['password'], ['confirmPassword']]) ||
                 sum(form.getFieldsError().map((item) => item.errors.length)) >
-                  0 ||
+                0 ||
                 !form.isFieldsTouched();
               return (
                 <footer className="mt-auto">
@@ -252,7 +252,7 @@ export const PasswordCard: React.FC<Props> = ({ onSubmit, step, onBack }) => {
                     }}
                   >
                     {agreeTerm ? (
-                      <div className={'text-rabby-blue-default'}>
+                      <div className={'text-rabby-green-default'}>
                         <RcIconCheckCC className="w-[18px] h-[18px]" />
                       </div>
                     ) : (
@@ -267,7 +267,7 @@ export const PasswordCard: React.FC<Props> = ({ onSubmit, step, onBack }) => {
                       >
                         I agree to the{' '}
                         <span
-                          className="text-rabby-blue-default font-medium cursor-pointer"
+                          className="text-rabby-green-default font-medium cursor-pointer"
                           onClick={(e) => {
                             e.stopPropagation();
                             gotoTermsOfUse();
@@ -277,7 +277,7 @@ export const PasswordCard: React.FC<Props> = ({ onSubmit, step, onBack }) => {
                         </span>
                         and
                         <span
-                          className="text-rabby-blue-default font-medium cursor-pointer"
+                          className="text-rabby-green-default font-medium cursor-pointer"
                           onClick={(e) => {
                             e.stopPropagation();
                             gotoPrivacy();

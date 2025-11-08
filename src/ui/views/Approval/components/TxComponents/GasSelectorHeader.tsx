@@ -168,19 +168,19 @@ const CardBody = styled.div<{
             cursor: pointer;
 
             &:hover {
-              border: 1px solid var(--r-blue-default, #7084ff);
+              border: 1px solid var(--r-green-default, #15f5ba);
             }
 
             &.active {
               background: var(--r-blue-light-1, #eef1ff);
-              border: 1px solid var(--r-blue-default, #7084ff);
+              border: 1px solid var(--r-green-default, #15f5ba);
               box-shadow: none;
             }
           }
 
           .cardTitle {
             &.active {
-              color: var(--r-blue-default, #7084ff) !important;
+              color: var(--r-green-default, #15f5ba) !important;
             }
           }
         `}
@@ -237,7 +237,7 @@ const CardBody = styled.div<{
       padding-top: 0;
       transition: none;
       &.active {
-        color: var(--r-blue-default, #7084ff) !important;
+        color: var(--r-green-default, #15f5ba) !important;
       }
     }
     .ant-input:focus,
@@ -330,8 +330,8 @@ const GasSelectorHeader = ({
   const [maxPriorityFee, setMaxPriorityFee] = useState<number | undefined>(
     selectedGas
       ? (selectedGas.priority_price === null
-          ? selectedGas.price
-          : selectedGas.priority_price) / 1e9
+        ? selectedGas.price
+        : selectedGas.priority_price) / 1e9
       : 0
   );
   const [isReal1559, setIsReal1559] = useState(false);
@@ -1066,7 +1066,7 @@ const GasSelectorHeader = ({
                   {...gasAccountHoverProps}
                 >
                   <div className="truncate max-w-[170px] group text-r-neutral-body">
-                    <span className="text-[16px] font-medium text-r-blue-default">
+                    <span className="text-[16px] font-medium text-r-green-default">
                       {formatGasAccountUSDValue(
                         (gasAccountCost?.gas_account_cost.estimate_tx_cost ||
                           0) + (gasAccountCost?.gas_account_cost.gas_cost || 0)
@@ -1091,7 +1091,7 @@ const GasSelectorHeader = ({
                           {t('page.signTx.gasAccount.estimatedGas')}{' '}
                           {calcGasAccountUsd(
                             gasAccountCost?.gas_account_cost.estimate_tx_cost ||
-                              0
+                            0
                           )}
                         </div>
                         <div>
@@ -1136,7 +1136,7 @@ const GasSelectorHeader = ({
                 >
                   {gasMethod ? (
                     <div className="truncate max-w-[210px] group text-r-neutral-body">
-                      <span className="text-[16px] font-medium text-r-blue-default">
+                      <span className="text-[16px] font-medium text-r-green-default">
                         {gasCostUsdStr}
                       </span>
 
@@ -1477,7 +1477,7 @@ export const GasMethod = (props: {
           <div
             className={clsx(
               'text-[13px] font-medium',
-              active ? 'text-r-blue-default' : 'text-r-neutral-body'
+              active ? 'text-r-green-default' : 'text-r-neutral-body'
             )}
           >
             {title}

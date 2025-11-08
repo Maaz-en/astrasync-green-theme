@@ -8,8 +8,8 @@ export const MaxButton = styled.div`
   cursor: pointer;
   user-select: nonce;
   margin-left: 6px;
-  background-color: var(--r-blue-light1);
-  color: var(--r-blue-default);
+  background-color: #58c66945;
+  color: var(--r-green-default);
   border-radius: 2px;
   &:hover {
     background-color: var(--r-blue-light2);

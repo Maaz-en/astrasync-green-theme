@@ -70,15 +70,15 @@ const Wrapper = styled.div<{
 
   &.noCode {
     ${(props) => {
-      if (props.isDarkMode) {
-        return css`
+    if (props.isDarkMode) {
+      return css`
           background-image: url(${ImgRabbyBadgeBgSemicircleNoCodeLight});
         `;
-      }
-      return css`
+    }
+    return css`
         background-image: url(${ImgRabbyBadgeBgSemicircleNoCodeLight});
       `;
-    }}
+  }}
     background-size: 360px 300px;
 
     .badge {
@@ -136,7 +136,7 @@ const Wrapper = styled.div<{
     }
     &:hover,
     &:focus {
-      border-color: var(--r-blue-default, #7084ff);
+      border-color: var(--r-green-default, #15f5ba);
     }
 
     &.red,
@@ -185,7 +185,7 @@ const Wrapper = styled.div<{
 
       .toSwap {
         cursor: pointer;
-        color: var(--r-blue-default, #7084ff);
+        color: var(--r-green-default, #15f5ba);
         text-decoration-line: underline;
       }
     }

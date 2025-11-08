@@ -47,7 +47,7 @@ const ItemWrapper = styled.div`
       position: absolute;
       content: '';
       inset: calc(0px - var(--quote--border-width));
-      border: var(--quote--border-width) solid var(--r-blue-default, #7084ff);
+      border: var(--quote--border-width) solid var(--r-green-default, #15f5ba);
       background: transparent;
       border-radius: 6px;
       z-index: 2;
@@ -96,7 +96,7 @@ const ItemWrapper = styled.div`
     font-weight: 500;
     font-size: 13px;
     font-weight: 500;
-    color: var(--r-blue-default, #7084ff);
+    color: var(--r-green-default, #15f5ba);
     &.red {
       color: var(--r-red-default, #e34935);
     }
@@ -397,7 +397,7 @@ export const DexQuoteItem = (
           inSufficient && !disabled && 'disabled inSufficient',
           gasFeeTooHigh && 'disabled gasFeeTooHight',
           onlyShow &&
-            'bg-transparent shadow-none p-0 h-auto hover:border-transparent hover:after:hidden'
+          'bg-transparent shadow-none p-0 h-auto hover:border-transparent hover:after:hidden'
         )}
       >
         <div className="flex-1 flex flex-col gap-12">
@@ -488,8 +488,8 @@ export const DexQuoteItem = (
                       {isWrapToken
                         ? `≈ ${receivedTokenUsd}`
                         : t('page.swap.usd-after-fees', {
-                            usd: receivedTokenUsd,
-                          })}
+                          usd: receivedTokenUsd,
+                        })}
                     </span>
                   </>
                 )}

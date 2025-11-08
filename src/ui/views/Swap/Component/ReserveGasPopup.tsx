@@ -134,10 +134,10 @@ const ReserveGasContent = React.forwardRef<
                 'flex justify-between',
                 'py-[22px] px-16 rounded-[8px] ',
                 'bg-r-neutral-card-1 border border-solid  ',
-                checked ? 'border-rabby-blue-default' : 'border-transparent',
+                checked ? 'border-rabby-green-default' : 'border-transparent',
                 gasIsSufficient
                   ? 'opacity-50 cursor-not-allowed'
-                  : 'hover:border-rabby-blue-default cursor-pointer'
+                  : 'hover:border-rabby-green-default cursor-pointer'
               )}
               onClick={onChecked}
             >
@@ -180,7 +180,7 @@ const ReserveGasContent = React.forwardRef<
                     checked ? (
                       <RcIconCheckedCC
                         viewBox="0 0 20 20"
-                        className="text-r-blue-default w-full h-full"
+                        className="text-r-green-default w-full h-full"
                       />
                     ) : (
                       <RcIconUnCheckedCC

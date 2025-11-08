@@ -48,7 +48,7 @@ export const StatusRow: React.FC<Props> = ({
           <LoadingSVG className="text-blue-light" />
           {record.$status?.status === 'pending' &&
             record.$status?.isGasAccount && (
-              <span className="text-r-blue-default">
+              <span className="text-r-green-default">
                 {t('page.approvals.revokeModal.useGasAccount')}
               </span>
             )}
@@ -78,7 +78,7 @@ export const StatusRow: React.FC<Props> = ({
                     {formatGasCostUsd(record.$status.gasCost.gasCostUsd)})
                   </span>
                   <span
-                    className="ml-8 text-r-blue-default cursor-pointer"
+                    className="ml-8 text-r-green-default cursor-pointer"
                     onClick={handleStillRevoke}
                   >
                     {t('page.approvals.revokeModal.stillRevoke')}

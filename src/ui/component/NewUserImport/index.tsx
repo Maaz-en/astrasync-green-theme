@@ -10,8 +10,8 @@ const StyedBg = styled.div<{
 }>`
   background: ${(props) =>
     props.isDarkTheme
-      ? 'linear-gradient(0deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0.50) 100%), var(--r-blue-default, #7084FF)'
-      : 'var(--r-blue-default, #7084ff)'};
+      ? 'linear-gradient(0deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0.50) 100%), var(--r-green-default, #15f5ba)'
+      : 'var(--r-green-default, #15f5ba)'};
   overflow-x: auto;
   min-height: 100vh;
   display: flex;
@@ -58,15 +58,15 @@ const StyledCard = styled.div`
   }
 
   button.ant-btn.ant-btn-primary.ant-btn-loading {
-    border-color: #5a6acc;
-    background: #5a6acc;
+    border-color: #58c66945 !important;
+    background: #58c66945 !important;
   }
 `;
 
 const Step = ({ step }: { step: 1 | 2 }) => {
   return (
     <div className="flex items-center justify-center gap-4">
-      <IconDotCC className="text-rabby-blue-default" viewBox="0 0 8 8" />
+      <IconDotCC className="text-rabby-green-default" viewBox="0 0 8 8" />
       <div
         className={clsx(
           'w-[16px] h-[1px]',
@@ -75,7 +75,7 @@ const Step = ({ step }: { step: 1 | 2 }) => {
       />
       <IconDotCC
         className={clsx(
-          step === 2 ? 'text-rabby-blue-default' : 'text-rabby-blue-light2'
+          step === 2 ? 'text-rabby-green-default' : 'text-rabby-blue-light2'
         )}
         viewBox="0 0 8 8"
       />

@@ -61,7 +61,7 @@ export const ApprovalContractItem = ({
       className={clsx(
         'bg-r-neutral-card1 mb-[12px] rounded-[6px] border border-transparent contract-approval-item',
         onSelect &&
-          'hover:border-blue-light hover:bg-blue-light hover:bg-opacity-[0.1] cursor-pointer'
+        'hover:border-blue-light hover:bg-blue-light hover:bg-opacity-[0.1] cursor-pointer'
       )}
       key={item.id + item.chain}
       onClick={handleClick}
@@ -120,16 +120,16 @@ export const ApprovalContractItem = ({
           {!onSelect &&
             (item.list.length > 1
               ? // 'Approvals'
-                t(
-                  'page.approvals.component.ApprovalContractItem.ApprovalCount_other'
-                )
+              t(
+                'page.approvals.component.ApprovalContractItem.ApprovalCount_other'
+              )
               : // 'Approval'
-                t(
-                  'page.approvals.component.ApprovalContractItem.ApprovalCount_one'
-                ))}
-          {}
+              t(
+                'page.approvals.component.ApprovalContractItem.ApprovalCount_one'
+              ))}
+          { }
         </span>
-        {onSelect && <RcIconArrowRightCC className="text-r-blue-default" />}
+        {onSelect && <RcIconArrowRightCC className="text-r-green-default" />}
       </div>
       {risky && (
         <div className="pb-[12px]">

@@ -210,7 +210,7 @@ import LogoOdos from 'ui/assets/swap/odos.png';
 import LogoParaswap from 'ui/assets/swap/paraswap.png';
 import LogoMagpie from 'ui/assets/swap/magpie.png';
 
-import RabbyChainLogo from '@/ui/assets/rabby-chain-logo.png';
+import RabbyChainLogo from '@/ui/assets/tx-city-logo.jpeg';
 import LogoBinance from 'ui/assets/swap/binance.png';
 import LogoCoinbase from 'ui/assets/swap/coinbase.png';
 import LogoKyberSwap from 'ui/assets/swap/kyberswap.png';
@@ -501,7 +501,7 @@ export const WALLETCONNECT_STATUS_MAP = {
 export const INTERNAL_REQUEST_ORIGIN = location.origin;
 
 export const INTERNAL_REQUEST_SESSION = {
-  name: 'Rabby',
+  name: 'TxCity',
   origin: INTERNAL_REQUEST_ORIGIN,
   icon: RabbyChainLogo,
 };
@@ -1311,8 +1311,8 @@ export const GAS_TOP_UP_SUPPORT_TOKENS: Record<string, string[]> = {
 export const EXTERNAL_RESOURCE_DOMAIN_BLACK_LIST = ['5degrees.io'];
 
 export const ALIAS_ADDRESS = {
-  [GAS_TOP_UP_ADDRESS]: 'Rabby Gas Top Up',
-  [GAS_TOP_UP_PAY_ADDRESS]: 'Rabby Gas Top Up',
+  [GAS_TOP_UP_ADDRESS]: 'TxCity Gas Top Up',
+  [GAS_TOP_UP_PAY_ADDRESS]: 'TxCity Gas Top Up',
   [FREE_GAS_ADDRESS]: 'Free Gas',
 };
 

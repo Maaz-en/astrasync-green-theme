@@ -39,7 +39,7 @@ const Wrapper = styled(Card)`
       margin-bottom: 8px;
     }
     .ant-input-affix-wrapper:not(.ant-input-affix-wrapper-disabled):hover {
-      border-color: var(--r-blue-default, #7084ff);
+      border-color: var(--r-green-default, #15f5ba);
       border-right-width: 1px !important;
       z-index: 1;
     }
@@ -91,7 +91,7 @@ const Wrapper = styled(Card)`
 
       &:hover,
       &.is-checked {
-        border: 1px solid var(--r-blue-default, #7084ff);
+        border: 1px solid var(--r-green-default, #15f5ba);
         background: var(--r-blue-light-1, #eef1ff);
       }
 
@@ -255,8 +255,7 @@ export const SafeNonceSelector = ({
                     callback('Please input nonce');
                   } else if ((value || 0) < (safeInfo?.nonce || 0)) {
                     callback(
-                      `Nonce is too low, the minimum should be ${
-                        safeInfo?.nonce || 0
+                      `Nonce is too low, the minimum should be ${safeInfo?.nonce || 0
                       }`
                     );
                   } else {

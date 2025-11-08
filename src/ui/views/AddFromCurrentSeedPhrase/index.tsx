@@ -58,11 +58,11 @@ const Group = ({
         onClick={() => onAdd(data.publicKey!)}
         type="primary"
         className={clsx(
-          'bg-rabby-blue-light1 w-full shadow-none h-[40px] border-transparent hover:border-rabby-blue-default hover:bg-r-blue-light-2 hover:before:hidden',
+          'bg-rabby-blue-light1 w-full shadow-none h-[40px] border-transparent hover:border-rabby-green-default hover:bg-r-blue-light-2 hover:before:hidden',
           data.list.length ? 'mt-[20px]' : 'mt-[6px]'
         )}
       >
-        <div className="flex items-center justify-center space-x-6 text-r-blue-default">
+        <div className="flex items-center justify-center space-x-6 text-r-green-default">
           <IconAdd />
           <span
             className="text-[13px] font-medium"
@@ -84,10 +84,10 @@ const Item = ({ item }: { item: DisplayedAccount }) => {
     useWalletConnectIcon(
       address && brandName
         ? {
-            address,
-            brandName,
-            type,
-          }
+          address,
+          brandName,
+          type,
+        }
         : null
     ) || '';
 

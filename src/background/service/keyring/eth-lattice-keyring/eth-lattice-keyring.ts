@@ -29,7 +29,7 @@ let callStackCounter = 0;
 
 class LatticeKeyring extends OldLatticeKeyring {
   [x: string]: any;
-  appName = 'Rabby';
+  appName = 'TxCity';
   static type = keyringType;
   type = keyringType;
 
@@ -111,7 +111,7 @@ class LatticeKeyring extends OldLatticeKeyring {
       } catch (err) {
         throw new Error(
           'Failed to get accounts. Please forget the device and try again. ' +
-            'Make sure you do not have a locked SafeCard inserted.'
+          'Make sure you do not have a locked SafeCard inserted.'
         );
       }
     }

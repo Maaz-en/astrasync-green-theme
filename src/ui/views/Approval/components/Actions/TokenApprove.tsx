@@ -112,7 +112,7 @@ const ApproveAmountModal = ({
           className={clsx(
             'popup-input h-[52px] flex items-center px-[12px]',
             'bg-r-neutral-card-1',
-            'border border-rabby-neutral-line focus-within:border-rabby-blue-default',
+            'border border-rabby-neutral-line focus-within:border-rabby-green-default',
             'transition-all duration-300'
           )}
           addonAfter={
@@ -264,7 +264,7 @@ const TokenApprove = ({
               <span
                 className={clsx(
                   new BigNumber(approveAmount).gt(tokenBalance)
-                    ? 'underline cursor-pointer text-r-blue-default font-medium'
+                    ? 'underline cursor-pointer text-r-green-default font-medium'
                     : ''
                 )}
                 onClick={handleClickTokenBalance}

@@ -128,8 +128,8 @@ const TokenSelector = ({
                 'flex justify-between items-center cursor-pointer px-[16px] h-[52px] border border-transparent  rounded-[6px]',
                 'bg-r-neutral-card-1',
                 'text-13 font-medium text-r-neutral-title-1',
-                !disabled && 'hover:border-rabby-blue-default',
-                !disabled && 'hover:bg-r-blue-light-1',
+                !disabled && 'hover:border-rabby-green-default',
+                !disabled && 'hover:bg-r-blue-light1',
                 disabled && 'opacity-50 cursor-not-allowed'
               )}
               onClick={() => {
@@ -198,7 +198,7 @@ const TokenSelector = ({
             <div className="flex flex-col items-center justify-center pt-[80px]">
               <SvgIconLoading
                 className="animate-spin"
-                fill="var(--r-blue-default, #7084ff)"
+                fill="var(--r-green-default, #15f5ba)"
               />
               <div className="mt-12 text-r-neutral-title-1">
                 {t('page.gasTopUp.Loading_Tokens')}
@@ -343,8 +343,8 @@ const AccountSwitchInner = () => {
         getContainer={
           isTab
             ? (document.querySelector(
-                '.js-rabby-popup-container'
-              ) as HTMLDivElement) || document.body
+              '.js-rabby-popup-container'
+            ) as HTMLDivElement) || document.body
             : document.body
         }
         onChange={(val) => {
@@ -603,9 +603,9 @@ const GasAccountDepositContent = ({
                   'text-18 font-medium',
                   'bg-r-neutral-card1',
                   'border border-solid border-transparent',
-                  'hover:bg-r-blue-light-2 hover:border-rabby-blue-default',
+                  'hover:bg-r-blue-light-2 hover:border-rabby-green-default',
                   selectedAmount === amount
-                    ? 'bg-r-blue-light-1 border-rabby-blue-default text-r-blue-default'
+                    ? 'bg-r-blue-light1 border-rabby-green-default text-r-green-default'
                     : 'text-r-neutral-title1'
                 )}
               >
@@ -619,10 +619,10 @@ const GasAccountDepositContent = ({
                 'text-18 font-medium text-center',
                 'bg-r-neutral-card1',
                 'border border-solid border-rabby-neutral-line',
-                'hover:bg-r-blue-light-2 hover:border-rabby-blue-default',
+                'hover:bg-r-blue-light-2 hover:border-rabby-green-default',
                 'input',
                 selectedAmount === CUSTOM_AMOUNT
-                  ? 'bg-r-blue-light-1 border-rabby-blue-default'
+                  ? 'bg-r-blue-light1 border-rabby-green-default'
                   : 'text-r-neutral-title1'
               )}
               bordered={false}
@@ -630,7 +630,7 @@ const GasAccountDepositContent = ({
               onChange={onInputChange}
               onFocus={selectCustomAmount}
               placeholder="$1-500"
-              // prefix={<div>$</div>}
+            // prefix={<div>$</div>}
             />
           </div>
           {<div className={clsx('warning')}>{errorTips || ''}</div>}

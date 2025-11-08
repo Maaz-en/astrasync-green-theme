@@ -1,6 +1,6 @@
 # Transaction
 
-Rabby **absolutely respect and use tx params set by DApp, but sometimes DApp will not set some params**, this doc will tell you when and how Rabby change these params.
+TxCity **absolutely respect and use tx params set by DApp, but sometimes DApp will not set some params**, this doc will tell you when and how TxCity change these params.
 
 ## gas
 

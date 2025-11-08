@@ -49,7 +49,7 @@ const Wraper = styled.div`
     font-weight: 500;
 
     &:focus {
-      border-color: var(--r-blue-default, #7084ff);
+      border-color: var(--r-green-default, #15f5ba);
     }
 
     &::placeholder {
@@ -213,7 +213,7 @@ export const AddCustomTestnetTokenContent = ({
                     'flex items-center bg-r-neutral-card2 rounded-[6px]',
                     'px-[16px] py-[12px] min-h-[52px] cursor-pointer',
                     'border-[1px] border-transparent',
-                    'hover:border-rabby-blue-default hover:bg-r-blue-light1',
+                    'hover:border-rabby-green-default hover:bg-r-blue-light1',
                     inModal ? 'bg-rb-neutral-card-1' : ''
                   )}
                 >
@@ -230,7 +230,7 @@ export const AddCustomTestnetTokenContent = ({
                     'flex items-center bg-r-neutral-card2 rounded-[6px]',
                     'gap-[8px] px-[16px] py-[12px] min-h-[52px] cursor-pointer',
                     'border-[1px] border-transparent',
-                    'hover:border-rabby-blue-default hover:bg-r-blue-light1',
+                    'hover:border-rabby-green-default hover:bg-r-blue-light1',
                     inModal ? 'bg-rb-neutral-card-1' : ''
                   )}
                 >
@@ -377,8 +377,8 @@ export const AddCustomTestnetTokenPopup = ({
         maskStyle={
           isDarkTheme
             ? {
-                backgroundColor: 'transparent',
-              }
+              backgroundColor: 'transparent',
+            }
             : undefined
         }
       >

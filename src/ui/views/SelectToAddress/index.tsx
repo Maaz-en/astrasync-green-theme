@@ -34,7 +34,7 @@ import { query2obj } from '@/ui/utils/url';
 const OuterInput = styled.div`
   border: 1px solid var(--r-neutral-line);
   &:hover {
-    border: 1px solid var(--r-blue-default, #7084ff);
+    border: 1px solid var(--r-green-default, #15f5ba);
     cursor: text;
   }
 `;
@@ -367,8 +367,8 @@ const SelectToAddress = () => {
                       focusTab === 'whitelist'
                         ? 'text-r-green-default'
                         : isDarkTheme
-                        ? 'text-r-neutral-foot'
-                        : 'text-r-neutral-foot'
+                          ? 'text-r-neutral-foot'
+                          : 'text-r-neutral-foot'
                     )}
                   />
                   {t('page.selectToAddress.tabs.whitelist')}

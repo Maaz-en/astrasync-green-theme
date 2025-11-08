@@ -188,7 +188,7 @@ const ChainSelectWrapper = styled.div`
   border: 1px solid transparent;
   border-bottom: 0.5px solid var(--r-neutral-line, rgba(255, 255, 255, 0.1));
   &:hover {
-    border: 1px solid var(--r-blue-default, #7084ff);
+    border: 1px solid var(--r-green-default, #15f5ba);
     background-color: var(--r-blue-light-1, #eef1ff);
     border-radius: 8px;
   }
@@ -641,11 +641,11 @@ const SendToken = () => {
     const list: GasLevel[] = chainItem?.isTestnet
       ? await wallet.getCustomTestnetGasMarket({ chainId: chainItem.id })
       : params?.from
-      ? await wallet.gasMarketV2({
+        ? await wallet.gasMarketV2({
           chain: chainItem!,
           tx: params,
         })
-      : [];
+        : [];
     return list;
   }, [chainItem, form, getParams, wallet]);
 
@@ -1428,7 +1428,7 @@ const SendToken = () => {
 
       const {
         gasLevel = selectedGasLevel ||
-          (await loadGasList().then(findInstanceLevel)),
+        (await loadGasList().then(findInstanceLevel)),
       } = input || {};
       const needReserveGasOnSendToken = !!gasLevel && gasLevel?.price > 0;
 
@@ -1514,10 +1514,10 @@ const SendToken = () => {
       const gasLevel = gl
         ? gl
         : await loadGasList().then(
-            (res) =>
-              res.find((item) => item.level === 'normal') ||
-              findInstanceLevel(res)
-          );
+          (res) =>
+            res.find((item) => item.level === 'normal') ||
+            findInstanceLevel(res)
+        );
 
       if (gasLevel) {
         setSelectedGasLevel(gasLevel);
@@ -1986,8 +1986,8 @@ const SendToken = () => {
                         value === 100
                           ? newAmountBigNum.toFixed()
                           : !value
-                          ? ''
-                          : formatAmountString(newAmountBigNum);
+                            ? ''
+                            : formatAmountString(newAmountBigNum);
 
                       form.setFieldsValue({ amount: newAmount });
                       handleFormValuesChange(
@@ -2006,7 +2006,7 @@ const SendToken = () => {
                     }}
                     className="w-[160px] max-w-[100%]"
                   />
-                  <div className="ml-[8px] w-[42px] text-right text-[13px] text-r-blue-default">
+                  <div className="ml-[8px] w-[42px] text-right text-[13px] text-r-green-default">
                     {sliderPercentValue}%
                   </div>
                 </div>
@@ -2021,7 +2021,7 @@ const SendToken = () => {
                       disableChainCheck={disableChainCheck}
                       chainRenderClassName={clsx(
                         'text-[13px] font-medium border-0 bg-transparent',
-                        'before:border-transparent hover:before:border-rabby-blue-default pl-[8px]'
+                        'before:border-transparent hover:before:border-rabby-green-default pl-[8px]'
                       )}
                       drawerHeight={540}
                       showClosableIcon
@@ -2054,7 +2054,7 @@ const SendToken = () => {
               <ShowMoreOnSend
                 chainServeId={chainItem?.serverId}
                 open
-                // setOpen={setGasFeeOpen}
+              // setOpen={setGasFeeOpen}
               />
             ) : null}
             {!canSubmitBasic && (

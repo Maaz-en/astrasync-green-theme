@@ -25,7 +25,7 @@ export const ImportMyMetaMaskAccount = () => {
           e.preventDefault();
           openInTab('https://rabby.io/metamask-export');
         }}
-        className="hidden p-6 bg-r-blue-light-1 text-r-blue-default text-12 font-medium relative top-8 rounded-[2px]"
+        className="hidden p-6 bg-r-blue-light1 text-r-green-default text-12 font-medium relative top-8 rounded-[2px]"
       >
         Click to view tutorial
         <img
@@ -62,7 +62,7 @@ export const ImportMyMetaMaskAccount = () => {
             </div>
           </div>
           <div className="rounded bg-rabby-blue-light1 mt-12">
-            <div className="p-8 text-r-blue-default text-12 font-normal leading-[16px]">
+            <div className="p-8 text-r-green-default text-12 font-normal leading-[16px]">
               {t('page.newAddress.metamask.tips')}
               {t('page.newAddress.metamask.tipsDesc')}
             </div>
@@ -72,7 +72,7 @@ export const ImportMyMetaMaskAccount = () => {
         <div className="bg-r-neutral-card-1 rounded-[6px] ">
           <div className="flex flex-col items-center border-rabby-neutral-line py-[20px] px-[16px] pb-[24px]">
             <div className="flex items-center mb-16">
-              <span className="text-[13px] font-medium text-r-blue-default mr-2">
+              <span className="text-[13px] font-medium text-r-green-default mr-2">
                 {t('page.newAddress.metamask.step')}1:
               </span>
               <div className="text-[12px] leading-[18px] font-medium text-r-neutral-title1 whitespace-nowrap">
@@ -82,7 +82,7 @@ export const ImportMyMetaMaskAccount = () => {
 
             <div
               className={clsx(
-                'border border-transparent hover:border-rabby-blue-default hover:bg-rabby-blue-light1',
+                'border border-transparent hover:border-rabby-green-default hover:bg-rabby-blue-light1',
                 'w-[210px] h-[44px] cursor-pointer mt-4',
                 'flex justify-center items-center gap-[6px]',
                 'text-[13px] font-medium text-r-neutral-body',
@@ -112,7 +112,7 @@ export const ImportMyMetaMaskAccount = () => {
 
           <div className="flex flex-col items-center border-rabby-neutral-line py-[20px] px-[16px] pb-[32px]">
             <div className="flex items-center mb-16">
-              <span className="text-[13px] font-medium text-r-blue-default mr-2">
+              <span className="text-[13px] font-medium text-r-green-default mr-2">
                 {t('page.newAddress.metamask.step')}2:{' '}
               </span>
               <div className="text-[12px] leading-[18px] font-medium text-r-neutral-title1 whitespace-nowrap">
@@ -122,7 +122,7 @@ export const ImportMyMetaMaskAccount = () => {
 
             <div
               className={clsx(
-                'border border-transparent hover:border-rabby-blue-default hover:bg-rabby-blue-light1',
+                'border border-transparent hover:border-rabby-green-default hover:bg-rabby-blue-light1',
                 'w-[210px] h-[44px] cursor-pointer mt-4',
                 'flex justify-center items-center gap-[6px]',
                 'text-[13px] font-medium text-r-neutral-body',
@@ -138,7 +138,7 @@ export const ImportMyMetaMaskAccount = () => {
 
             <div
               className={clsx(
-                'border border-transparent hover:border-rabby-blue-default hover:bg-rabby-blue-light1',
+                'border border-transparent hover:border-rabby-green-default hover:bg-rabby-blue-light1',
                 'w-[210px] h-[44px]  cursor-pointer mt-16',
                 'flex justify-center items-center gap-[6px]',
                 'text-[13px] font-medium text-r-neutral-body',

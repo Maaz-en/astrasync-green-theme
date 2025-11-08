@@ -329,8 +329,8 @@ class ProviderController extends BaseController {
       const currentAddress = account?.address?.toLowerCase();
       const currentChain =
         permissionService.isInternalOrigin(session.origin) ||
-        isSpeedUp ||
-        isCancel
+          isSpeedUp ||
+          isCancel
           ? findChain({ id: tx.chainId })!.enum
           : permissionService.getConnectedSite(session.origin)?.chain;
       if (tx.from.toLowerCase() !== currentAddress) {
@@ -541,8 +541,8 @@ class ProviderController extends BaseController {
     const chain =
       permissionService.isInternalOrigin(origin) || isSpeedUp || isCancel
         ? (findChain({
-            id: approvalRes.chainId,
-          })?.enum as CHAINS_ENUM)
+          id: approvalRes.chainId,
+        })?.enum as CHAINS_ENUM)
         : permissionService.getConnectedSite(origin)!.chain;
 
     const approvingTx = transactionHistoryService.getSigningTx(signingTxId!);
@@ -830,8 +830,8 @@ class ProviderController extends BaseController {
                 gas_type: isGasAccount
                   ? 'gas_account'
                   : isGasLess
-                  ? 'gasless'
-                  : null,
+                    ? 'gasless'
+                    : null,
               },
               sig,
               mev_share_model: pushType === 'mev' ? 'user' : 'rabby',
@@ -997,13 +997,13 @@ class ProviderController extends BaseController {
 
   @Reflect.metadata('SAFE', true)
   web3ClientVersion = () => {
-    return `Rabby/${process.env.release}`;
+    return `TxCity/${process.env.release}`;
   };
 
   @Reflect.metadata('APPROVAL', ['ETHSign', () => null, { height: 390 }])
   ethSign = () => {
     throw new Error(
-      "Signing with 'eth_sign' can lead to asset loss. For your safety, Rabby does not support this method."
+      "Signing with 'eth_sign' can lead to asset loss. For your safety, TxCity does not support this method."
     );
   };
 
@@ -1349,7 +1349,7 @@ class ProviderController extends BaseController {
     });
 
     if (!chain) {
-      throw new Error('This chain is not supported by Rabby yet.');
+      throw new Error('This chain is not supported by TxCity yet.');
     }
 
     if (approvalRes) {

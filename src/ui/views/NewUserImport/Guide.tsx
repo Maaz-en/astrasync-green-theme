@@ -28,10 +28,10 @@ export const Guide = () => {
         isDarkTheme
           ? {}
           : {
-              backgroundImage: `url(${BackgroundSVG})`,
-              backgroundSize: 'cover',
-              backgroundRepeat: 'no-repeat',
-            }
+            backgroundImage: `url(${BackgroundSVG})`,
+            backgroundSize: 'cover',
+            backgroundRepeat: 'no-repeat',
+          }
       }
     >
       <div className="flex flex-col items-center">
@@ -64,7 +64,7 @@ export const Guide = () => {
           className={clsx(
             'h-[56px] shadow-none rounded-[8px]',
             'text-[17px] font-medium',
-            'hover:bg-light-r-blue-light1 hover:before:hidden hover:border-rabby-blue-default hover:text-r-blue-default'
+            'hover:bg-light-r-green-light1 hover:before:hidden hover:border-rabby-green-default hover:text-r-green-default'
           )}
         >
           {t('page.newUserImport.guide.importAddress')}

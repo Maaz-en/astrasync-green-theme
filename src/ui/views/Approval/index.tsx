@@ -29,7 +29,7 @@ const Approval: React.FC<{
       return null;
     }
     setApproval(approval);
-    document.title = 'Rabby Wallet Notification';
+    document.title = 'TxCity Wallet Notification';
     const account = approval.data.account || (await wallet.getCurrentAccount());
     if (!account) {
       rejectApproval();
@@ -54,7 +54,7 @@ const Approval: React.FC<{
             params={params}
             origin={origin}
             account={account}
-            // requestDefer={requestDefer}
+          // requestDefer={requestDefer}
           />
         </ApprovalUtilsProvider>
       )}

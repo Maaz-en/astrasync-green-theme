@@ -40,7 +40,7 @@ const FormInputItem = styled(Form.Item)`
     }
     &:focus,
     &:hover {
-      border-color: var(--r-blue-default, #7084ff) !important;
+      border-color: var(--r-green-default, #15f5ba) !important;
     }
   }
 `;

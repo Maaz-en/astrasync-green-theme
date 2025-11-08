@@ -65,7 +65,7 @@ export const EcologyNoticeModal = ({
         }}
       >
         {isChecked ? (
-          <RcIconChecked className="text-r-blue-default" />
+          <RcIconChecked className="text-r-green-default" />
         ) : (
           <RcIconChecked className="text-r-neutral-line" />
         )}

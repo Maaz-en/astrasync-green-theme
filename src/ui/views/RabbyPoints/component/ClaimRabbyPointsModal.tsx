@@ -60,7 +60,7 @@ const StyledInput = styled(Input)`
   }
   &:hover,
   &.ant-input-affix-wrapper-focused {
-    border: 1px solid var(--r-blue-default, #7084ff);
+    border: 1px solid var(--r-green-default, #15f5ba);
   }
 `;
 
@@ -179,9 +179,9 @@ const ClaimPoints = ({
   const name = web3Id || ellipsisAddress(account?.address || '');
   const snapshotTime = snapshot?.snapshot_at
     ? dayjs
-        .unix(snapshot?.snapshot_at)
-        .utc(false)
-        .format('UTC+0 YYYY-MM-DD HH:mm:ss')
+      .unix(snapshot?.snapshot_at)
+      .utc(false)
+      .format('UTC+0 YYYY-MM-DD HH:mm:ss')
     : '';
 
   const debounceInvitedCode = useDebounceValue(invitedCode, 200);
@@ -227,12 +227,12 @@ const ClaimPoints = ({
     () =>
       codeStatus?.invite_code_exist
         ? [
-            ...fixedList,
-            {
-              key: 'extra_bouns',
-              label: t('page.rabbyPoints.claimModal.referral-code'),
-            },
-          ]
+          ...fixedList,
+          {
+            key: 'extra_bouns',
+            label: t('page.rabbyPoints.claimModal.referral-code'),
+          },
+        ]
         : fixedList,
     [fixedList, codeStatus?.invite_code_exist]
   );
@@ -245,8 +245,8 @@ const ClaimPoints = ({
       } = snapshot;
       return formatTokenAmount(
         wallet_balance_reward +
-          active_stats_reward +
-          (codeStatus?.invite_code_exist ? extra_bouns : 0),
+        active_stats_reward +
+        (codeStatus?.invite_code_exist ? extra_bouns : 0),
         0
       );
     }
@@ -307,22 +307,22 @@ const ClaimPoints = ({
         style={
           titleLoading
             ? {
-                width: 107,
-                height: 38,
-                borderRadius: 6,
-                animation: 'gradientLoading 1s ease infinite',
-                backgroundSize: '150% 100%',
-                backgroundRepeat: 'repeat-x',
-                backgroundImage:
-                  'linear-gradient(94deg, #326CFF 14.47%, #AE2BFF 93.83%)',
-              }
+              width: 107,
+              height: 38,
+              borderRadius: 6,
+              animation: 'gradientLoading 1s ease infinite',
+              backgroundSize: '150% 100%',
+              backgroundRepeat: 'repeat-x',
+              backgroundImage:
+                'linear-gradient(94deg, #326CFF 14.47%, #AE2BFF 93.83%)',
+            }
             : {
-                background:
-                  'linear-gradient(91deg, #326CFF 1.88%, #AE2BFF 99.85%)',
-                backgroundClip: 'text',
-                WebkitBackgroundClip: 'text',
-                WebkitTextFillColor: 'transparent',
-              }
+              background:
+                'linear-gradient(91deg, #326CFF 1.88%, #AE2BFF 99.85%)',
+              backgroundClip: 'text',
+              WebkitBackgroundClip: 'text',
+              WebkitTextFillColor: 'transparent',
+            }
         }
       >
         {titleLoading ? '' : points}
@@ -357,9 +357,9 @@ const ClaimPoints = ({
         className={clsx(
           'w-full mt-[22px]',
           invitedCode &&
-            !codeLoading &&
-            !codeStatus?.invite_code_exist &&
-            'border-rabby-red-default'
+          !codeLoading &&
+          !codeStatus?.invite_code_exist &&
+          'border-rabby-red-default'
         )}
         suffix={iconStatue}
         autoComplete="false"

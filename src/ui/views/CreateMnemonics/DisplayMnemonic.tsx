@@ -58,9 +58,8 @@ const DisplayMnemonic = () => {
 
     history.push({
       pathname: '/new-user/success',
-      search: `?hd=${
-        KEYRING_CLASS.MNEMONIC
-      }&keyringId=${keyringId}&isCreated=${true}`,
+      search: `?hd=${KEYRING_CLASS.MNEMONIC
+        }&keyringId=${keyringId}&isCreated=${true}`,
     });
     dispatch.createMnemonics.reset();
   }, [mnemonics]);
@@ -70,7 +69,7 @@ const DisplayMnemonic = () => {
       <div className="mt-[18px] mb-[9px] text-[28px] font-medium text-r-neutral-title1 text-center">
         {t('page.newAddress.seedPhrase.backup')}
       </div>
-      <div className="text-[16px] text-rabby-blue-default font-normal text-center mb-20 mx-[10px]">
+      <div className="text-[16px] text-rabby-green-default font-normal text-center mb-20 mx-[10px]">
         {t('page.newAddress.seedPhrase.backupTips')}
       </div>
 
@@ -88,13 +87,13 @@ const DisplayMnemonic = () => {
           'mx-auto mt-[24px] mb-[47px]',
           'cursor-pointer',
           'flex justify-center items-center gap-8',
-          'text-14 font-medium text-rabby-blue-default',
-          'hover:text-rabby-blue-default'
+          'text-14 font-medium text-rabby-green-default',
+          'hover:text-rabby-green-default'
         )}
         onClick={onCopyMnemonics}
       >
         <IconCopyCC
-          className="w-20 h-20 text-rabby-blue-default"
+          className="w-20 h-20 text-rabby-green-default"
           strokeColor={isDarkTheme ? '#1C1F2BFF' : 'white'}
         />
         <span>{t('page.newAddress.seedPhrase.copy')}</span>

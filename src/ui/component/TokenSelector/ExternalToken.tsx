@@ -38,7 +38,7 @@ const TokenSymbolWrapper = styled.div`
 
   &:hover {
     background: var(--r-blue-light2, #dee3fc);
-    color: var(--r-blue-default, #7084ff);
+    color: var(--r-green-default, #15f5ba);
     text-decoration-line: underline;
   }
 `;
@@ -61,7 +61,7 @@ const SymbolClickable = ({
     <TokenSymbolWrapper
       className={clsx(
         groupHover &&
-          'group-hover:text-rabby-blue-default group-hover:underline',
+        'group-hover:text-rabby-green-default group-hover:underline',
         className
       )}
       onClick={onClick}
@@ -221,7 +221,7 @@ const ExternalTokenRow = memo(
               </div>
               {isGasToken ? (
                 <span className="symbol text-13 ml-[10px]">
-                  <span className="bg-r-blue-light2 py-2 px-6 rounded text-[11px] font-medium text-r-blue-default w-auto inline-block">
+                  <span className="bg-r-blue-light2 py-2 px-6 rounded text-[11px] font-medium text-r-green-default w-auto inline-block">
                     {t('page.search.tokenItem.gasToken')}
                   </span>
                 </span>

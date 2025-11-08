@@ -21,10 +21,10 @@ const isDesktop = getUiType().isDesktop;
 export function AddressInfoFrom({
   className,
 }: // account,
-{
-  className?: string;
-  account?: Account /*  | null */;
-}) {
+  {
+    className?: string;
+    account?: Account /*  | null */;
+  }) {
   const { t } = useTranslation();
 
   const { isDarkTheme } = useThemeMode();
@@ -56,7 +56,7 @@ export function AddressInfoFrom({
             className={clsx(
               'h-[58px] w-[100%] flex items-center justify-between p-[16px] ',
               isDarkTheme ? 'bg-r-neutral-card1' : 'bg-r-neutral-bg1',
-              'cursor-pointer border-[1px] border-transparent hover:border-rabby-blue-default hover:bg-r-blue-light1 rounded-[8px]'
+              'cursor-pointer border-[1px] border-transparent hover:border-rabby-green-default hover:bg-r-blue-light1 rounded-[8px]'
             )}
             onClick={() => {
               setIsShowModal(true);
@@ -97,8 +97,8 @@ export function AddressInfoFrom({
         getContainer={
           isTab || isDesktop
             ? (document.querySelector(
-                '.js-rabby-popup-container'
-              ) as HTMLDivElement) || document.body
+              '.js-rabby-popup-container'
+            ) as HTMLDivElement) || document.body
             : document.body
         }
         onChange={(val) => {

@@ -30,7 +30,7 @@ const Warper = styled.div`
 
     &:focus,
     &:hover {
-      border-color: var(--r-blue-default, #7084ff);
+      border-color: var(--r-green-default, #15f5ba);
     }
   }
   .ant-input[disabled] {

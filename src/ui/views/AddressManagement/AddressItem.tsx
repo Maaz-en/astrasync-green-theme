@@ -96,8 +96,8 @@ const AddressItem = memo(
         onDelete
           ? true
           : isCurrentAccount
-          ? false
-          : ![KEYRING_CLASS.PRIVATE_KEY].includes(type as any),
+            ? false
+            : ![KEYRING_CLASS.PRIVATE_KEY].includes(type as any),
       [type, onDelete]
     );
     const deleteAccount = async (e: React.MouseEvent<any>) => {
@@ -164,8 +164,8 @@ const AddressItem = memo(
                 ? 'bg-blue-light hover:bg-blue-light pr-0'
                 : 'group',
               !isCurrentAccount &&
-                !enableSwitch &&
-                'hover:bg-r-blue-light-1 hover:bg-opacity-[0.1]',
+              !enableSwitch &&
+              'hover:bg-r-blue-light1 hover:bg-opacity-[0.1]',
               {
                 'is-switch': enableSwitch,
               }
@@ -184,8 +184,8 @@ const AddressItem = memo(
               className={clsx(
                 'rabby-address-item-left',
                 !isCurrentAccount &&
-                  enableSwitch &&
-                  'hover:bg-r-blue-light-1 hover:bg-opacity-[0.1]',
+                enableSwitch &&
+                'hover:bg-r-blue-light1 hover:bg-opacity-[0.1]',
                 isCurrentAccount && 'w-[calc(100%-34px)] pr-0'
               )}
             >
@@ -251,7 +251,7 @@ const AddressItem = memo(
                     className={clsx('w-[14px] h-[14px] ml-4 text-14 textgre')}
                     copyClassName={clsx(
                       isCurrentAccount &&
-                        'text-r-neutral-title-2 brightness-[100]'
+                      'text-r-neutral-title-2 brightness-[100]'
                     )}
                     checkedClassName={clsx(
                       isCurrentAccount
@@ -317,9 +317,9 @@ const AddressItem = memo(
               onClick={
                 enableSwitch
                   ? (e) => {
-                      e.stopPropagation();
-                      onClick?.(e);
-                    }
+                    e.stopPropagation();
+                    onClick?.(e);
+                  }
                   : undefined
               }
             >

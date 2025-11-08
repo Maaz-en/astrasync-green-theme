@@ -37,7 +37,7 @@ export const CustomTestnetItem = ({
         'border-[1px] border-transparent rounded-[6px]',
         disabled
           ? 'opacity-50'
-          : 'hover:border-rabby-blue-default hover:bg-r-blue-light1 cursor-pointer',
+          : 'hover:border-rabby-green-default hover:bg-r-blue-light1 cursor-pointer',
         'group',
         className
       )}

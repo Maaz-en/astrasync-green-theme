@@ -24,7 +24,7 @@ const Container = styled.div`
 
   &.is-focusing,
   &:hover {
-    border-color: var(--r-blue-default, #7084ff);
+    border-color: var(--r-green-default, #15f5ba);
     border-width: 0.5px;
   }
 `;

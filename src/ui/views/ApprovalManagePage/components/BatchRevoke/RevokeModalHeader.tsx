@@ -69,7 +69,7 @@ export const RevokeModalHeader: React.FC<Props> = ({
         {(task.status === 'active' || task.status === 'paused') && (
           <LoadingSVG
             className={clsx(
-              'text-r-blue-default',
+              'text-r-green-default',
               task.status === 'paused' ? 'loading-paused' : ''
             )}
           />

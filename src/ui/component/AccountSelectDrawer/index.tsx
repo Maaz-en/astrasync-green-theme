@@ -204,7 +204,7 @@ const AccountSelectDrawer = ({
             checked={
               checkedAccount
                 ? isSameAddress(account.address, checkedAccount.address) &&
-                  checkedAccount.brandName === account.brandName
+                checkedAccount.brandName === account.brandName
                 : false
             }
           />
@@ -225,7 +225,7 @@ const AccountSelectDrawer = ({
           onClick={onCancel}
           type="ghost"
           className={clsx(
-            'text-r-blue-default',
+            'text-r-green-default',
             'border-blue-light',
             'hover:bg-[#8697FF1A] active:bg-[#0000001A]',
             'disabled:bg-transparent disabled:opacity-40 disabled:hover:bg-transparent',

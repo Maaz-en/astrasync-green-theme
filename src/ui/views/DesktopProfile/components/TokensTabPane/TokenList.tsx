@@ -57,7 +57,7 @@ export const TokenList = ({
       <div className="flex items-center justify-between py-[14px] px-[20px]">
         <div className="flex items-center gap-[16px]">
           <div className="flex items-center gap-[6px]">
-            <RcWalletIconCC className="w-[20px] h-[20px] text-r-blue-default" />
+            <RcWalletIconCC className="w-[20px] h-[20px] text-r-green-default" />
             <div className="text-r-neutral-title1 text-[15px] font-medium">
               Wallet
             </div>

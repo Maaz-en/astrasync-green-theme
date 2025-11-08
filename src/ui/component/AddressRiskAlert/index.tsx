@@ -86,10 +86,10 @@ const AuthFormItemWrapper = styled.div<{ $hasError?: boolean }>`
     }
     &:focus,
     &:hover {
-      border-color: var(--r-blue-default, #7084ff) !important;
+      border-color: var(--r-green-default, #15f5ba) !important;
     }
     ${({ $hasError }) =>
-      $hasError && 'border-color: var(--r-red-default) !important;'}
+    $hasError && 'border-color: var(--r-red-default) !important;'}
   }
 `;
 
@@ -262,7 +262,7 @@ export const AddressTypeCard = ({
                   />
                 )}
                 {inWhitelist && (
-                  <div className="absolute w-[18px] h-[18px] whitelist-guard-bordered-view text-r-blue-default">
+                  <div className="absolute w-[18px] h-[18px] whitelist-guard-bordered-view text-r-green-default">
                     <RcWhitelistGuardBordered width={18} height={18} />
                   </div>
                 )}
@@ -288,7 +288,7 @@ export const AddressTypeCard = ({
                 className={`
                         edit-pen
                         text-r-neutral-body transition-opacity duration-100 cursor-pointer
-                        hover:text-r-blue-default
+                        hover:text-r-green-default
                       `}
               >
                 <IconEditPen />
@@ -300,20 +300,20 @@ export const AddressTypeCard = ({
       {showSideDesc && (
         <div
           className={`
-            text-r-blue-default rounded-[8px] bg-r-blue-light1 
+            text-r-green-default rounded-[8px] bg-r-blue-light1 
               px-[12px] h-[32px] text-[13px] font-medium flex items-center
               whitespace-nowrap overflow-hidden text-ellipsis
           `}
         >
           {showCexInfo
             ? t('page.sendPoly.riskAlert.cexDepositAddress', {
-                cexName: cexInfo.name,
-              })
+              cexName: cexInfo.name,
+            })
             : type === KEYRING_CLASS.GNOSIS
-            ? t('page.sendPoly.riskAlert.cexAddress', {
+              ? t('page.sendPoly.riskAlert.cexAddress', {
                 cexName: BRAND_ALIAN_TYPE_TEXT[type],
               })
-            : BRAND_ALIAN_TYPE_TEXT[type]}
+              : BRAND_ALIAN_TYPE_TEXT[type]}
         </div>
       )}
     </div>

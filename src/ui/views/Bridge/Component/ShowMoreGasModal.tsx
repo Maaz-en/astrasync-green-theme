@@ -33,31 +33,31 @@ export const useGetShowMoreGasSelectVisible = () =>
 
 const useGasInfoByUI = createGlobalState<
   | {
-      externalPanelSelection: (gas: GasLevel) => void;
-      handleClickEdit: () => void;
-      gasCostUsdStr: string;
-      gasUsdList: {
-        slow: string;
-        normal: string;
-        fast: string;
-      };
-      gasIsNotEnough: {
-        slow: boolean;
-        normal: boolean;
-        fast: boolean;
-      };
-      gasAccountIsNotEnough: {
-        slow: [boolean, string];
-        normal: [boolean, string];
-        fast: [boolean, string];
-      };
-      gasAccountCost?: {
-        total_cost: number;
-        tx_cost: number;
-        gas_cost: number;
-        estimate_tx_cost: number;
-      };
-    }
+    externalPanelSelection: (gas: GasLevel) => void;
+    handleClickEdit: () => void;
+    gasCostUsdStr: string;
+    gasUsdList: {
+      slow: string;
+      normal: string;
+      fast: string;
+    };
+    gasIsNotEnough: {
+      slow: boolean;
+      normal: boolean;
+      fast: boolean;
+    };
+    gasAccountIsNotEnough: {
+      slow: [boolean, string];
+      normal: [boolean, string];
+      fast: [boolean, string];
+    };
+    gasAccountCost?: {
+      total_cost: number;
+      tx_cost: number;
+      gas_cost: number;
+      estimate_tx_cost: number;
+    };
+  }
   | undefined
 >(undefined);
 
@@ -131,7 +131,7 @@ export default function ShowMoreGasSelectModal({
   const gasAccountError =
     !!gasAccountErrorMsg &&
     gasAccountErrorMsg?.toLowerCase() !==
-      GAS_ACCOUNT_INSUFFICIENT_TIP.toLowerCase();
+    GAS_ACCOUNT_INSUFFICIENT_TIP.toLowerCase();
 
   if (!ctx?.txsCalc?.length) return null;
 
@@ -224,9 +224,9 @@ export default function ShowMoreGasSelectModal({
               costUsd = isActive
                 ? ctx.gasMethod === 'gasAccount'
                   ? calcGasAccountUsd(
-                      (gasAccountCost?.estimate_tx_cost || 0) +
-                        (gasAccountCost?.gas_cost || 0)
-                    )
+                    (gasAccountCost?.estimate_tx_cost || 0) +
+                    (gasAccountCost?.gas_cost || 0)
+                  )
                   : gasCostUsdStr
                 : costUsd;
 
@@ -242,8 +242,8 @@ export default function ShowMoreGasSelectModal({
                     'flex justify-between items-center',
                     'px-[8px] h-[48px] rounded-[6px]',
                     'cursor-pointer',
-                    'hover:bg-r-blue-light-1',
-                    isActive ? 'bg-r-blue-light-1' : 'bg-transparent'
+                    'hover:bg-r-blue-light1',
+                    isActive ? 'bg-r-blue-light1' : 'bg-transparent'
                   )}
                 >
                   <div className="flex items-center space-x-1 gap-[6px]">
@@ -265,7 +265,7 @@ export default function ShowMoreGasSelectModal({
                       </span>
                     )}
                     {isActive && (
-                      <IconGasLevelChecked className="text-r-blue-default" />
+                      <IconGasLevelChecked className="text-r-green-default" />
                     )}
                   </div>
                   {isCustom ? (

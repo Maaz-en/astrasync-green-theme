@@ -74,7 +74,7 @@ const MatrixWrapper = styled.div.withConfig<{
         font-size: 22px;
         color: var(--r-neutral-title-1, #192945);
         &:hover {
-          border-color: var(--r-blue-default, #7084ff);
+          border-color: var(--r-green-default, #15f5ba);
         }
         &:focus,
         &.ant-input-focused {
@@ -84,7 +84,7 @@ const MatrixWrapper = styled.div.withConfig<{
 
       &:not(.invalid) {
         .mnemonics-input:hover {
-          border-color: var(--r-blue-default, #7084ff);
+          border-color: var(--r-green-default, #15f5ba);
           border-right-width: 1.5px !important;
         }
       }
@@ -121,10 +121,10 @@ const MatrixWrapper = styled.div.withConfig<{
     border-bottom: 1px solid var(--r-neutral-line);
 
     ${(props) => {
-      const rowCount = props.rowCount || ROW_COUNT;
-      const totalCount = props.totalCount || DEFAULT_MEMONICS_COUNT;
+    const rowCount = props.rowCount || ROW_COUNT;
+    const totalCount = props.totalCount || DEFAULT_MEMONICS_COUNT;
 
-      return css`
+    return css`
         width: ${(1 / rowCount) * 100}%;
 
         &:nth-child(${rowCount}n) {
@@ -154,7 +154,7 @@ const MatrixWrapper = styled.div.withConfig<{
         //   border-left: 1px solid var(--r-neutral-line);
         // }
       `;
-    }}
+  }}
 
     &:hover {
       .mnemonics-input,
@@ -182,7 +182,7 @@ const MatrixWrapper = styled.div.withConfig<{
 
     &:focus,
     &.ant-input-focused {
-      border-color: var(--r-blue-default, #7084ff);
+      border-color: var(--r-green-default, #15f5ba);
       border-width: 1.5px;
       border-right-width: 1.5px !important;
       background-color: var(--r-neutral-bg-1, #fff);
@@ -456,7 +456,7 @@ function MnemonicsInputs({
                         values={{ count }}
                       >
                         I have a
-                        <b style={{ color: 'var(--r-blue-default, #7084ff)' }}>
+                        <b style={{ color: 'var(--r-green-default, #15f5ba)' }}>
                           {{ count }}
                         </b>
                         -word phrase
@@ -484,7 +484,7 @@ function MnemonicsInputs({
                         values={{ count }}
                       >
                         I have a
-                        <b style={{ color: 'var(--r-blue-default, #7084ff)' }}>
+                        <b style={{ color: 'var(--r-green-default, #15f5ba)' }}>
                           {{ count }}
                         </b>
                         -word phrase and Passphrase
@@ -516,7 +516,7 @@ function MnemonicsInputs({
                         values={{ SLIP39: 'SLIP 39' }}
                       >
                         <b
-                          style={{ color: 'var(--r-blue-default, #7084ff)' }}
+                          style={{ color: 'var(--r-green-default, #15f5ba)' }}
                         ></b>
                       </Trans>
                     </div>
@@ -571,7 +571,7 @@ function MnemonicsInputs({
             className={clsx(
               'right flex items-center cursor-pointer',
               newUserImport &&
-                'min-w-max pb-[2px] hover:bg-r-blue-disable rounded-[1px]'
+              'min-w-max pb-[2px] hover:bg-r-blue-disable rounded-[1px]'
             )}
             onClick={() => {
               clearAll();
@@ -579,7 +579,7 @@ function MnemonicsInputs({
           >
             <RcIconClearAll
               viewBox="0 0 18 18"
-              className="w-[18px] h-[18px] text-rabby-blue-default"
+              className="w-[18px] h-[18px] text-rabby-green-default"
             />
             {!newUserImport && (
               <span className="ml-[6px]">

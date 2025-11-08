@@ -47,7 +47,7 @@ const Warper = styled.div`
 
     .ant-input-affix-wrapper:focus,
     .ant-input-affix-wrapper-focused {
-      border-color: var(--r-blue-default);
+      border-color: var(--r-green-default);
     }
   }
 
@@ -272,17 +272,17 @@ export const AccountSelectorModal = ({
                       background: 'var(--r-neutral-card1, #FFF)',
                       ...(isGroupFirst
                         ? {
-                            borderTopLeftRadius: 8,
-                            borderTopRightRadius: 8,
-                          }
+                          borderTopLeftRadius: 8,
+                          borderTopRightRadius: 8,
+                        }
                         : {}),
                       ...(isGroupLast
                         ? {
-                            borderBottomLeftRadius: 8,
-                            borderBottomRightRadius: 8,
-                            marginBottom: 16,
-                            borderBottom: 'none',
-                          }
+                          borderBottomLeftRadius: 8,
+                          borderBottomRightRadius: 8,
+                          marginBottom: 16,
+                          borderBottom: 'none',
+                        }
                         : {}),
                     }}
                   >

@@ -80,7 +80,7 @@ const ApproveNFTCollection = ({
           </Row>
           <Row>
             {isTestnet ? (
-              <div className="cursor-pointer group-hover:underline hover:text-r-blue-default">
+              <div className="cursor-pointer group-hover:underline hover:text-r-green-default">
                 {actionData?.collection?.name ?? '-'}
               </div>
             ) : (
@@ -91,7 +91,7 @@ const ApproveNFTCollection = ({
                   chain,
                 }}
               >
-                <div className="cursor-pointer group-hover:underline hover:text-r-blue-default">
+                <div className="cursor-pointer group-hover:underline hover:text-r-green-default">
                   {actionData?.collection?.name ?? '-'}
                 </div>
               </ViewMore>

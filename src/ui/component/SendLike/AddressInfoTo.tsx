@@ -81,15 +81,15 @@ export function AddressInfoTo({
 
     ret.cexInfoText = ret.showCexInfo
       ? t('page.selectToAddress.riskAlert.cexDepositAddress', {
-          cexName: cexInfo?.name,
-        })
+        cexName: cexInfo?.name,
+      })
       : toAccount?.type === KEYRING_CLASS.GNOSIS
-      ? t('page.selectToAddress.riskAlert.cexAddress', {
+        ? t('page.selectToAddress.riskAlert.cexAddress', {
           cexName: BRAND_ALIAN_TYPE_TEXT[toAccount?.type],
         })
-      : toAccount?.type
-      ? BRAND_ALIAN_TYPE_TEXT[toAccount?.type]
-      : '';
+        : toAccount?.type
+          ? BRAND_ALIAN_TYPE_TEXT[toAccount?.type]
+          : '';
 
     // ret.showBorderdDesc = ret.showCexInfo || toAccount?.type === KEYRING_CLASS.GNOSIS;
     ret.showBorderdDesc = false;
@@ -142,7 +142,7 @@ export function AddressInfoTo({
             className={clsx(
               'h-[58px] w-[100%] flex items-center justify-between p-[16px] ',
               isDarkTheme ? 'bg-r-neutral-card1' : 'bg-r-neutral-bg1',
-              'cursor-pointer border-[1px] border-transparent hover:border-rabby-blue-default hover:bg-r-blue-light1 rounded-[8px]'
+              'cursor-pointer border-[1px] border-transparent hover:border-rabby-green-default hover:bg-r-blue-light1 rounded-[8px]'
             )}
             onClick={onClick}
           >
@@ -176,7 +176,7 @@ export function AddressInfoTo({
                     />
                   )}
                   {inWhitelist && (
-                    <div className="absolute w-[18px] h-[18px] whitelist-guard-bordered-view text-r-blue-default">
+                    <div className="absolute w-[18px] h-[18px] whitelist-guard-bordered-view text-r-green-default">
                       <RcWhitelistGuardBordered
                         width={18}
                         height={18}
@@ -199,7 +199,7 @@ export function AddressInfoTo({
                               'flex items-center justify-center',
                               'rounded-[8px] bg-r-blue-light1',
                               'px-[12px] h-[32px]',
-                              'text-[13px] font-medium text-r-blue-default whitespace-nowrap overflow-hidden text-ellipsis'
+                              'text-[13px] font-medium text-r-green-default whitespace-nowrap overflow-hidden text-ellipsis'
                             )}
                           >
                             {cexInfoText}

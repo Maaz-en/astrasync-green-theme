@@ -61,8 +61,8 @@ export const SwapTokenModal: React.FC<
                     'px-[28px] py-[8px] text-center',
                     'text-15 font-medium',
                     isActive
-                      ? 'bg-r-neutral-card-1 text-r-blue-default shadow-sm'
-                      : 'text-r-neutral-body hover:text-r-blue-default'
+                      ? 'bg-r-neutral-card-1 text-r-green-default shadow-sm'
+                      : 'text-r-neutral-body hover:text-r-green-default'
                   )}
                 >
                   {tab.label}

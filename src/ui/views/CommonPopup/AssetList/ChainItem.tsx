@@ -61,7 +61,7 @@ export const ChainItem: React.FC<Props> = ({
       </TooltipWithMagnetArrow>
       <span
         className={clsx(
-          'text-13 font-medium text-r-neutral-title-1 hover:text-r-blue-default',
+          'text-13 font-medium text-r-neutral-title-1 hover:text-r-green-default',
           {
             'opacity-30': inactive,
           }

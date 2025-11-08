@@ -59,11 +59,11 @@ export const ResetConfirm: React.FC<{
         <ul className="mt-12 list-disc pl-16 mb-0">
           {[
             keyringTypes.some((type) => HARDWARE_TYPES.includes(type as any)) &&
-              t('page.forgotPassword.reset.tip.hardware'),
+            t('page.forgotPassword.reset.tip.hardware'),
             keyringTypes.some((type) => type === KEYRING_CLASS.GNOSIS) &&
-              t('page.forgotPassword.reset.tip.safe'),
+            t('page.forgotPassword.reset.tip.safe'),
             keyringTypes.some((type) => type === KEYRING_CLASS.WATCH) &&
-              t('page.forgotPassword.reset.tip.watch'),
+            t('page.forgotPassword.reset.tip.watch'),
             t('page.forgotPassword.reset.tip.whitelist'),
             t('page.forgotPassword.reset.tip.records'),
           ]
@@ -100,7 +100,7 @@ export const ResetConfirm: React.FC<{
           placeholder="RESET"
           className={clsx(
             'h-[52px] rounded-[8px]',
-            'border-rabby-neutral-line bg-r-neutral-bg1 hover:border-rabby-blue-default focus:border-rabby-blue-default',
+            'border-rabby-neutral-line bg-r-neutral-bg1 hover:border-rabby-green-default focus:border-rabby-green-default',
             'text-r-neutral-title1 text-15 placeholder-r-neutral-foot placeholder-opacity-70'
           )}
           size="large"

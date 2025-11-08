@@ -119,7 +119,7 @@ export const CustomTestnetAssetListContainer: React.FC<Props> = ({
               className={clsx(
                 'rounded-[6px] bg-r-neutral-card1 px-[9px] py-[7px] cursor-pointer',
                 'border-[1px] border-transparent min-w-[82px] text-center',
-                'hover:border-rabby-blue-default hover:bg-r-blue-light1'
+                'hover:border-rabby-green-default hover:bg-r-blue-light1'
               )}
             >
               <div
@@ -147,7 +147,7 @@ export const CustomTestnetAssetListContainer: React.FC<Props> = ({
               className={clsx(
                 'rounded-[6px] bg-r-neutral-card1 px-[9px] py-[7px] cursor-pointer',
                 'border-[1px] border-transparent min-w-[82px] text-center',
-                'hover:border-rabby-blue-default hover:bg-r-blue-light1'
+                'hover:border-rabby-green-default hover:bg-r-blue-light1'
               )}
             >
               <div
@@ -228,8 +228,8 @@ export const CustomTestnetAssetListContainer: React.FC<Props> = ({
         maskStyle={
           isDarkTheme
             ? {
-                backgroundColor: 'transparent',
-              }
+              backgroundColor: 'transparent',
+            }
             : undefined
         }
       />

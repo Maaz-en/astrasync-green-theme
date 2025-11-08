@@ -191,10 +191,10 @@ export default function TabWhitelist({
               }}
               type="primary"
               className={clsx(
-                'bg-transparent w-full shadow-none h-[48px] border-rabby-blue-default hover:before:hidden'
+                'bg-transparent w-full shadow-none h-[48px] border-rabby-green-default hover:before:hidden'
               )}
             >
-              <div className="flex items-center justify-center space-x-6 text-r-blue-default">
+              <div className="flex items-center justify-center space-x-6 text-r-green-default">
                 <IconAdd />
                 <span
                   className="text-[13px] font-medium"

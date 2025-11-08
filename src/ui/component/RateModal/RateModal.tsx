@@ -29,7 +29,7 @@ const DASHED_LINE_STYLE = {
   opacity: 0.5,
   height: 0,
   width: '100%',
-  borderBottom: '1px dashed var(--r-blue-default, #7084FF)',
+  borderBottom: '1px dashed var(--r-green-default, #15f5ba)',
 };
 
 function useForceDisableRateGuideOnLaunch(modalShow: boolean) {
@@ -243,7 +243,7 @@ export default function RateModal() {
                 className={clsx(
                   'w-[100%] h-[180px] rounded-[8px] p-[12px]',
                   'text-[13px] text-[400] text-r-neutral-title-1',
-                  'bg-r-neutral-card-1 border-rabby-blue-default border-[1px] border-solid',
+                  'bg-r-neutral-card-1 border-rabby-green-default border-[1px] border-solid',
                   feedbackOverLimit && 'border-rabby-red-default'
                 )}
                 // maxLength={FEEDBACK_LEN_LIMIT}

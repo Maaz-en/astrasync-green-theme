@@ -38,9 +38,9 @@ const SlippageItem = styled.div`
 
   &:hover,
   &.active {
-    color: var(--r-blue-default, #7084ff);
-    background: var(--r-blue-light1, #eef1ff);
-    border: 1px solid var(--r-blue-default, #7084ff);
+    color: var(--r-green-default, #15f5ba);
+    background: #58c66945;
+    border: 1px solid #58c66945;
   }
 
   &.error,
@@ -265,7 +265,7 @@ export const BridgeSlippage = memo((props: BridgeSlippageProps) => {
         <span className="font-medium text-r-neutral-title-1 inline-flex items-center">
           <span
             className={clsx(
-              tips ? 'text-r-red-default' : 'text-r-blue-default'
+              tips ? 'text-r-red-default' : 'text-r-green-default'
             )}
           >
             {type === 'swap' && autoSlippage

@@ -26,7 +26,7 @@ export const EmptyWhitelistHolder = ({ onAddWhitelist }: IProps) => {
         </div>
       </div>
       <div
-        className={`mt-[47px] font-medium text-[16px] text-r-blue-default text-center w-full
+        className={`mt-[47px] font-medium text-[16px] text-r-green-default text-center w-full
           border border-r-blue-default rounded-[8px]
           h-[48px] leading-[48px] cursor-pointer
           hover:bg-r-blue-light1

@@ -109,11 +109,11 @@ export const SubmitActions: React.FC<Props> = ({
               style={
                 gasLessThemeColor
                   ? {
-                      '--gas-theme-color': gasLessThemeColor,
-                      '--gas-bg-color': isGasNotEnough
-                        ? 'rgba(112, 132, 255,0.4)'
-                        : 'var(--r-blue-default, #7084ff)',
-                    }
+                    '--gas-theme-color': gasLessThemeColor,
+                    '--gas-bg-color': isGasNotEnough
+                      ? 'rgba(112, 132, 255,0.4)'
+                      : 'var(--r-green-default, #15f5ba)',
+                  }
                   : {}
               }
               onClick={handleClickSign}

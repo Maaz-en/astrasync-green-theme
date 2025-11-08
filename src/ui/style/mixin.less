@@ -26,6 +26,7 @@
   0% {
     transform: rotate(0deg);
   }
+
   100% {
     transform: rotate(360deg);
   }
@@ -39,6 +40,7 @@
     padding-left: 1px;
     padding-right: 1px;
   }
+
   &::-webkit-scrollbar-thumb {
     // background-color: rgba(193, 193, 193, 0.7);
     background-color: rgba(var(--r-neutral-foot-rgb), 0.5);
@@ -54,6 +56,7 @@
     padding-left: 1px;
     padding-right: 1px;
   }
+
   &::-webkit-scrollbar-thumb {
     background-color: var(--rb-neutral-line, #e0e5ec);
     border-radius: 1000px;
@@ -67,11 +70,12 @@
 }
 
 .light-style-disabled-btn() {
+
   &:hover,
   &:focus,
   &:active,
   & {
-    background: var(--r-blue-disable, rgba(112, 132, 255, 0.5));
+    background: var(--rb-green-disable, rgba(88, 198, 105, 0.27));
     border-color: transparent;
   }
 }
@@ -82,10 +86,12 @@
     background: var(--r-neutral-card-1, #fff);
     color: var(--r-neutral-title-1, #192945);
   }
+
   // ant-input with addonAfter
   .ant-form-item-control-input-content .ant-input-group-wrapper .ant-input {
     background: transparent;
   }
+
   .ant-input-number {
     border-color: transparent;
     background: var(--r-neutral-card-1, #fff);
@@ -112,16 +118,19 @@
 
   .ant-input-suffix {
     color: var(--r-neutral-foot);
+
     .anticon-close-circle {
       color: var(--r-neutral-foot);
     }
   }
+
   // .ant-form-item-explain:not(.ant-form-item-explain-error) {
   //   color: var(--r-neutral-title-1);
   // }
 }
 
 .override-ant-form-item-input-has-error() {
+
   .ant-form-item-has-error .ant-input,
   .ant-form-item-has-error .ant-input-affix-wrapper,
   .ant-form-item-has-error .ant-input:hover,
@@ -138,6 +147,7 @@
   }
 
   .ant-form-item-has-error .ant-input {
+
     &,
     &:hover {
       background-color: var(--r-neutral-card-1, #fff) !important;
@@ -154,6 +164,7 @@
     background: var(--r-neutral-card-2, rgba(255, 255, 255, 0.06));
     color: var(--r-neutral-title-1, #f7fafc);
   }
+
   .ant-input-number {
     border: 1px solid var(--r-neutral-line, rgba(255, 255, 255, 0.1));
     background: var(--r-neutral-card-2, rgba(255, 255, 255, 0.06));
@@ -163,6 +174,7 @@
       background-color: transparent;
     }
   }
+
   // .ant-form-item-explain:not(.ant-form-item-explain-error) {
   //   color: var(--r-neutral-title-1);
   // }

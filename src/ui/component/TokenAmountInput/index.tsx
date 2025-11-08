@@ -141,7 +141,7 @@ const TokenAmountInput = ({
         cancelText: t('global.cancelButton'),
         cancelButtonProps: {
           type: 'ghost',
-          className: 'text-r-blue-default border-r-blue-default',
+          className: 'text-r-green-default border-r-blue-default',
         },
         onOk() {
           if (cexId) {

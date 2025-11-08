@@ -53,7 +53,7 @@ export default function RateModalTriggerOnSettings({
   useEffect(() => {
     if (!shouldShowRateGuideOnHome) return;
 
-    ga4.fireEvent('Rate_Show', { event_category: 'Rate Rabby' });
+    ga4.fireEvent('Rate_Show', { event_category: 'Rate TxCity' });
   }, [shouldShowRateGuideOnHome]);
 
   const {
@@ -67,7 +67,7 @@ export default function RateModalTriggerOnSettings({
       style={{ height: '90px' }}
       className={clsx(
         'flex items-center justify-center flex-col',
-        'max-w-[360px] w-[100%] bg-r-blue-light-1 rounded-[6px]',
+        'max-w-[360px] w-[100%] bg-r-blue-light1 rounded-[6px]',
         'relative',
         className
       )}
@@ -121,7 +121,7 @@ export default function RateModalTriggerOnSettings({
               });
 
               ga4.fireEvent(`Rate_Star_${starToText(userSelectedStar)}`, {
-                event_category: 'Rate Rabby',
+                event_category: 'Rate TxCity',
               });
             }}
           />

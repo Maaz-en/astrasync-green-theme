@@ -316,8 +316,8 @@ function AccountItem(props: {
   const positionAllPnl = useMemo(() => {
     return info?.assetPositions?.length
       ? info?.assetPositions?.reduce((acc, asset) => {
-          return acc + Number(asset.position.unrealizedPnl || 0);
-        }, 0) || 0
+        return acc + Number(asset.position.unrealizedPnl || 0);
+      }, 0) || 0
       : null;
   }, [info?.assetPositions]);
 
@@ -389,7 +389,7 @@ function AccountItem(props: {
             {isCurrent ? (
               <RcIconChecked className="text-r-green-default w-[16px] h-[16px]" />
             ) : isLogin ? null : isLastUsed ? (
-              <span className="text-[11px] leading-[13px] px-6 py-2 bg-r-blue-light1 rounded-[4px] font-medium text-r-blue-default">
+              <span className="text-[11px] leading-[13px] px-6 py-2 bg-r-blue-light1 rounded-[4px] font-medium text-r-green-default">
                 {t('page.perps.lastUsed')}
               </span>
             ) : null}

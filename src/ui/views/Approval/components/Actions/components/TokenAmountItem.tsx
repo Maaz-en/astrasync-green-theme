@@ -75,7 +75,7 @@ export const TokenAmountItem: React.FC<Props> = ({
               </div>
               {onEdit ? (
                 <span className="text-blue-light text-14 font-medium ml-4 hover:underline">
-                  <IconEditPen className="text-r-blue-default" />
+                  <IconEditPen className="text-r-green-default" />
                 </span>
               ) : null}
             </div>

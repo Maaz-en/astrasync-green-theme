@@ -564,7 +564,7 @@ const TokenSelector = ({
                       className={clsx(
                         'flex items-center justify-center gap-6',
                         'cursor-pointer py-8 px-12 rounded-[8px]',
-                        'bg-r-neutral-card1 hover:bg-r-blue-light-1',
+                        'bg-r-neutral-card1 hover:bg-r-blue-light1',
                         'text-15 text-r-neutral-title1 font-medium'
                       )}
                       onClick={() => onConfirm(token)}
@@ -587,13 +587,13 @@ const TokenSelector = ({
             {isEmpty
               ? NoDataUI
               : displayList.map((token) => {
-                  return commonItemRender(
-                    token,
-                    type,
-                    undefined,
-                    disableItemCheck
-                  );
-                })}
+                return commonItemRender(
+                  token,
+                  type,
+                  undefined,
+                  disableItemCheck
+                );
+              })}
           </ul>
         ) : (
           <ul className={clsx('token-list', { empty: isEmpty })}>
@@ -604,13 +604,13 @@ const TokenSelector = ({
             {isEmpty
               ? NoDataUI
               : displayList.map((token) => {
-                  return commonItemRender(
-                    token,
-                    type,
-                    undefined,
-                    disableItemCheck
-                  );
-                })}
+                return commonItemRender(
+                  token,
+                  type,
+                  undefined,
+                  disableItemCheck
+                );
+              })}
           </ul>
         )}
       </Drawer>

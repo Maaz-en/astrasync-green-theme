@@ -270,10 +270,10 @@ export const TokenCharts = ({ token: _token, className }: TokenChartsProps) => {
                 key={e.key}
                 className={clsx(
                   'pb-6 cursor-pointer',
-                  'hover:text-r-blue-default',
+                  'hover:text-r-green-default',
                   'border-b-[2px] border-solid ',
                   priceType === e.key
-                    ? 'text-r-blue-default border-rabby-blue-default'
+                    ? 'text-r-green-default border-rabby-green-default'
                     : 'border-transparent'
                 )}
                 onClick={() => {
@@ -306,8 +306,8 @@ export const TokenCharts = ({ token: _token, className }: TokenChartsProps) => {
               {unHold || !data?.list.length
                 ? ''
                 : displayItem?.isLoss
-                ? '-'
-                : '+'}
+                  ? '-'
+                  : '+'}
               {displayItem.changePercent}
               {curveHoverPoint ? `(${curveHoverPoint?.change})` : ''}
             </div>

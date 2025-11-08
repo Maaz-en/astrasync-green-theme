@@ -159,6 +159,11 @@ module.exports = {
         [`${rabbyAppCssPrefix.replace(/\-$/, '')}`]: rabbyAppColors.auto,
         [`light-${rabbyAppCssPrefix.replace(/\-$/, '')}`]: rabbyAppColors.light,
         [`dark-${rabbyAppCssPrefix.replace(/\-$/, '')}`]: rabbyAppColors.dark,
+        'r-blue-light1': '#58c66945',
+        'blue-light': '#58c66945',
+        'r-blue-light-2': '#58c66945',
+        'rabby-blue-light1': '#58c66945',
+
       },
     },
   },

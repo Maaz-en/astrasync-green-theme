@@ -53,17 +53,17 @@ export const SelectAddressItem: React.FC<{
       title={
         disabled === BAN_REASONS.NOT_ALLOWED
           ? t('page.syncToMobile.disableSelectAddress', {
-              type: account.type,
-            })
+            type: account.type,
+          })
           : disabled === BAN_REASONS.HAS_PASSPHRASE
-          ? t('page.syncToMobile.disableSelectAddressWithPassphrase', {
+            ? t('page.syncToMobile.disableSelectAddressWithPassphrase', {
               type: account.type,
             })
-          : disabled === BAN_REASONS.IS_SLIP39
-          ? t('page.syncToMobile.disableSelectAddressWithSlip39', {
-              type: account.type,
-            })
-          : ''
+            : disabled === BAN_REASONS.IS_SLIP39
+              ? t('page.syncToMobile.disableSelectAddressWithSlip39', {
+                type: account.type,
+              })
+              : ''
       }
     >
       <div
@@ -73,8 +73,8 @@ export const SelectAddressItem: React.FC<{
           'bg-r-neutral-card1',
           'py-[11px] px-[16px] rounded-[8px]',
           'border border-transparent border-solid',
-          'hover:bg-r-blue-light1 hover:border-rabby-blue-default',
-          checked && 'bg-r-blue-light1 border-rabby-blue-default',
+          'hover:bg-r-blue-light1 hover:border-rabby-green-default',
+          checked && 'bg-r-blue-light1 border-rabby-green-default',
           disabled && 'cursor-not-allowed opacity-50',
           className
         )}

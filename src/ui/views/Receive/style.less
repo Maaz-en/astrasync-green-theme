@@ -2,13 +2,14 @@
 
 .page-receive {
   padding: 0 20px;
-  background-color: var(--r-blue-default, #7084ff);
+  background-color: var(--r-green-default, #15f5ba);
   height: 100%;
 
   &-modal {
     .ant-modal-body {
       padding: 0;
     }
+
     .ant-modal-confirm-content {
       background: var(--r-neutral-bg1);
       margin: 0;
@@ -49,21 +50,26 @@
     min-height: 90px;
     align-items: flex-start;
     gap: 8px;
+
     .icon-back path {
       fill: #fff;
     }
+
     &-left,
     &-right {
       padding-top: 6px;
       width: 24px;
       flex-shrink: 0;
     }
+
     &-right {
       text-align: right;
+
       img {
         display: inline-block;
       }
     }
+
     &-content {
       background: rgba(255, 255, 255, 0.12);
       backdrop-filter: blur(40px);
@@ -76,13 +82,16 @@
   .account {
     display: flex;
     gap: 8px;
+
     &-content {
       overflow: hidden;
     }
+
     &-icon {
       width: 20px;
       height: 20px;
     }
+
     &-name {
       font-weight: 500;
       font-size: 15px;
@@ -90,6 +99,7 @@
       color: #ffffff;
       .ellipsis();
     }
+
     &-balance {
       font-weight: 400;
       font-size: 13px;
@@ -98,6 +108,7 @@
       color: #ffffff;
       opacity: 0.6;
     }
+
     &-type {
       font-size: 12px;
       line-height: 14px;
@@ -105,6 +116,7 @@
       opacity: 0.6;
       margin-top: 2px;
     }
+
     .row {
       display: flex;
       gap: 6px;
@@ -118,6 +130,7 @@
     left: 0;
     right: 0;
     padding-bottom: 32px;
+
     img {
       margin: auto;
     }
@@ -148,6 +161,7 @@
       margin-bottom: 32px;
       background-color: #fff;
     }
+
     &-address {
       font-size: 14px;
       line-height: 16px;
@@ -157,6 +171,7 @@
       margin-bottom: 16px;
       text-align: center;
     }
+
     &-btn {
       background: var(--r-neutral-card-2);
       border-radius: 4px;
@@ -171,6 +186,7 @@
       font-size: 13px;
       line-height: 15px;
       color: var(--r-neutral-title-1);
+
       &:active {
         background-color: rgba(var(--r-neutral-card-2-rbg), 0.7);
       }

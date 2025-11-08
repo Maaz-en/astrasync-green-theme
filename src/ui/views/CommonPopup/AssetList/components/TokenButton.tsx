@@ -63,7 +63,7 @@ export function SpecialTokenListPopup({
             {linkText && (
               <div
                 onClick={onClickLink}
-                className="text-r-blue-default underline cursor-pointer"
+                className="text-r-green-default underline cursor-pointer"
               >
                 {linkText}
               </div>

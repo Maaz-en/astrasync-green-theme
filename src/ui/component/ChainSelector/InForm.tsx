@@ -39,10 +39,10 @@ const ChainGlobalStyle = createGlobalStyle`
         font-weight: 500;
       }
       .ant-btn-ghost {
-        border-color: var(--r-blue-default);
-        color: var(--r-blue-default);
+        border-color: var(--r-green-default);
+        color: var(--r-green-default);
         &:hover {
-          background: var(--r-blue-light1, #eef1ff) !important;
+          background: #58c66945 !important;
         }
       }
     }
@@ -103,7 +103,7 @@ const ChainWrapper = styled.div`
 
     &:hover {
       &::before {
-        border: 1px solid var(--r-blue-default, #7084ff);
+        border: 1px solid var(--r-green-default, #15f5ba);
       }
     }
 
@@ -113,7 +113,7 @@ const ChainWrapper = styled.div`
     }
   }
   &:hover {
-    background: var(--r-blue-light2, #eef1ff);
+    background: #58c66945;
   }
   & > {
     .down {
@@ -291,7 +291,7 @@ export default function ChainSelectorInForm({
           cancelText: t('global.cancelButton'),
           cancelButtonProps: {
             type: 'ghost',
-            className: 'text-r-blue-default border-r-blue-default',
+            className: 'text-r-green-default border-r-blue-default',
           },
           onOk() {
             handleChange(value);

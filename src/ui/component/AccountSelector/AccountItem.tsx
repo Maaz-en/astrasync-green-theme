@@ -67,7 +67,7 @@ const HoverShowEditPenWrapper = styled.div<{ hideBalance?: boolean }>`
       display: block;
       color: var(--r-neutral-body) !important;
       &:hover {
-        color: var(--r-blue-default) !important;
+        color: var(--r-green-default) !important;
       }
     }
   }
@@ -259,7 +259,7 @@ export const AccountItem = memo(
           'border-[1px] border-solid border-transparent rounded-[8px]',
           disabled
             ? 'cursor-default'
-            : 'cursor-pointer hover:border-rabby-blue-default hover:bg-r-blue-light1'
+            : 'cursor-pointer hover:border-rabby-green-default hover:bg-r-blue-light1',
         )}
         style={style}
         onClick={handleClick}
@@ -270,9 +270,9 @@ export const AccountItem = memo(
           title={
             !showWhitelistIcon
               ? formatAddressTooltip(
-                  type,
-                  BRAND_ALIAN_TYPE_TEXT[brandName] || brandName
-                )
+                type,
+                BRAND_ALIAN_TYPE_TEXT[brandName] || brandName
+              )
               : ''
           }
         >
@@ -286,7 +286,7 @@ export const AccountItem = memo(
                 overlayClassName="rectangle addressType__tooltip"
                 title="Whitelist Address"
               >
-                <div className="absolute w-[18px] h-[18px] whitelist-guard-bordered-view text-r-blue-default">
+                <div className="absolute w-[18px] h-[18px] whitelist-guard-bordered-view text-r-green-default">
                   <RcWhitelistGuardBordered className="w-[18px] h-[18px]" />
                 </div>
               </Tooltip>
@@ -326,7 +326,7 @@ export const AccountItem = memo(
                       className={`
                         edit-pen
                         text-r-neutral-body transition-opacity duration-100 cursor-pointer
-                        hover:text-r-blue-default
+                        hover:text-r-green-default
                       `}
                     >
                       <IconEditPen />

@@ -283,8 +283,8 @@ function getColumnsForContract({
                   </p>
                 </div>
               }
-              // placement='topRight'
-              // visible
+            // placement='topRight'
+            // visible
             >
               <ThemeIcon
                 className={clsx(
@@ -327,7 +327,7 @@ function getColumnsForContract({
         const isWarning =
           !isDanger &&
           row.$contractRiskEvaluation.extra.clientSpendScore >=
-            RiskNumMap.warning;
+          RiskNumMap.warning;
 
         const isRisk = isDanger || isWarning;
 
@@ -362,12 +362,12 @@ function getColumnsForContract({
             }
             {...(!isDanger &&
               !isWarning && {
-                visible: false,
-              })}
-            // // leave here for debug
-            // {...(isDanger || isWarning) && {
-            //   visible: true,
-            // }}
+              visible: false,
+            })}
+          // // leave here for debug
+          // {...(isDanger || isWarning) && {
+          //   visible: true,
+          // }}
           >
             <span
               className={clsx(isRisk && 'J-risk-cell__text', {
@@ -420,7 +420,7 @@ function getColumnsForContract({
         const isWarning =
           !isDanger &&
           row.$contractRiskEvaluation.extra.clientApprovalScore >=
-            RiskNumMap.warning;
+          RiskNumMap.warning;
 
         const isRisk = isDanger || isWarning;
 
@@ -458,12 +458,12 @@ function getColumnsForContract({
             }
             {...(!isDanger &&
               !isWarning && {
-                visible: false,
-              })}
-            // // leave here for debug
-            // {...(isDanger || isWarning) && {
-            //   visible: true,
-            // }}
+              visible: false,
+            })}
+          // // leave here for debug
+          // {...(isDanger || isWarning) && {
+          //   visible: true,
+          // }}
           >
             <span
               className={clsx(isRisk && 'J-risk-cell__text', {
@@ -1207,7 +1207,7 @@ function TableByEIP7702({
         columns={getColumnsForEIP7702({
           // sortedInfo,
           selectedRows,
-          onChangeSelected: (item: EIP7702Delegated[]) => {},
+          onChangeSelected: (item: EIP7702Delegated[]) => { },
           toggleSelectAll,
           isSelectedAll,
           isIndeterminate,
@@ -1218,15 +1218,15 @@ function TableByEIP7702({
           emptyStatus === '7702'
             ? t('page.approvals.component.table.bodyEmpty.7702')
             : emptyStatus === 'no-matched'
-            ? t('page.approvals.component.table.bodyEmpty.noMatchText')
-            : t('page.approvals.component.table.bodyEmpty.noDataText')
+              ? t('page.approvals.component.table.bodyEmpty.noMatchText')
+              : t('page.approvals.component.table.bodyEmpty.noDataText')
         }
         dataSource={dataSource}
         scroll={{ y: containerHeight, x: '100%' }}
         onClickRow={onClickRowInspection}
 
-        // getRowHeight={(row) => ROW_HEIGHT}
-        // onChange={handleChange}
+      // getRowHeight={(row) => ROW_HEIGHT}
+      // onChange={handleChange}
       />
     </>
   );
@@ -1240,7 +1240,7 @@ const ApprovalManagePage = ({
   desktopChain?: CHAINS_ENUM;
 }) => {
   if (!isDesktop) {
-    useTitle('Approvals - Rabby Wallet');
+    useTitle('Approvals - TxCity Wallet');
     useReloadPageOnCurrentAccountChanged();
   }
 
@@ -1460,9 +1460,8 @@ const ApprovalManagePage = ({
                       {
                         key: 'eip-7702',
                         // 'By EIP-7702'
-                        label: `${t('page.approvals.tab-switch.eip-7702')} (${
-                          delegationAddresses?.length || 0
-                        })`,
+                        label: `${t('page.approvals.tab-switch.eip-7702')} (${delegationAddresses?.length || 0
+                          })`,
                       },
                     ] as const
                   }
@@ -1474,7 +1473,7 @@ const ApprovalManagePage = ({
                   }}
                   className={clsx(
                     isDesktop &&
-                      'bg-transparent p-2 rounded-[8px] border-[0.5px] border-solid border-rabby-neutral-line'
+                    'bg-transparent p-2 rounded-[8px] border-[0.5px] border-solid border-rabby-neutral-line'
                   )}
                   itemClassname="text-[15px] w-[128px] h-[40px]"
                   itemClassnameActive={
@@ -1483,7 +1482,7 @@ const ApprovalManagePage = ({
                       : 'bg-r-neutral-bg-1'
                   }
                   itemClassnameInActive={
-                    'text-r-neutral-body hover:text-r-blue-default'
+                    'text-r-neutral-body hover:text-r-green-default'
                   }
                 />
 
@@ -1579,7 +1578,7 @@ const ApprovalManagePage = ({
                   }}
                   isSelectedAll={
                     delegationAddresses?.length ===
-                      eip7702SelectedRows.length &&
+                    eip7702SelectedRows.length &&
                     eip7702SelectedRows.length > 0
                   }
                   isIndeterminate={

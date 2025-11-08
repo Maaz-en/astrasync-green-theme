@@ -28,8 +28,8 @@ export const NoActionBody: React.FC<Props> = ({
           <div className="text-r-neutral-foot text-center">
             {requestedCount > 1
               ? t('page.switchChain.requestsReceivedPlural', {
-                  count: requestedCount,
-                })
+                count: requestedCount,
+              })
               : t('page.switchChain.requestsReceived')}
           </div>
         ) : (
@@ -50,7 +50,7 @@ export const NoActionBody: React.FC<Props> = ({
             ) : (
               <IconEmail className="w-16" />
             )}
-            <span className="text-r-blue-default">
+            <span className="text-r-green-default">
               {t('page.switchChain.requestRabbyToSupport')}
             </span>
           </div>

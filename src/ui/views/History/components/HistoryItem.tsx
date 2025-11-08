@@ -67,7 +67,7 @@ function ViewMessageTriggerForEoa({
     >
       <span
         {...props}
-        className="cursor-pointer bg-r-blue-light-1 w-14 h-14 ml-[8px] flex items-center justify-center padding-2 rounded-[2px]"
+        className="cursor-pointer bg-r-blue-light1 w-14 h-14 ml-[8px] flex items-center justify-center padding-2 rounded-[2px]"
         onClick={() => {
           if (!utf8Data) return;
 
@@ -133,7 +133,7 @@ function ViewMessageTriggerForContract({
         >
           <span
             {...props}
-            className="cursor-pointer bg-r-blue-light-1 w-14 h-14 ml-[8px] flex items-center justify-center padding-2 rounded-[2px]"
+            className="cursor-pointer bg-r-blue-light1 w-14 h-14 ml-[8px] flex items-center justify-center padding-2 rounded-[2px]"
             onClick={() => {
               if (loadingExplainError) return;
 

@@ -54,17 +54,17 @@ export const GasAccountLoginCard = ({
     <>
       <GasAccountWrapperBg className="mb-[16px] flex flex-col items-center h-[310px] bg-r-neutral-card1 rounded-[8px] p-16 relative">
         <GasAccountBlueLogo className="mb-8" />
-        <div className="relative flex text-[17px] font-medium text-r-blue-default">
+        <div className="relative flex text-[17px] font-medium text-r-green-default">
           <RcIconQuoteStart
             viewBox="0 0 11 9"
             className="absolute top-0 left-[-16px]"
           />
           {t('page.gasAccount.loginInTip.loginTips1')}
         </div>
-        <div className="text-[17px] font-medium text-r-blue-default">
+        <div className="text-[17px] font-medium text-r-green-default">
           {t('page.gasAccount.loginInTip.loginTips2')}
         </div>
-        <div className="flex gap-8 text-[17px] font-medium text-r-blue-default relative">
+        <div className="flex gap-8 text-[17px] font-medium text-r-green-default relative">
           {t('page.gasAccount.loginInTip.loginTips3')}
           <RcIconQuoteEnd
             viewBox="0 0 11 9"
@@ -102,7 +102,7 @@ export const GasAccountLoginCard = ({
               'h-[48px] mt-12 bg-r-neutral-card2 flex items-center justify-center w-full rounded-[6px]',
               'text-r-neutral-body text-15 font-medium',
               'border-transparent cursor-pointer border-[1px] border-solid',
-              'hover:bg-r-blue-light1 hover:border-rabby-blue-default'
+              'hover:bg-r-blue-light1 hover:border-rabby-green-default'
             )}
             style={{
               height: 48,

@@ -25,7 +25,7 @@ export default function MainnetTestnetSwitchTabs(props: SwitchTabProps) {
       itemClassname={clsx('w-[128px] text-[12px]')}
       itemClassnameActive="bg-rb-blue-light-1 rounded-[6px]"
       itemClassnameInActive={clsx(
-        'text-rb-neutral-foot hover:text-r-blue-default'
+        'text-rb-neutral-foot hover:text-r-green-default'
       )}
       options={switchOptions}
     />

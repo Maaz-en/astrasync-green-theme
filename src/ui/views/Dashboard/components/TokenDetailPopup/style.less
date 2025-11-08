@@ -18,6 +18,7 @@
   // @header-inner-height: 44px;
   @header-height: 56px;
   @balance-area-h: 48px;
+
   &-header {
     padding: @header-py-offset;
     height: @header-height;
@@ -30,9 +31,11 @@
     left: 0;
     right: 0;
     z-index: 1;
+
     .token-with-chain .chain-symbol {
       display: none;
     }
+
     .token-symbol {
       font-weight: 500;
       font-size: 20px;
@@ -40,6 +43,7 @@
       text-align: center;
       color: var(--r-neutral-title-1, #192945);
     }
+
     .address {
       display: flex;
       align-items: center;
@@ -74,14 +78,14 @@
 
       &-primary {
         background: rgba(134, 151, 255, 0.2);
-        color: var(--r-blue-default, #7084ff);
+        color: var(--r-green-default, #15f5ba);
         display: flex;
         align-items: center;
 
         &-btn {
           flex-shrink: 0;
           margin-left: auto;
-          background: var(--r-blue-default, #7084ff);
+          background: var(--r-green-default, #15f5ba);
           border-radius: 4px;
           width: 36px;
           height: 36px;
@@ -98,9 +102,11 @@
     flex: 1;
     overflow-y: auto;
     overflow-x: hidden;
+
     &::-webkit-scrollbar {
       display: none !important;
     }
+
     display: flex;
     padding: 20px 20px 100px;
     position: relative;
@@ -119,6 +125,7 @@
   // @stickyarea-height: @header-inner-height + @header-py-offset * 2;
   @stickyarea-height: @header-height;
   @stickyarea-pb: 10px;
+
   &-stickyarea {
     position: sticky;
     top: @stickyarea-height;
@@ -160,10 +167,12 @@
       align-items: center;
       gap: 8px;
     }
+
     &-value {
       font-size: 15px;
       font-weight: 500;
       color: var(--r-neutral-title-1, #192945);
+
       &-usd {
         font-size: 15px;
         font-weight: 400;
@@ -172,51 +181,63 @@
     }
   }
 }
+
 .token-txs-history {
   font-size: 12px;
   line-height: 14px;
   color: var(--r-neutral-foot, #6A7587);
+
   &-card {
     position: relative;
     background: var(--r-neutral-card-1, #fff);
     // border-radius: 6px;
     padding: 0 12px;
+
     &:not(:last-child) {
       border-bottom: 0.5px solid var(--r-neutral-line, rgba(255, 255, 255, 0.1));
     }
+
     &:first-child {
       border-top-left-radius: 8px;
       border-top-right-radius: 8px;
     }
+
     &:last-child {
       border-bottom-left-radius: 8px;
       border-bottom-right-radius: 8px;
     }
+
     &.is-gray {
       opacity: 0.5;
     }
+
     &-header {
       display: flex;
       padding: 12px 0;
       gap: 8px;
       align-items: center;
+
       .time {
         color: var(--r-neutral-foot, #6A7587);
         margin-right: auto;
       }
     }
+
     &-body {
       padding-bottom: 16px;
       display: flex;
       align-items: center;
       gap: 8px;
     }
+
     .tx-status {
       margin-left: auto;
+
       &.is-failed {
         color: #f24822;
       }
     }
+
     .tag-scam {
       font-weight: 400;
       font-size: 12px;
@@ -227,20 +248,24 @@
       border-radius: 2px;
     }
   }
+
   &__empty {
     width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+
     .no-data {
       width: 100px;
       height: 100px;
       margin: 0 auto 0;
     }
   }
+
   &-loading {
     padding: 12px 12px 16px;
+
     .ant-skeleton-input {
       background-color: var(--r-neutral-line, rgba(255, 255, 255, 0.10));
     }
@@ -251,6 +276,7 @@
   .ant-modal-body {
     background-color: #fff !important;
   }
+
   .ant-modal-confirm-content.ant-modal-confirm-content {
     padding-top: 14px;
     padding-bottom: 4px;

@@ -39,10 +39,10 @@ export const ChainSelectorButton: React.FC<Props> = ({
               large
                 ? ['h-[48px] py-[2px] px-[2px] min-w-[128px]', 'rounded-[6px]']
                 : [
-                    'p-[2px]',
-                    'rounded-[4px]',
-                    'border-[0.5px] border-solid border-rabby-neutral-line',
-                  ]
+                  'p-[2px]',
+                  'rounded-[4px]',
+                  'border-[0.5px] border-solid border-rabby-neutral-line',
+                ]
             )}
           >
             <div
@@ -67,9 +67,9 @@ export const ChainSelectorButton: React.FC<Props> = ({
                 'cursor-pointer text-r-neutral-foot hover:bg-r-blue-light1',
                 large
                   ? [
-                      'rounded-[4px] h-full px-[4px]',
-                      'flex items-center justify-center',
-                    ]
+                    'rounded-[4px] h-full px-[4px]',
+                    'flex items-center justify-center',
+                  ]
                   : ['rounded-[2px] p-[7px]']
               )}
               onClick={(e) => {
@@ -89,12 +89,12 @@ export const ChainSelectorButton: React.FC<Props> = ({
               'font-medium',
               large
                 ? [
-                    'text-[15px] leading-[18px]',
-                    'border border-solid border-transparent',
-                    'rounded-[6px] bg-r-neutral-card1',
-                    'h-[48px] px-[10px]',
-                    'hover:border-rabby-blue-default hover:bg-r-blue-light1',
-                  ]
+                  'text-[15px] leading-[18px]',
+                  'border border-solid border-transparent',
+                  'rounded-[6px] bg-r-neutral-card1',
+                  'h-[48px] px-[10px]',
+                  'hover:border-rabby-green-default hover:bg-r-blue-light1',
+                ]
                 : ['text-[13px] leading-[16px]']
             )}
           >

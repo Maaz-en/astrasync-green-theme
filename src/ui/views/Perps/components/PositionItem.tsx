@@ -55,7 +55,7 @@ export const PositionItem: React.FC<{
         'w-full bg-r-neutral-card1 rounded-[6px] pb-16 flex flex-col'
         // 'border border-transparent',
         // 'hover:bg-r-blue-light1',
-        // 'hover:border-rabby-blue-default cursor-pointer'
+        // 'hover:border-rabby-green-default cursor-pointer'
       )}
     >
       <div

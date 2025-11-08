@@ -38,7 +38,7 @@ const ActionButton = ({ text, onClick, className }: ActionButtonProps) => {
   return (
     <div
       className={`
-        cursor-pointer text-r-blue-default font-medium text-[12px] text-center
+        cursor-pointer text-r-green-default font-medium text-[12px] text-center
         px-[12px] w-min
         h-[24px] leading-[24px]
         border-[0.5px] border-r-blue-default rounded-[4px]
@@ -80,7 +80,7 @@ const DappActionHeader = ({
       {!!description && (
         <div
           className={`
-          text-[13px] font-medium text-r-blue-default text-center
+          text-[13px] font-medium text-r-green-default text-center
           px-[16px] py-[10px] mt-[16px] rounded-[8px] bg-r-blue-light1
         `}
         >

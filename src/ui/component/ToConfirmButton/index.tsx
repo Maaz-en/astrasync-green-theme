@@ -86,8 +86,8 @@ export const ToConfirmBtn = (props: {
           style={
             props.loading
               ? {
-                  boxShadow: '0px 8px 16px rgba(134, 151, 255, 0.3)',
-                }
+                boxShadow: '0px 8px 16px rgba(134, 151, 255, 0.3)',
+              }
               : {}
           }
         >
@@ -195,8 +195,8 @@ export const DirectSignToConfirmBtn = ({
     ? gasMethod === 'gasAccount'
       ? !gasAccountCanPay
       : useGasLess
-      ? false
-      : !!loading ||
+        ? false
+        : !!loading ||
         !ctx?.txsCalc?.length ||
         !!ctx.checkErrors?.some((e) => e.level === 'forbidden')
     : false;
@@ -240,7 +240,7 @@ export const DirectSignToConfirmBtn = ({
               'rounded-[2px] border border-solid',
               !riskChecked
                 ? 'border-rabby-neutral-body'
-                : 'border-rabby-blue-default'
+                : 'border-rabby-green-default'
             )}
             checkIcon={
               riskChecked ? (
@@ -249,7 +249,7 @@ export const DirectSignToConfirmBtn = ({
                     width="14"
                     height="14"
                     rx="2"
-                    fill="var(--r-blue-default, #4c65ff)"
+                    fill="var(--r-green-default, #15f5ba)"
                   />
                   <path
                     d="M3 7L5.66667 10L11 4"

@@ -19,13 +19,13 @@ export const AssetItem: React.FC<{
     <div
       className="
         flex items-center justify-between cursor-pointer
-        hover:bg-r-blue-light-1 px-16 py-12
+        hover:bg-r-blue-light1 px-16 py-12
         rounded-[8px]
         border-[1px]
         border-solid
         border-transparent
         hover:bg-r-blue-light1
-        hover:border-rabby-blue-default 
+        hover:border-rabby-green-default 
       "
       onClick={() => {
         history.push(`/perps/single-coin/${item.name}`);

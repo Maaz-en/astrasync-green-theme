@@ -52,7 +52,7 @@ export const Quotes = ({
             return new BigNumber(quote.data?.toTokenAmount || 0)
               .div(
                 10 **
-                  (quote.data?.toTokenDecimals || other.receiveToken.decimals)
+                (quote.data?.toTokenDecimals || other.receiveToken.decimals)
               )
               .times(price);
           }
@@ -64,7 +64,7 @@ export const Quotes = ({
           )
             .div(
               10 **
-                (quote?.data?.toTokenDecimals || other.receiveToken.decimals)
+              (quote?.data?.toTokenDecimals || other.receiveToken.decimals)
             )
             .toString();
           if (sortIncludeGasFee) {
@@ -87,20 +87,20 @@ export const Quotes = ({
       new BigNumber(bestQuote?.data?.toTokenAmount || 0)
         .div(
           10 **
-            (bestQuote?.data?.toTokenDecimals || other.receiveToken.decimals)
+          (bestQuote?.data?.toTokenDecimals || other.receiveToken.decimals)
         )
         .toString() || '0';
 
     return [
       inSufficient
         ? new BigNumber(bestQuote.data?.toTokenAmount || 0)
-            .div(
-              10 **
-                (bestQuote?.data?.toTokenDecimals ||
-                  other.receiveToken.decimals ||
-                  1)
-            )
-            .toString(10)
+          .div(
+            10 **
+            (bestQuote?.data?.toTokenDecimals ||
+              other.receiveToken.decimals ||
+              1)
+          )
+          .toString(10)
         : receiveTokenAmount,
       bestQuote?.isDex ? bestQuote.preExecResult?.gasUsdValue || '0' : '0',
     ];
@@ -124,14 +124,13 @@ export const Quotes = ({
             quote={dex?.data}
             name={dex?.name}
             isBestQuote
-            bestQuoteAmount={`${
-              new BigNumber(dex?.data?.toTokenAmount || 0)
+            bestQuoteAmount={`${new BigNumber(dex?.data?.toTokenAmount || 0)
                 .div(
                   10 **
-                    (dex?.data?.toTokenDecimals || other.receiveToken.decimals)
+                  (dex?.data?.toTokenDecimals || other.receiveToken.decimals)
                 )
                 .toString() || '0'
-            }`}
+              }`}
             bestQuoteGasUsd={bestQuoteGasUsd}
             isLoading={dex.loading}
             quoteProviderInfo={{
@@ -209,8 +208,8 @@ export const Quotes = ({
         className={clsx(
           'flex flex-col gap-8 transition overflow-hidden',
           hiddenError &&
-            errorQuoteDEXs?.length !== dexListLength &&
-            'max-h-0 h-0',
+          errorQuoteDEXs?.length !== dexListLength &&
+          'max-h-0 h-0',
           errorQuoteDEXs.length === 0 && 'hidden'
         )}
       >
@@ -320,7 +319,7 @@ export const QuoteList = (props: Omit<QuotesProps, 'sortIncludeGasFee'>) => {
                   viewBox="0 0 14 14"
                 >
                   <path
-                    fill={'var(--r-blue-default)'}
+                    fill={'var(--r-green-default)'}
                     d="M12.103.875H1.898a1.02 1.02 0 0 0-1.02 1.02V12.1c0 .564.456 1.02 1.02 1.02h10.205a1.02 1.02 0 0 0 1.02-1.02V1.895a1.02 1.02 0 0 0-1.02-1.02Z"
                   />
                   <path

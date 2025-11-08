@@ -20,7 +20,8 @@
       cursor: pointer;
 
       &.is-active {
-        color: var(--r-blue-default, #7084ff);
+        color: var(--r-green-default, #15f5ba);
+
         &::after {
           position: absolute;
           content: '';
@@ -28,7 +29,7 @@
           left: 0;
           right: 0;
           height: 2px;
-          background-color: var(--r-blue-default, #7084ff);
+          background-color: #58c66945;
         }
       }
     }
@@ -37,25 +38,29 @@
   &-qrcode-popover {
     width: 160px;
     height: 160px;
+
     .ant-popover-inner-content {
       padding: 10px;
     }
+
     .ant-popover-arrow {
       right: 26px !important;
     }
   }
+
   .rabby-list {
     border-radius: 6px;
     background-color: var(--r-neutral-card-1, #fff);
     margin-bottom: 20px;
+
     &-item {
       padding-left: 16px;
       border-radius: 6px;
       border: 1px solid transparent;
 
       &:not(.no-hover):hover {
-        background-color: rgba(134, 151, 255, 0.2);
-        border-color: var(--r-blue-default, #7084ff);
+        background-color: #58c66945;
+        border-color: #58c66945;
       }
 
       &-label {
@@ -77,12 +82,15 @@
         line-height: 16px;
         color: var(--r-neutral-body, #3e495e);
       }
+
       &-extra {
         max-width: 230px;
       }
+
       .ellipsis {
         .ellipsis();
       }
+
       &-arrow {
         svg {
           path {
@@ -90,6 +98,7 @@
           }
         }
       }
+
       &-content {
         padding: 12px 16px 12px 0;
 
@@ -97,14 +106,17 @@
         min-height: 56px;
         align-items: center;
       }
+
       & .connect-status {
         margin-top: -12px;
         margin-right: 16px;
       }
-      & > div:last-child {
+
+      &>div:last-child {
         border-bottom: 1px solid var(--r-neutral-line, #d3d8e0);
         border-bottom: 0.5px solid var(--r-neutral-line, #d3d8e0);
       }
+
       &:last-child {
         div {
           border: none;
@@ -165,10 +177,12 @@
     }
   }
 }
+
 .whitelist-confirm-modal {
   .ant-drawer-content {
     background: var(--r-neutral-bg2, #f2f4f7) !important;
   }
+
   #password {
     background-color: var(--r-neutral-card1, #fff) !important;
   }

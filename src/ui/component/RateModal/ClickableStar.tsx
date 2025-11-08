@@ -51,7 +51,7 @@ export default function ClickableStar({
     >
       <RcIconStarCC
         style={{ width: propSize, height: propSize }}
-        className={clsx(isFilled ? 'text-r-blue-default' : 'text-transparent')}
+        className={clsx(isFilled ? 'text-r-green-default' : 'text-transparent')}
       />
     </div>
   );

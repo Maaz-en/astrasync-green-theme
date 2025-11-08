@@ -77,7 +77,7 @@ const ImportPrivateKey = () => {
             name: 'key',
             errors: [
               err?.message ||
-                t('page.newAddress.privateKey.notAValidPrivateKey'),
+              t('page.newAddress.privateKey.notAValidPrivateKey'),
             ],
           },
         ]);
@@ -209,7 +209,7 @@ const ImportPrivateKey = () => {
                   >
                     Yes, you can
                     <a
-                      className="underline text-r-blue-default cursor-pointer"
+                      className="underline text-r-green-default cursor-pointer"
                       onClick={() => history.push('/import/json')}
                     >
                       import KeyStore

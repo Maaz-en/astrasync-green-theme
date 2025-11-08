@@ -69,8 +69,8 @@ const ConnectWrapper = styled.div`
         }
       }
       &.hover {
-        border: 1px solid var(--r-blue-default, #7084ff);
-        background: var(--r-blue-light1, #eef1ff);
+        border: 1px solid #58c66945;
+        background: #58c66945;
       }
     }
     .connect-card {

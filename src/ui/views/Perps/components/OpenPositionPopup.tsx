@@ -38,10 +38,10 @@ interface OpenPositionPopupProps extends Omit<PopupProps, 'onCancel'> {
     slTriggerPx?: string;
   }) => Promise<
     | {
-        oid: number;
-        avgPx: string;
-        totalSz: string;
-      }
+      oid: number;
+      avgPx: string;
+      totalSz: string;
+    }
     | undefined
   >;
 }
@@ -297,7 +297,7 @@ export const PerpsOpenPositionPopup: React.FC<OpenPositionPopupProps> = ({
             })}
             <div
               className={clsx(
-                'text-r-blue-default bg-r-blue-light1 rounded-[4px] px-6 py-2 cursor-pointer'
+                'text-r-green-default bg-r-blue-light1 rounded-[4px] px-6 py-2 cursor-pointer'
               )}
               onClick={() => {
                 setMargin(
@@ -331,7 +331,7 @@ export const PerpsOpenPositionPopup: React.FC<OpenPositionPopupProps> = ({
                   'text-r-neutral-title-1 bg-r-neutral-card2 rounded-[4px] px-6 py-4',
                   leverageRange[0] === leverage
                     ? 'opacity-50'
-                    : 'hover:bg-r-blue-light-1 hover:text-r-blue-default cursor-pointer'
+                    : 'hover:bg-r-blue-light1 hover:text-r-green-default cursor-pointer'
                 )}
                 onClick={() => {
                   setLeverage((v) => Math.max(v - 1, leverageRange[0]));
@@ -364,7 +364,7 @@ export const PerpsOpenPositionPopup: React.FC<OpenPositionPopupProps> = ({
                   'text-r-neutral-title-1 bg-r-neutral-card2 rounded-[4px] px-6 py-4',
                   leverageRange[1] === leverage
                     ? 'opacity-50'
-                    : 'hover:bg-r-blue-light-1 hover:text-r-blue-default cursor-pointer'
+                    : 'hover:bg-r-blue-light1 hover:text-r-green-default cursor-pointer'
                 )}
                 onClick={() => {
                   setLeverage((v) => Math.min(v + 1, leverageRange[1]));
@@ -405,7 +405,7 @@ export const PerpsOpenPositionPopup: React.FC<OpenPositionPopupProps> = ({
             </div>
             <Switch
               checked={autoClose.isOpen}
-              // onChange={handleAutoCloseSwitch}
+            // onChange={handleAutoCloseSwitch}
             />
           </div>
         </div>

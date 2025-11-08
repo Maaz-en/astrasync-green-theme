@@ -9,11 +9,11 @@ export interface SignTextHistoryItem {
   createAt: number;
   text: string;
   type:
-    | 'personalSign'
-    | 'ethSignTypedData'
-    | 'ethSignTypedDataV1'
-    | 'ethSignTypedDataV3'
-    | 'ethSignTypedDataV4';
+  | 'personalSign'
+  | 'ethSignTypedData'
+  | 'ethSignTypedDataV1'
+  | 'ethSignTypedDataV3'
+  | 'ethSignTypedDataV4';
 }
 
 interface SignTextHistoryStore {
@@ -52,7 +52,7 @@ class PermissionService {
       site = {
         origin: INTERNAL_REQUEST_ORIGIN,
         icon: '',
-        name: 'Rabby Wallet',
+        name: 'TxCity Wallet',
         chain: CHAINS_ENUM.ETH,
         isSigned: false,
         isTop: false,

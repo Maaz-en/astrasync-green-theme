@@ -246,8 +246,8 @@ export const TokenSelectPopup: React.FC<TokenSelectPopupProps> = ({
             'flex justify-between items-center cursor-pointer h-[48px] mb-8 border border-transparent',
             'bg-r-neutral-card1 rounded-[12px] p-16',
             'text-13 font-medium text-r-neutral-title-1',
-            'hover:border-rabby-blue-default',
-            'hover:bg-r-blue-light-1'
+            'hover:border-rabby-green-default',
+            'hover:bg-r-blue-light1'
           )}
           onClick={(e) => handleClickToken(item)}
         >
@@ -258,7 +258,7 @@ export const TokenSelectPopup: React.FC<TokenSelectPopupProps> = ({
             </span>
             {item.id === ARB_USDC_TOKEN_ID &&
               item.chain === ARB_USDC_TOKEN_SERVER_CHAIN && (
-                <div className="text-13 font-medium text-r-blue-default bg-r-blue-light-1 rounded-[4px] px-8 py-4">
+                <div className="text-13 font-medium text-r-green-default bg-r-blue-light1 rounded-[4px] px-8 py-4">
                   {t('page.perps.directDeposit')}
                 </div>
               )}

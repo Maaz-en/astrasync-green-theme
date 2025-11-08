@@ -74,7 +74,7 @@ const NFTWithName = ({
           style={textStyle}
           className={clsx('name', {
             'flex-1': !showTokenLabel,
-            'cursor-pointer hover:underline hover:text-r-blue-default': hasHover,
+            'cursor-pointer hover:underline hover:text-r-green-default': hasHover,
           })}
           title={nft?.name || '-'}
         >

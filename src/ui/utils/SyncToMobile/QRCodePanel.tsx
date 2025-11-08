@@ -135,14 +135,14 @@ export const QRCodePanel: React.FC = () => {
           >
             {len <= 1
               ? t('page.syncToMobile.selectedLenAddressesForSync_one', {
-                  len,
-                })
+                len,
+              })
               : t('page.syncToMobile.selectedLenAddressesForSync_other', {
-                  len,
-                })}
+                len,
+              })}
             <span
               className={clsx(
-                'text-r-blue-default',
+                'text-r-green-default',
                 'cursor-pointer',
                 'px-[4px]'
               )}

@@ -213,7 +213,7 @@ const CreatePassword = () => {
               <Trans t={t} i18nKey="page.createPassword.agree">
                 have read and agree to the{' '}
                 <span
-                  className="text-r-blue-default cursor-pointer"
+                  className="text-r-green-default cursor-pointer"
                   onClick={(e) => {
                     e.stopPropagation();
                     gotoTermsOfUse();
@@ -223,7 +223,7 @@ const CreatePassword = () => {
                 </span>
                 and
                 <span
-                  className="text-r-blue-default cursor-pointer"
+                  className="text-r-green-default cursor-pointer"
                   onClick={(e) => {
                     e.stopPropagation();
                     gotoPrivacy();
@@ -261,7 +261,7 @@ const CreatePassword = () => {
         }}
       >
         <header className="text-r-neutral-title1 mb-[20px] text-20 font-medium leading-[20px] text-center">
-          Rabby Term of Use
+          TxCity Term of Use
         </header>
         <div
           className="overflow-scroll"

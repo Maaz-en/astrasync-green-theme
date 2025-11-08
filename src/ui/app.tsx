@@ -46,7 +46,7 @@ function initAppMeta() {
   head?.appendChild(icon);
   const name = document.createElement('meta');
   name.name = 'name';
-  name.content = 'Rabby';
+  name.content = 'TxCity';
   head?.appendChild(name);
   const description = document.createElement('meta');
   description.name = 'description';
@@ -212,14 +212,14 @@ const checkSwAlive = () => {
         console.log('[checkSwAlive] sw is inactive', e);
         Sentry.captureException(
           'sw is inactive' +
-            (browser.runtime.lastError ? ':' + browser.runtime.lastError : '')
+          (browser.runtime.lastError ? ':' + browser.runtime.lastError : '')
         );
       } else {
         console.log('[checkSwAlive] sw is dead');
         Sentry.captureMessage(
           'sw is dead:' +
-            e.message +
-            (browser.runtime.lastError ? ':' + browser.runtime.lastError : '')
+          e.message +
+          (browser.runtime.lastError ? ':' + browser.runtime.lastError : '')
         );
       }
     });

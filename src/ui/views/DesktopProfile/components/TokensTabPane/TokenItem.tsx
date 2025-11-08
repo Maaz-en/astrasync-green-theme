@@ -30,7 +30,7 @@ const SwapBottom = ({ onClick }: { onClick?: () => void }) => {
       className={`
         swap-action-btn
         px-10 h-[24px] leading-[24px] 
-        text-r-blue-default text-12 font-medium rounded-[4px] 
+        text-r-green-default text-12 font-medium rounded-[4px] 
         border-[0.5px] border-r-blue-default w-min cursor-pointer 
         hover:bg-r-blue-light1
       `}
@@ -48,7 +48,7 @@ export const TokenItemAsset: React.FC<Props> = ({ item, disableSwap }) => {
   const gotoSwap = useCallback(() => {
     history.replace(
       history.location.pathname +
-        `?action=swap&chain=${item.chain}&payTokenId=${item._tokenId}`
+      `?action=swap&chain=${item.chain}&payTokenId=${item._tokenId}`
     );
   }, [item._tokenId, item.chain]);
 
@@ -80,7 +80,7 @@ export const TokenItemAsset: React.FC<Props> = ({ item, disableSwap }) => {
           textClassName={`
             cursor-pointer no-underline
             text-r-neutral-title1 text-14 whitespace-nowrap overflow-ellipsis overflow-hidden
-            hover:text-r-blue-default hover:underline 
+            hover:text-r-green-default hover:underline 
           `}
         />
         {!disableSwap && <SwapBottom onClick={gotoSwap} />}
@@ -140,7 +140,7 @@ export const TestnetTokenItemAsset: React.FC<TestnetTokenItemProps> = ({
           textClassName={`
             cursor-pointer no-underline
             text-r-neutral-title1 text-14 whitespace-nowrap overflow-ellipsis overflow-hidden
-            hover:text-r-blue-default hover:underline 
+            hover:text-r-green-default hover:underline 
           `}
         />
       </div>

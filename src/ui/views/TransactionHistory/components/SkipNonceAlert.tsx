@@ -39,7 +39,7 @@ const Warper = styled.div`
       line-height: 18px; /* 138.462% */
 
       .link {
-        color: var(--r-blue-default, #7084ff);
+        color: var(--r-green-default, #15f5ba);
         text-decoration-line: underline;
         cursor: pointer;
       }
@@ -170,11 +170,11 @@ export const SkipNonceAlert = ({
       }
       const gasLevels: GasLevel[] = chain.isTestnet
         ? await wallet.getCustomTestnetGasMarket({
-            chainId: chain.id,
-          })
+          chainId: chain.id,
+        })
         : await wallet.gasMarketV2({
-            chainId: chain.serverId,
-          });
+          chainId: chain.serverId,
+        });
       const maxGasMarketPrice = maxBy(gasLevels, (level) => level.price)!.price;
       await wallet.sendRequest({
         method: 'eth_sendTransaction',

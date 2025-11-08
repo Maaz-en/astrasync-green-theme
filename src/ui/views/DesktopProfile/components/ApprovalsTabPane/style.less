@@ -18,11 +18,9 @@
 @table-mt: 20px;
 @table-header-h: 44px;
 
-@sticky-top-height-common: @page-header__title-h + @page-header-bottom-offset +
-  @tools-h + @table-mt + @table-header-h;
+@sticky-top-height-common: @page-header__title-h + @page-header-bottom-offset + @tools-h + @table-mt + @table-header-h;
 // value of `@sticky-top-height-without-tabs` is 200px
-@sticky-top-height-without-tabs: @page-pt-without-switchnet-tabs +
-  @sticky-top-height-common + @page-header-h-without-tabs;
+@sticky-top-height-without-tabs: @page-pt-without-switchnet-tabs + @sticky-top-height-common + @page-header-h-without-tabs;
 // value of `@sticky-top-height` is 250px
 @sticky-top-height: @sticky-top-height-common + @page-header-h;
 
@@ -31,14 +29,14 @@
 @sticky-btn-height: 60px;
 @sticky-btn-bottom-offset: 40px;
 // value of `@sticky-footer-height` is 148px
-@sticky-footer-height: @sticky-footer-textarea + @sticky-btn-height +
-  @sticky-btn-bottom-offset;
+@sticky-footer-height: @sticky-footer-textarea + @sticky-btn-height + @sticky-btn-bottom-offset;
 
 @table-scoller-reserve-w: 4px;
 @table-last-cell-pr: @table-scoller-reserve-w;
 
 .revoke-approval-modal {
   .child-has-chromelike-scrollbar();
+
   .approval-list {
     .chromelike-scrollbar(0);
   }
@@ -77,41 +75,40 @@
     .approvals-manager__table-wrapper {
       margin-top: 24px;
     }
+
     .am-virtual-table {
       border: none;
     }
-    .am-virtual-table
-      thead.ant-table-thead
-      > tr
-      > th.am-virtual-table-head-cell {
+
+    .am-virtual-table thead.ant-table-thead>tr>th.am-virtual-table-head-cell {
       background: var(--rb-neutral-bg-3, #f9f9f9);
     }
 
-    .ant-table-container table > thead > tr:first-child th:first-child {
+    .ant-table-container table>thead>tr:first-child th:first-child {
       border-radius: 10px 0 0 10px;
     }
-    .ant-table-container table > thead > tr:first-child th:last-child {
+
+    .ant-table-container table>thead>tr:first-child th:last-child {
       border-radius: 0 10px 10px 0;
     }
-    .am-virtual-table
-      thead.ant-table-thead
-      > tr
-      > th.am-virtual-table-head-cell {
+
+    .am-virtual-table thead.ant-table-thead>tr>th.am-virtual-table-head-cell {
       font-size: 13px;
       line-height: 16px;
       font-weight: 500;
       color: var(--r-neutral-foot, #6a7587);
     }
+
     .am-virtual-table-empty.ant-empty {
       margin-top: 0;
     }
   }
 
-  > .approvals-manager__header {
+  >.approvals-manager__header {
     flex-shrink: 0;
   }
 
-  > main {
+  >main {
     flex-shrink: 1;
     height: 100%;
   }
@@ -128,7 +125,7 @@
     font-size: 20px;
     font-weight: 500;
 
-    > .tabs {
+    >.tabs {
       height: @page-header__tabs-h;
       text-align: center;
       display: flex;
@@ -136,7 +133,7 @@
       justify-content: center;
     }
 
-    > .title {
+    >.title {
       height: 100%;
       max-height: @page-header__title-h;
       text-align: center;
@@ -166,6 +163,7 @@
       .ant-input {
         background-color: transparent;
         color: var(--r-neutral-title1);
+
         &::placeholder {
           color: var(--r-neutral-foot);
         }
@@ -173,7 +171,7 @@
 
       &.is-focusing,
       &:hover {
-        border-color: var(--r-blue-default, #7084ff);
+        border-color: #58c66945;
         border-width: 1px;
       }
     }
@@ -223,11 +221,11 @@
     }
 
     .ant-table-header,
-    .ant-table-header > table {
+    .ant-table-header>table {
       height: @table-header-h;
     }
 
-    thead.ant-table-thead > tr > th.am-virtual-table-head-cell {
+    thead.ant-table-thead>tr>th.am-virtual-table-head-cell {
       /**
       we need fix the vertical expansion value from <th> element
       */
@@ -250,7 +248,7 @@
         // background: transparent;
 
         .ant-table-column-sorters {
-          color: var(--r-blue-default, #7084ff);
+          color: var(--r-green-default, #15f5ba);
         }
       }
 
@@ -282,7 +280,7 @@
       }
     }
 
-    thead.ant-table-thead > tr {
+    thead.ant-table-thead>tr {
       border-radius: @radius-value;
     }
 
@@ -324,13 +322,13 @@
         height: 100%;
       }
 
-      &.is-first-cell > .am-virtual-table-cell-inner {
+      &.is-first-cell>.am-virtual-table-cell-inner {
         border-left: 1px solid transparent;
         // border-top-left-radius: @radius-value;
         // border-bottom-left-radius: @radius-value;
       }
 
-      &.is-last-cell > .am-virtual-table-cell-inner {
+      &.is-last-cell>.am-virtual-table-cell-inner {
         border-right: 1px solid transparent;
         // border-top-right-radius: @radius-value;
         // border-bottom-right-radius: @radius-value;
@@ -338,25 +336,25 @@
         padding-right: @table-last-cell-pr;
       }
 
-      &.is-sorting-cell > .am-virtual-table-cell-inner {
+      &.is-sorting-cell>.am-virtual-table-cell-inner {
         // font-weight: 500;
       }
 
       &.is-hovered-row-cell {
         .am-virtual-table-cell-inner {
-          border-top: 1px solid var(--r-blue-default, #7084ff);
-          border-bottom: 1px solid var(--r-blue-default, #7084ff);
+          border-top: 1px solid #58c66945;
+          border-bottom: 1px solid #58c66945;
           background: rgba(134, 151, 255, 0.1);
         }
 
-        &.is-first-cell > .am-virtual-table-cell-inner {
-          border-left: 1px solid var(--r-blue-default, #7084ff);
+        &.is-first-cell>.am-virtual-table-cell-inner {
+          border-left: 1px solid #58c66945;
           border-top-left-radius: @radius-value;
           border-bottom-left-radius: @radius-value;
         }
 
-        &.is-last-cell > .am-virtual-table-cell-inner {
-          border-right: 1px solid var(--r-blue-default, #7084ff);
+        &.is-last-cell>.am-virtual-table-cell-inner {
+          border-right: 1px solid #58c66945;
           border-top-right-radius: @radius-value;
           border-bottom-right-radius: @radius-value;
         }
@@ -364,78 +362,66 @@
 
       &.is-selected-row-cell {
         .am-virtual-table-cell-inner {
-          border-top: 1px solid var(--r-blue-default, #7084ff);
-          border-bottom: 1px solid var(--r-blue-default, #7084ff);
-          background: var(--r-blue-light1, #eef1ff);
+          border-top: 1px solid #58c66945;
+          border-bottom: 1px solid #58c66945;
+          background: #58c66945;
         }
 
-        &.is-first-cell > .am-virtual-table-cell-inner {
-          border-left: 1px solid var(--r-blue-default, #7084ff);
+        &.is-first-cell>.am-virtual-table-cell-inner {
+          border-left: 1px solid #58c66945;
           border-top-left-radius: @radius-value;
           border-bottom-left-radius: @radius-value;
         }
 
-        &.is-last-cell > .am-virtual-table-cell-inner {
-          border-right: 1px solid var(--r-blue-default, #7084ff);
+        &.is-last-cell>.am-virtual-table-cell-inner {
+          border-right: 1px solid #58c66945;
           border-top-right-radius: @radius-value;
           border-bottom-right-radius: @radius-value;
         }
       }
     }
 
-    &:not(.dark)
-      .am-virtual-table-cell.is-contract-row__risky
-      > .am-virtual-table-cell-inner,
-    &:not(.dark)
-      .am-virtual-table-cell.is-contract-row__danger
-      > .am-virtual-table-cell-inner {
+    &:not(.dark) .am-virtual-table-cell.is-contract-row__risky>.am-virtual-table-cell-inner,
+    &:not(.dark) .am-virtual-table-cell.is-contract-row__danger>.am-virtual-table-cell-inner {
       background: #fefafa;
     }
-    &
-      .am-virtual-table-cell.is-contract-row__risky
-      > .am-virtual-table-cell-inner,
-    &
-      .am-virtual-table-cell.is-contract-row__danger
-      > .am-virtual-table-cell-inner {
+
+    & .am-virtual-table-cell.is-contract-row__risky>.am-virtual-table-cell-inner,
+    & .am-virtual-table-cell.is-contract-row__danger>.am-virtual-table-cell-inner {
       background: #3d3b46;
     }
 
-    &:not(.dark)
-      .am-virtual-table-cell.is-contract-row__warning
-      > .am-virtual-table-cell-inner {
+    &:not(.dark) .am-virtual-table-cell.is-contract-row__warning>.am-virtual-table-cell-inner {
       background: #fffdf8;
     }
-    &.dark
-      .am-virtual-table-cell.is-contract-row__warning
-      > .am-virtual-table-cell-inner {
+
+    &.dark .am-virtual-table-cell.is-contract-row__warning>.am-virtual-table-cell-inner {
       background: #3d3b46;
     }
 
     &.J_table_by_contracts .am-virtual-table-cell {
-      &.is-last-cell > .am-virtual-table-cell-inner {
+      &.is-last-cell>.am-virtual-table-cell-inner {
         padding-right: 20px;
       }
 
       //------------ special column customizations ------------
-      &.column-cell-J_key-contract > .am-virtual-table-cell-inner {
+      &.column-cell-J_key-contract>.am-virtual-table-cell-inner {
         padding-right: 4px;
       }
     }
 
     &.J_table_by_assets .am-virtual-table-cell {
+
       //------------ special column customizations ------------
-      &.column-cell-J_key-approveSpender > .am-virtual-table-cell-inner {
+      &.column-cell-J_key-approveSpender>.am-virtual-table-cell-inner {
         padding-right: 4px;
       }
 
-      &.column-cell-J_key-approveSpender
-        > .am-virtual-table-cell-inner
-        .name-and-address
-        .name {
+      &.column-cell-J_key-approveSpender>.am-virtual-table-cell-inner .name-and-address .name {
         max-width: 50px;
       }
 
-      &.column-cell-J_key-assetApproveTime > .am-virtual-table-cell-inner {
+      &.column-cell-J_key-assetApproveTime>.am-virtual-table-cell-inner {
         padding-left: 20px;
       }
     }
@@ -455,6 +441,7 @@
     }
 
     .am-virtual-table-cell-inner .name-and-address {
+
       &,
       .address,
       .name {
@@ -473,7 +460,7 @@
       }
     }
 
-    .am-virtual-table-cell-inner .token-with-chain + .asset-name {
+    .am-virtual-table-cell-inner .token-with-chain+.asset-name {
       max-width: 10em;
       .ellipsis();
     }
@@ -507,7 +494,7 @@
       height: initial;
       margin-bottom: 10px;
 
-      > img {
+      >img {
         width: 52px;
         height: 52px;
       }
@@ -563,13 +550,16 @@
 
     &.is-warning {
       color: #ffb020;
+
       &::before {
         display: block;
         border-bottom-color: #ffb020;
       }
     }
+
     &.is-danger {
       color: #ec5151;
+
       &::before {
         display: block;
         border-bottom-color: #ec5151;
@@ -619,13 +609,14 @@
     &.is-danger.tip-recent-revokes .ant-tooltip-inner {
       min-width: 460px;
     }
+
     &.is-warning.tip-recent-revokes .ant-tooltip-inner {
       min-width: 460px;
     }
   }
 
   .J_selected_count_text {
-    color: var(--r-blue-default, #7084ff);
+    color: var(--r-green-default, #15f5ba);
     font-size: 14px;
     font-style: normal;
     font-weight: 400;
@@ -650,6 +641,7 @@
 }
 
 .contract-approval-item .token-approval-item-desc {
+
   &,
   .address {
     color: var(--r-neutral-title1);

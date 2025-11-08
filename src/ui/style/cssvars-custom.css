@@ -1,12 +1,13 @@
 :root {
+  --r-green-default: #15f5ba;
   --rabby-custom-ant-drawer-mask: rgba(0, 0, 0, 0.4);
   --rabby-custom-ant-modal-mask: rgba(0, 0, 0, 0.4);
-  
+
   --rabby-custom-box-shadow__gas-top-up: 0px 8px 20px 0px rgba(0, 0, 0, 0.10);
 }
 
 html.dark,
-html.dark > body,
+html.dark>body,
 body.dark {
   background: var(--r-neutral-bg-1);
   --rabby-custom-ant-drawer-mask: rgba(0, 0, 0, 0.5);

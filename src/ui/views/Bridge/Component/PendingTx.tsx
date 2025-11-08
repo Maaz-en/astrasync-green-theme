@@ -16,7 +16,7 @@ export const PendingTx = ({
         viewBox="0 0 20 20"
         className="animate-spin w-20 h-20 absolute left-0 top-0"
       />
-      <span className="text-13 text-r-blue-default">{number}</span>
+      <span className="text-13 text-r-green-default">{number}</span>
     </div>
   );
 };

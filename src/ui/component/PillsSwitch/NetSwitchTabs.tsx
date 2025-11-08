@@ -74,7 +74,7 @@ export default function NetSwitchTabs(
       itemClassname={clsx('w-[128px] text-[12px]')}
       itemClassnameActive="bg-r-neutral-bg-1"
       itemClassnameInActive={clsx(
-        'text-r-neutral-body hover:text-r-blue-default'
+        'text-r-neutral-body hover:text-r-green-default'
       )}
       options={switchOptions}
     />

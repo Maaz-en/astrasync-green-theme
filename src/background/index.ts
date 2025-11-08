@@ -489,7 +489,7 @@ function startEnableUser() {
   preferenceService.updateSendEnableTime(Date.now());
 }
 
-// On first install, open a new tab with Rabby
+// On first install, open a new tab with TxCity
 async function onInstall() {
   const storeAlreadyExisted = await userGuideService.isStorageExisted();
   // If the store doesn't exist, then this is the first time running this script,

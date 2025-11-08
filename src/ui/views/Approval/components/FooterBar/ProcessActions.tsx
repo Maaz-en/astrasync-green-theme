@@ -43,11 +43,11 @@ export const ProcessActions: React.FC<Props> = ({
             style={
               gasLessThemeColor
                 ? {
-                    '--gas-theme-color': gasLessThemeColor,
-                    '--gas-bg-color': isGasNotEnough
-                      ? 'var(--r-blue-disable)'
-                      : 'var(--r-blue-default, #7084ff)',
-                  }
+                  '--gas-theme-color': gasLessThemeColor,
+                  '--gas-bg-color': isGasNotEnough
+                    ? 'var(--rb-green-disable)'
+                    : 'var(--r-green-default, #15f5ba)',
+                }
                 : {}
             }
             onClick={onSubmit}

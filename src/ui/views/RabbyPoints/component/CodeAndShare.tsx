@@ -18,9 +18,9 @@ export const shareRabbyPointsTwitter = ({
 }) => {
   if (!snapshot) return;
 
-  const text = encodeURIComponent(`Even if you haven't used Rabby before, you can get points now!
+  const text = encodeURIComponent(`Even if you haven't used TxCity before, you can get points now!
 
-Rabby Points Season 2 is here with bigger rewards – 1 Billion points in total! 🎉 @Rabby_io
+TxCity Points Season 2 is here with bigger rewards – 1 Billion points in total! 🎉 @Rabby_io
 
 Check your points before you claim!
 
@@ -64,14 +64,14 @@ export const CodeAndShare = ({
     <div className="flex items-center justify-between text-[13px] font-medium text-r-neutral-title1">
       <div
         onClick={copyInvitedCode}
-        className="border border-transparent hover:bg-rabby-blue-light1 hover:border hover:border-rabby-blue-default cursor-pointer rounded-[6px] w-[172px] h-[40px] flex items-center justify-center gap-[4px] bg-r-neutral-card2"
+        className="border border-transparent hover:bg-rabby-blue-light1 hover:border hover:border-rabby-green-default cursor-pointer rounded-[6px] w-[172px] h-[40px] flex items-center justify-center gap-[4px] bg-r-neutral-card2"
       >
         <span>{invitedCode?.toUpperCase()}</span>
         <IconCopy className="w-[16px]" />
       </div>
       <div
         onClick={share}
-        className="border border-transparent hover:bg-rabby-blue-light1 hover:border hover:border-rabby-blue-default cursor-pointer rounded-[6px] w-[172px] h-[40px] flex items-center justify-center gap-[4px] bg-r-neutral-card2"
+        className="border border-transparent hover:bg-rabby-blue-light1 hover:border hover:border-rabby-green-default cursor-pointer rounded-[6px] w-[172px] h-[40px] flex items-center justify-center gap-[4px] bg-r-neutral-card2"
       >
         <span>{t('page.rabbyPoints.share-on')}</span>
         <IconTwitter className="w-[16px]" />

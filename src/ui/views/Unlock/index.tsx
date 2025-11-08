@@ -135,7 +135,7 @@ const Unlock = () => {
                         {hasForgotPassword && (
                           <button
                             className={clsx(
-                              'text-r-blue-default font-medium',
+                              'text-r-green-default font-medium',
                               'underline',
                               'ml-[8px]'
                             )}
@@ -157,7 +157,7 @@ const Unlock = () => {
             <Input
               placeholder={t('page.unlock.password.placeholder')}
               className={clsx(
-                'bg-r-neutral-card1 hover:border-rabby-blue-default focus:border-rabby-blue-default placeholder-r-neutral-foot',
+                'bg-r-neutral-card1 hover:border-rabby-green-default focus:border-rabby-green-default placeholder-r-neutral-foot',
                 'h-[56px]',
                 'text-13',
                 'rounded-[8px]'

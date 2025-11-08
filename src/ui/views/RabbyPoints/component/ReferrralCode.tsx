@@ -23,7 +23,7 @@ const StyledInput = styled(Input)`
   }
   &:hover,
   &.ant-input-affix-wrapper-focused {
-    border: 1px solid var(--r-blue-default, #7084ff);
+    border: 1px solid var(--r-green-default, #15f5ba);
   }
 `;
 
@@ -130,7 +130,7 @@ export const SetReferralCode = ({
 
   return (
     <div className="bg-r-blue-light1 rounded-[8px] px-[16px] py-[12px] flex items-center justify-between ">
-      <div className="flex flex-col gap-[2px] text-r-blue-default">
+      <div className="flex flex-col gap-[2px] text-r-green-default">
         <span className="text-[15px] font-medium">
           {t('page.rabbyPoints.referralCode.my-referral-code')}
         </span>
@@ -168,10 +168,10 @@ export const SetReferralCode = ({
             className={clsx(
               'border-[1px] bg-transparent',
               isError && 'border-rabby-red-default',
-              isValidCode && 'border-rabby-blue-default'
+              isValidCode && 'border-rabby-green-default'
             )}
             suffix={
-              <div className="rounded group w-[32px] h-[32px] flex items-center justify-center bg-transparent hover:bg-r-blue-light-1 cursor-pointer text-r-neutral-foot hover:text-r-blue-default">
+              <div className="rounded group w-[32px] h-[32px] flex items-center justify-center bg-transparent hover:bg-r-blue-light1 cursor-pointer text-r-neutral-foot hover:text-r-green-default">
                 <IconDice
                   className="w-[24px] h-[24px]"
                   onClick={getDiceReferralCode}

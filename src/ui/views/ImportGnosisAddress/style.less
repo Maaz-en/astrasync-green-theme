@@ -3,8 +3,9 @@
 .import-gnosis {
   overflow: auto;
   background: var(--r-neutral-bg-2, #f2f4f7);
+
   .header {
-    background: var(--r-blue-default, #7084ff);
+    background: var(--r-green-default, #15f5ba);
   }
 
   .ant-input-darkmode();
@@ -13,17 +14,19 @@
     border: 1px solid #fff;
     border-radius: 100%;
   }
+
   .rabby-container {
-    .ant-input  {
+    .ant-input {
       &:focus {
-        border-color: var(--r-blue-default, #7084ff);
+        border-color: var(--r-green-default, #15f5ba);
       }
     }
   }
-  
+
   .ant-form-item-explain {
     display: none !important;
   }
+
   .error {
     margin-top: 12px;
     font-weight: 400;
@@ -31,6 +34,7 @@
     line-height: 15px;
     color: #ec5151;
   }
+
   .loading {
     margin-top: 20px;
     font-weight: 400;
@@ -44,6 +48,7 @@
 
   .chain-list-container {
     margin-top: 20px;
+
     .desc {
       text-align: left;
       font-weight: 400;
@@ -52,6 +57,7 @@
       color: var(--r-neutral-body, #3e495e);
       margin-bottom: 12px;
     }
+
     .chain-list {
       display: flex;
       flex-wrap: wrap;
@@ -75,6 +81,7 @@
       }
     }
   }
+
   .footer {
     border-top: 0.5px solid var(--r-neutral-line, #d3d8e0);
     background: var(--r-neutral-card-1, #fff);
@@ -89,23 +96,28 @@
         background: #8998ff;
         opacity: 0.4;
         border-radius: 6px;
+
         &::before {
           display: none;
         }
       }
     }
   }
+
   .field {
     max-width: 100%;
   }
+
   .step2 {
     .ant-input-affix-wrapper {
       border-radius: 6px;
     }
+
     .ant-btn-loading {
       display: flex;
       align-items: center;
       justify-content: center;
+
       .ant-btn-loading-icon {
         svg {
           width: 12px;

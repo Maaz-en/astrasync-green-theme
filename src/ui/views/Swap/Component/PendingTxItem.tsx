@@ -104,12 +104,12 @@ export const PendingTxItem = forwardRef<
   { fetchHistory: () => void },
   {
     type:
-      | 'send'
-      | 'swap'
-      | 'bridge'
-      | 'sendNft'
-      | 'approveSwap'
-      | 'approveBridge';
+    | 'send'
+    | 'swap'
+    | 'bridge'
+    | 'sendNft'
+    | 'approveSwap'
+    | 'approveBridge';
     bridgeHistoryList?: BridgeHistory[];
     openBridgeHistory?: () => void;
     onFulfilled?: () => void;
@@ -158,8 +158,8 @@ export const PendingTxItem = forwardRef<
         'chainId' in data
           ? data.chainId
           : 'fromChainId' in data
-          ? data.fromChainId
-          : null;
+            ? data.fromChainId
+            : null;
       const hash = data.hash;
       const newData = await wallet.getRecentTxHistory(
         address,
@@ -307,8 +307,8 @@ export const PendingTxItem = forwardRef<
   const sendChainItem =
     type === 'send' || type === 'sendNft'
       ? findChain({
-          serverId: (data as SendTxHistoryItem)?.token?.chain || '',
-        })
+        serverId: (data as SendTxHistoryItem)?.token?.chain || '',
+      })
       : undefined;
 
   return (
@@ -316,7 +316,7 @@ export const PendingTxItem = forwardRef<
       <div
         className={clsx(
           'flex items-center justify-between cursor-pointer rounded-[8px] px-[16px] py-[14px]',
-          'hover:bg-blue-light hover:bg-opacity-[0.1] hover:border-rabby-blue-default border border-transparent',
+          'hover:bg-blue-light hover:bg-opacity-[0.1] hover:border-rabby-green-default border border-transparent',
           'bg-r-neutral-card-1'
         )}
         onClick={handlePress}
@@ -363,11 +363,10 @@ export const PendingTxItem = forwardRef<
                 />
                 <span className="text-15 font-medium text-r-neutral-title-1">
                   {t('page.swap.approve-x-symbol', {
-                    symbol: `${
-                      (data as ApproveTokenTxHistoryItem).amount
-                    } ${getTokenSymbol(
-                      (data as ApproveTokenTxHistoryItem)?.token
-                    )}`,
+                    symbol: `${(data as ApproveTokenTxHistoryItem).amount
+                      } ${getTokenSymbol(
+                        (data as ApproveTokenTxHistoryItem)?.token
+                      )}`,
                   })}
                 </span>
               </>
