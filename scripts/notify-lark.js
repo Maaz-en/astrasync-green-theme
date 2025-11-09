@@ -59,34 +59,34 @@ async function sendMessage({
         msg_type: 'post',
         content: {
             post: {
-                "zh_cn": {
-                    "title": "🚀 New TxCity Debug Package comes 🌟",
-                    "content": [
+                'zh_cn': {
+                    'title': '🚀 New TxCity Debug Package comes 🌟',
+                    'content': [
                         [
-                            { "tag": "text", "text": `Download URL: ` },
-                            { "tag": "a", "href": downloadURL, "text": downloadURL }
+                            { 'tag': 'text', 'text': 'Download URL: ' },
+                            { 'tag': 'a', 'href': downloadURL, 'text': downloadURL }
                         ],
                         [
-                            { "tag": "text", "text": `MD5: ${md5Value}` },
+                            { 'tag': 'text', 'text': `MD5: ${md5Value}` },
                         ],
                         [
-                            { "tag": "text", "text": `---------` },
+                            { 'tag': 'text', 'text': '---------' },
                         ],
                         [
-                            { "tag": "text", "text": `Actions Job: ` },
-                            { "tag": "a", "href": actionsJobUrl, "text": actionsJobUrl }
+                            { 'tag': 'text', 'text': 'Actions Job: ' },
+                            { 'tag': 'a', 'href': actionsJobUrl, 'text': actionsJobUrl }
                         ],
                         [
-                            { "tag": "text", "text": `Git Commit: ` },
-                            { "tag": "a", "href": gitCommitURL, "text": gitCommitURL }
+                            { 'tag': 'text', 'text': 'Git Commit: ' },
+                            { 'tag': 'a', 'href': gitCommitURL, 'text': gitCommitURL }
                         ],
                         gitRefURL && [
-                            { "tag": "text", "text": `Git Ref: ` },
-                            { "tag": "text", "text": gitRefURL }
+                            { 'tag': 'text', 'text': 'Git Ref: ' },
+                            { 'tag': 'text', 'text': gitRefURL }
                         ],
                         triggers.length && [
-                            { "tag": "text", "text": `Triggers: ` },
-                            { "tag": "text", "text": triggers.join(', ') }
+                            { 'tag': 'text', 'text': 'Triggers: ' },
+                            { 'tag': 'text', 'text': triggers.join(', ') }
                         ],
                     ].filter(Boolean)
                 }

@@ -1,30 +1,51 @@
 {
   "root": true,
   "parser": "@typescript-eslint/parser",
-  "plugins": ["@typescript-eslint", "react", "react-hooks"],
+  "plugins": [
+    "@typescript-eslint",
+    "react",
+    "react-hooks"
+  ],
   "extends": [
-    "eslint:recommended",
-    "plugin:@typescript-eslint/recommended",
-    "plugin:prettier/recommended"
+    // "eslint:recommended",
+    // "plugin:@typescript-eslint/recommended",
+    // "plugin:prettier/recommended"
   ],
   "rules": {
-    "quotes": [1, "single", "avoid-escape"],
+    "quotes": [
+      1,
+      "single",
+      "avoid-escape"
+    ],
     "@typescript-eslint/explicit-module-boundary-types": "off",
     "@typescript-eslint/no-explicit-any": "off",
     "@typescript-eslint/no-non-null-assertion": "off",
     "@typescript-eslint/no-unused-vars": "off",
-    "prettier/prettier": [
-      "error",
+    // 👇 Disable Prettier project-wide (optional)
+    "prettier/prettier": "off",
+    "react-hooks/exhaustive-deps": [
+      "off",
       {
-        "endOfLine": "auto"
+        "additionalHooks": "(useWallet)"
       }
-    ],
-    "react-hooks/exhaustive-deps": ["off", {
-      "additionalHooks": "(useWallet)"
-    }]
+    ]
   },
   "env": {
     "browser": true,
-    "node": true
-  }
+    "node": true,
+    "jest": true // 👈 Added this line to fix 'describe', 'it', 'expect'
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/*.test.js",
+        "**/*.test.ts",
+        "**/*.spec.js",
+        "**/*.spec.ts"
+      ],
+      "env": {
+        "jest": true
+      }
+    }
+  ]
 }

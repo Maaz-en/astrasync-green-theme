@@ -41,7 +41,7 @@ Sentry.init({
 function initAppMeta() {
   const head = document.querySelector('head');
   const icon = document.createElement('link');
-  icon.href = 'https://rabby.io/assets/images/logo-128.png';
+  icon.href = './images/rabby-site-logo.png?t=1754573748833';
   icon.rel = 'icon';
   head?.appendChild(icon);
   const name = document.createElement('meta');

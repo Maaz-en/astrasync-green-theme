@@ -21,7 +21,7 @@ const create = (
     chrome.notifications.create(notificationId, {
       type: 'basic',
       title,
-      iconUrl: chrome.runtime.getURL('./images/icon-64.png'),
+      iconUrl: chrome.runtime.getURL('./images/rabby-site-logo.png'),
       message,
       priority,
       requireInteraction: false,
@@ -31,7 +31,7 @@ const create = (
     browser.notifications.create(notificationId, {
       type: 'basic',
       title,
-      iconUrl: browser.runtime.getURL('./images/icon-64.png'),
+      iconUrl: browser.runtime.getURL('./images/rabby-site-logo.png'),
       message,
       priority,
     });

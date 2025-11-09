@@ -210,7 +210,7 @@ import LogoOdos from 'ui/assets/swap/odos.png';
 import LogoParaswap from 'ui/assets/swap/paraswap.png';
 import LogoMagpie from 'ui/assets/swap/magpie.png';
 
-import RabbyChainLogo from '@/ui/assets/tx-city-logo.jpeg';
+import RabbyChainLogo from 'ui/assets/rabby-chain-logo.png';
 import LogoBinance from 'ui/assets/swap/binance.png';
 import LogoCoinbase from 'ui/assets/swap/coinbase.png';
 import LogoKyberSwap from 'ui/assets/swap/kyberswap.png';

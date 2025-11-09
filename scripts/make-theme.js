@@ -16,7 +16,7 @@ const ROOT = path.resolve(__dirname, '..');
 
 const cssvarSrcfile = path.resolve(ROOT, 'src/ui/style/cssvars.css');
 
-const SPACES = `  `;
+const SPACES = '  ';
 const LINE_BREAK = '\n';
 
 const SPECIAL_DEFAULT_ALPHA = {

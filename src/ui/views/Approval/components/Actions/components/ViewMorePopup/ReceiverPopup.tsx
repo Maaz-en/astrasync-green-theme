@@ -6,7 +6,7 @@ import { Table, Col, Row } from '../Table';
 import * as Values from '../Values';
 import LogoWithText from '../LogoWithText';
 import { ellipsisTokenSymbol, getTokenSymbol } from '@/ui/utils/token';
-import RabbyChainLogo from '@/ui/assets/tx-city-logo.jpeg';
+import RabbyChainLogo from 'ui/assets/rabby-chain-logo.png';
 import { ALIAS_ADDRESS } from '@/constant';
 
 export interface ReceiverData {
