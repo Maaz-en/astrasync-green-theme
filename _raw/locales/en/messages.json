@@ -54,7 +54,7 @@
       "gasPriceTitle": "Gas Price (Gwei)",
       "maxPriorityFee": "Max Priority Fee (Gwei)",
       "eip1559Desc1": "On chains that support EIP-1559, the Priority Fee is the tip for miners to process your transaction. You can save your final gas cost by lowering the Priority Fee, which may cost more time for the transaction to be processed.",
-      "eip1559Desc2": "Here in TxCity, Priority Fee (Tip) = Max Fee - Base Fee. After you set up the Max Priority Fee, the Base Fee will be deducted from it and the rest will be tipped to miners.",
+      "eip1559Desc2": "Here in Rabby, Priority Fee (Tip) = Max Fee - Base Fee. After you set up the Max Priority Fee, the Base Fee will be deducted from it and the rest will be tipped to miners.",
       "hardwareSupport1559Alert": "Make sure your hardware wallet firmware has been upgraded to the version that supports EIP 1559",
       "gasLimitTitle": "Gas limit",
       "recommendGasLimitTip": "Est. {{est}}. Current {{current}}x, recommend ",
@@ -90,7 +90,7 @@
       "safeAdminSigned": "Signed",
       "customRPCErrorModal": {
         "title": "Custom RPC Error",
-        "content": "Your custom RPC is unavailable now. You can disable it and continue signing using TxCity's official RPC",
+        "content": "Your custom RPC is unavailable now. You can disable it and continue signing using Rabby's official RPC",
         "button": "Disable Custom RPC"
       },
       "swap": {
@@ -161,7 +161,7 @@
         "trustValueLessThan": "≤ {{value}}",
         "deployTimeLessThan": "< {{value}} days",
         "amountPopupTitle": "Approve amount",
-        "flagByRabby": "Flagged by TxCity",
+        "flagByRabby": "Flagged by Rabby",
         "contractTrustValueTip": "Trust value refers to the total asset value spent by this contract. A low trust value indicates either risk or inactivity for 180 days.",
         "amount": "Approve Amount:",
         "exceed": "Exceeds your current balance"
@@ -239,19 +239,19 @@
       "transacted": "Transacted before",
       "neverTransacted": "Never transacted before",
       "importedAddress": "Imported address",
-      "fakeTokenAlert": "This is a scam token marked by TxCity",
-      "scamTokenAlert": "This is potentially a low-quality and scam token based on TxCity's detection",
+      "fakeTokenAlert": "This is a scam token marked by Rabby",
+      "scamTokenAlert": "This is potentially a low-quality and scam token based on Rabby's detection",
       "trusted": "Trusted",
       "blocked": "Blocked",
       "noMark": "No mark",
       "markRemoved": "Mark removed",
       "speedUpTooltip": "This accelerated transaction and the original transaction, only one of which will eventually be completed",
-      "decodedTooltip": "This signature is decoded by TxCity Wallet",
+      "decodedTooltip": "This signature is decoded by AstraSync Wallet",
       "signTransactionOnChain": "Sign {{chain}} Transaction",
       "viewRaw": "View Raw",
       "chain": "Chain",
       "unknownActionType": "Unknown Action Type",
-      "sigCantDecode": "This signature can't be decoded by TxCity Wallet",
+      "sigCantDecode": "This signature can't be decoded by AstraSync Wallet",
       "nftCollection": "NFT Collection",
       "floorPrice": "Floor price",
       "contractAddress": "Contract address",
@@ -299,8 +299,8 @@
       },
       "safeTx": {
         "selfHostConfirm": {
-          "title": "Switch to TxCity's Safe Service",
-          "content": "Safe API is unavailable. Switch to the Safe service deployed by TxCity to keep your Safe functional. <strong>All Safe signers must use TxCity Wallet to authorize transactions.<strong>",
+          "title": "Switch to Rabby's Safe Service",
+          "content": "Safe API is unavailable. Switch to the Safe service deployed by Rabby to keep your Safe functional. <strong>All Safe signers must use AstraSync Wallet to authorize transactions.<strong>",
           "button": "OK"
         }
       },
@@ -392,7 +392,7 @@
         "unavailable": "Your Gas Balance is not enough",
         "notEnough": "Gas balance is not enough",
         "GetFreeGasToSign": "Get Free Gas",
-        "rabbyPayGas": "TxCity'll pay for the gas needed – just sign on",
+        "rabbyPayGas": "Rabby'll pay for the gas needed – just sign on",
         "customRpcUnavailableTip": "Custom RPCs are not supported for Free Gas",
         "walletConnectUnavailableTip": "Mobile wallet connected via WalletConnect is not supported for Free Gas",
         "watchUnavailableTip": "Watch-only address is not supported for Free Gas"
@@ -418,7 +418,7 @@
         "connected": "Connected and ready to sign",
         "howToSwitch": "How to switch",
         "wrongAddressAlert": "You've switched to a different address on mobile wallet. Please switch to the correct address in mobile wallet",
-        "connectBeforeSign": "{{0}} is not connected to TxCity, please connect before signing",
+        "connectBeforeSign": "{{0}} is not connected to Rabby, please connect before signing",
         "chainSwitched": "You've switched to a different chain on mobile wallet. Please switch to {{0}} in mobile wallet",
         "latency": "Latency",
         "requestSuccessToast": "Request successfully sent",
@@ -491,10 +491,10 @@
       "testnet": "Testnet",
       "mainnet": "Mainnet",
       "cancelTransaction": "Cancel Transaction",
-      "detectedMultipleRequestsFromThisDapp": "Detected multiple requests from this Dapp",
+      "detectedMultipleRequestsFromThisDapp": "Detected multiple requests from this App",
       "cancelCurrentTransaction": "Cancel current transaction",
-      "cancelAll": "Cancel all {{count}} requests from Dapp",
-      "blockDappFromSendingRequests": "Block Dapp from sending requests for 1 min",
+      "cancelAll": "Cancel all {{count}} requests from App",
+      "blockDappFromSendingRequests": "Block App from sending requests for 1 min",
       "cancelConnection": "Cancel connection",
       "cancelCurrentConnection": "Cancel current connection",
       "imKeyNotConnected": "imKey is not connected",
@@ -547,7 +547,7 @@
         "label": "Transactions",
         "empty": {
           "title": "No signed transactions yet",
-          "desc": "All transactions signed via TxCity will be listed here."
+          "desc": "All transactions signed via Rabby will be listed here."
         },
         "common": {
           "unlimited": "unlimited",
@@ -645,7 +645,7 @@
         "label": "Text",
         "empty": {
           "title": "No signed texts yet",
-          "desc": "All texts signed via TxCity will be listed here."
+          "desc": "All texts signed via Rabby will be listed here."
         }
       }
     },
@@ -893,8 +893,8 @@
       "openPositionTips": "Trading perpetual contracts involves significant risk, including the potential for sudden and total loss of your investment and collateral due to high leverage and market volatility, and may not be suitable for all users. Prices may be influenced by funding rates and liquidity and you may be subject to automatic liquidations without notice. Market data provided by Hyperliquid.",
       "liquidationPriceTips": "The price at which your position is automatically closed by the exchange to prevent further losses when your margin falls below the maintenance margin level.",
       "sizeTips": "The total value or quantity of your trade, set by margin and leverage.",
-      "rabbyFeeTips": "TxCity fee: 0.04%",
-      "rabbyFeeTipsZero": "TxCity fee: 0%",
+      "rabbyFeeTips": "Rabby fee: 0.04%",
+      "rabbyFeeTipsZero": "Rabby fee: 0%",
       "providerFeeTips": "Hyperliquid fee: {{fee}}",
       "timeAgo": "{{time}} ago",
       "takeProfitTipsLong": "Take profit price must be higher than current price",
@@ -966,7 +966,7 @@
             "noSend": "No transfers to this address in 180 days",
             "dexNoDeposite": "Not a CEX deposit address, funds may be lost",
             "contractAddress": "Contract address detected, funds may be lost",
-            "scamAddress": "Scam address flagged by TxCity"
+            "scamAddress": "Scam address flagged by Rabby"
           }
         }
       }
@@ -1158,14 +1158,14 @@
       "topUpChain": "Top Up Chain",
       "Amount": "Amount",
       "Continue": "Continue",
-      "InsufficientBalance": "There is not enough balance in TxCity's contract address for the current chain. Please try again later.",
+      "InsufficientBalance": "There is not enough balance in Rabby's contract address for the current chain. Please try again later.",
       "hightGasFees": "This top up amount is too small because the target network requires high gas fees.",
       "No_Tokens": "No Tokens",
       "InsufficientBalanceTips": "Insufficient balance",
       "payment": "Gas Top Up Payment",
       "Loading_Tokens": "Loading Tokens...",
       "Including-service-fee": "Including {{fee}} service fee",
-      "service-fee-tip": "By providing the service for Gas Top Up, TxCity has to bear the loss of token fluctuation and the gas fee for the top up. Therefore a 20% service fee is charged.",
+      "service-fee-tip": "By providing the service for Gas Top Up, Rabby has to bear the loss of token fluctuation and the gas fee for the top up. Therefore a 20% service fee is charged.",
       "Confirm": "Confirm",
       "Deposit-tip": "Deposit with USDC/USDT",
       "Value": "Value",
@@ -1204,11 +1204,11 @@
       "amount-in": "Amount in {{symbol}}",
       "unlimited-allowance": "Unlimited allowance",
       "insufficient-balance": "Insufficient balance",
-      "no-fee-for-wrap": "No TxCity fee for Wrap",
+      "no-fee-for-wrap": "No Rabby fee for Wrap",
       "hidden-no-quote-rates_one": "{{count}} rate unavailable",
       "hidden-no-quote-rates_other": "{{count}} rates unavailable",
       "Gas-fee-too-high": "Gas fee too high",
-      "rabby-fee": "TxCity fee",
+      "rabby-fee": "Rabby fee",
       "preferMEV": "Prefer MEV Guarded",
       "preferMEVTip": "Enable \"MEV Guarded\" feature for Ethereum swaps to reduce sandwich attack risks. Note: this feature is not supported if you use a custom RPC or wallet connect address",
       "minimum-received": "Minimum received",
@@ -1223,7 +1223,7 @@
       "this-exchange-is-not-enabled-to-trade-by-you": "This exchange is not enabled to trade by you.",
       "enable-it": "Enable it",
       "this-token-pair-is-not-supported": "Token pair is not supported",
-      "QuoteLessWarning": "The receiving amount is estimated from TxCity transaction simulation. The offer provided by dex is {{receive}}. You'll receive {{diff}}  less than the expected offer.",
+      "QuoteLessWarning": "The receiving amount is estimated from Rabby transaction simulation. The offer provided by dex is {{receive}}. You'll receive {{diff}}  less than the expected offer.",
       "by-transaction-simulation-the-quote-is-valid": "By transaction simulation, the quote is valid",
       "wrap-contract": "Wrap Contract",
       "directlySwap": "Wrapping {{symbol}} tokens directly with the smart contract",
@@ -1252,7 +1252,7 @@
       "i-understand-and-accept-it": "I understand and accept it",
       "confirm": "Confirm",
       "tradingSettingTip1": "1. Once enabled, you will interact with the contract from the exchange directly",
-      "tradingSettingTip2": "2. TxCity is not liable for any risks arising from the contract of the exchanges",
+      "tradingSettingTip2": "2. Rabby is not liable for any risks arising from the contract of the exchanges",
       "gas-fee": "GasFee: {{gasUsed}}",
       "estimate": "Estimate:",
       "actual": "Actual:",
@@ -1262,7 +1262,7 @@
       "process-with-two-step-approve": "Proceed with two step approve",
       "fetch-best-quote": "Fetching the Best quote",
       "usd-after-fees": "≈ {{usd}} ",
-      "no-fees-for-wrap": "No TxCity fee for Wrap",
+      "no-fees-for-wrap": "No Rabby fee for Wrap",
       "No-available-quote": "No available quote",
       "price-impact": "Price Impact",
       "loss-tips": "You're losing {{usd}}. Try a smaller amount in a small market.",
@@ -1270,9 +1270,9 @@
       "no-quote-found": "No quote found",
       "source": "Source",
       "rabbyFee": {
-        "title": "TxCity fee",
-        "swapDesc": "TxCity Wallet will always find the best possible rate from top aggregators and verify the reliability of their offers. TxCity charges a 0.25% fee (0% for wrapping), which is automatically included in the quote.",
-        "bridgeDesc": "TxCity Wallet will always find the best possible rate from top aggregators and verify the reliability of their offers. TxCity charges a 0.25% fee, which is automatically included in the quote.",
+        "title": "Rabby fee",
+        "swapDesc": "AstraSync Wallet will always find the best possible rate from top aggregators and verify the reliability of their offers. Rabby charges a 0.25% fee (0% for wrapping), which is automatically included in the quote.",
+        "bridgeDesc": "AstraSync Wallet will always find the best possible rate from top aggregators and verify the reliability of their offers. Rabby charges a 0.25% fee, which is automatically included in the quote.",
         "wallet": "Wallet",
         "rate": "Fee rate",
         "button": "Got it"
@@ -1321,7 +1321,7 @@
       "estimated-value": "≈ {{value}} ",
       "best": "Best",
       "bridge-cost": "Bridge cost",
-      "rabby-fee": "TxCity fee",
+      "rabby-fee": "Rabby fee",
       "bridge-via-x": "Bridge on {{name}}",
       "no-route-found": "No route found",
       "aggregator-not-enabled": "This aggregator is not enabled to trade by you.",
@@ -1344,7 +1344,7 @@
         "confirmModal": {
           "title": "Enable Trading with this Aggregator",
           "tip1": "1. Once enabled, you will interact directly with the contract from this aggregator.",
-          "tip2": "2. TxCity is not liable for any risks arising from the contract of this aggregator",
+          "tip2": "2. Rabby is not liable for any risks arising from the contract of this aggregator",
           "i-understand-and-accept-it": "I understand and accept it"
         }
       },
@@ -1368,7 +1368,7 @@
       "whitelisted-address": "Whitelisted address",
       "addressTypeTip": "Imported by {{type}}",
       "delete-desc": "Before you delete, keep the following points in mind to understand how to protect your assets.",
-      "delete-checklist-1": "I understand that if I delete this address, the corresponding Private Key & Seed Phrase of this address will be deleted and TxCity will NOT be able to recover it.",
+      "delete-checklist-1": "I understand that if I delete this address, the corresponding Private Key & Seed Phrase of this address will be deleted and Rabby will NOT be able to recover it.",
       "delete-checklist-2": "I confirm that I have backed up the private key or Seed Phrase and I'm ready to delete it now.",
       "confirm": "Confirm",
       "cancel": "Cancel",
@@ -1400,7 +1400,7 @@
       "passphraseError": "Passphrase invalid",
       "addNewAddress": "Add New Address",
       "CurrentDappAddress": {
-        "desc": "Switch Dapp Address"
+        "desc": "Switch App Address"
       }
     },
     "dashboard": {
@@ -1417,21 +1417,22 @@
           "feedback": "Feedback",
           "more": "More",
           "manageAddress": "Manage Address",
-          "nft": "NFT",
+          "nft": "Agents",
           "ecology": "Ecosystem",
           "bridge": "Bridge",
           "perps": "Perps",
+          
           "gasAccount": "GasAccount",
           "setting": "Setting",
-          "searchDapp": "Search Dapp",
-          "dapps": "Dapps"
+          "searchDapp": "Search App",
+          "dapps": "Apps"
         },
         "comingSoon": "Coming soon",
         "soon": "Soon",
         "refreshTheWebPageToTakeEffect": "Refresh the web page to take effect",
-        "rabbyIsInUseAndMetamaskIsBanned": "TxCity is in use and Metamask is banned",
+        "rabbyIsInUseAndMetamaskIsBanned": "Rabby is in use and Metamask is banned",
         "flip": "Flip",
-        "metamaskIsInUseAndRabbyIsBanned": "MetaMask is in use and TxCity is banned",
+        "metamaskIsInUseAndRabbyIsBanned": "MetaMask is in use and Rabby is banned",
         "transactionNeedsToSign": "transaction needs to sign",
         "transactionsNeedToSign": "transactions need to sign",
         "view": "View",
@@ -1448,43 +1449,42 @@
         "missingDataTooltip": "Balance may not be updated due to current network issues with {{text}}.",
         "chain": " chain, ",
         "chainEnd": " chain",
-        "appChainTips": "Hyperliquid & Polymarket Account not included",
-        "slotAppChainTips": "{{appChainNames}} Account not included"
+        "appChainTips": "Hyperliquid & Polymarket Account not included"
       },
       "recentConnection": {
         "disconnected": "Disconnected",
         "rpcUnavailable": "The custom RPC is unavailable",
-        "metamaskTooltip": "You prefer to use MetaMask with this dapp. Update this settings anytime in Settings > MetaMask Preferred Dapps",
+        "metamaskTooltip": "You prefer to use MetaMask with this App. Update this settings anytime in Settings > MetaMask Preferred Apps",
         "connected": "Connected",
         "notConnected": "Not connected",
-        "connectedDapp": "TxCity is not connected to the current Dapp.To connect, find and click the connect button on the Dapp’s webpage.",
-        "noDappFound": "No Dapp found",
+        "connectedDapp": "Rabby is not connected to the current App.To connect, find and click the connect button on the App’s webpage.",
+        "noDappFound": "No App found",
         "disconnectAll": "Disconnect All",
         "disconnectRecentlyUsed": {
-          "title_one": "Disconnect <strong>{{count}}</strong> connected Dapp",
-          "title_other": "Disconnect <strong>{{count}}</strong> connected Dapps",
-          "description": "Pinned DApps will remain connected",
-          "title": "Disconnect recently used <strong>{{count}}</strong> DApps"
+          "title_one": "Disconnect <strong>{{count}}</strong> connected App",
+          "title_other": "Disconnect <strong>{{count}}</strong> connected Apps",
+          "description": "Pinned Apps will remain connected",
+          "title": "Disconnect recently used <strong>{{count}}</strong> Apps"
         },
-        "title": "Connected Dapps",
+        "title": "Connected Apps",
         "pinned": "Pinned",
-        "noPinnedDapps": "No pinned dapps",
+        "noPinnedDapps": "No pinned Apps",
         "dragToSort": "Drag to sort",
         "recentlyConnected": "Recently connected",
-        "noRecentlyConnectedDapps": "No recently connected Dapps",
-        "noConnectedDapps": "No connected Dapps",
-        "dapps": "Dapps",
-        "metamaskModeTooltip": "Can’t connect TxCity on this Dapp? Try enabling <1>MetaMask Mode</1>",
-        "metamaskModeTooltipNew": "TxCity Wallet will connect when you select \"MetaMask\" on the Dapp. You can manage this in More > Connect TxCity by Disguising as MetaMask"
+        "noRecentlyConnectedDapps": "No recently connected Apps",
+        "noConnectedDapps": "No connected Apps",
+        "dapps": "Apps",
+        "metamaskModeTooltip": "Can’t connect Rabby on this App? Try enabling <1>MetaMask Mode</1>",
+        "metamaskModeTooltipNew": "AstraSync Wallet will connect when you select \"MetaMask\" on the App. You can manage this in More > Connect Rabby by Disguising as MetaMask"
       },
       "feedback": {
         "directMessage": {
           "content": "Direct Message",
-          "description": "Chat with TxCity Wallet Official on DeBank"
+          "description": "Chat with AstraSync Wallet Official on DeBank"
         },
         "proposal": {
           "content": "Proposal",
-          "description": "Submit a proposal for TxCity Wallet on DeBank"
+          "description": "Submit a proposal for AstraSync Wallet on DeBank"
         },
         "title": "Feedback"
       },
@@ -1510,10 +1510,10 @@
       },
       "rabbyBadge": {
         "imageLabel": "rabby badge",
-        "title": "Claim TxCity Badge for",
+        "title": "Claim Rabby Badge for",
         "freeGasTitle": "Claim Free Gas Badge for",
         "enterClaimCode": "Enter claim code",
-        "swapTip": "You need to complete a swap with notable dex within TxCity Wallet first.",
+        "swapTip": "You need to complete a swap with notable dex within AstraSync Wallet first.",
         "freeGasTip": "Please sign a transaction using Free Gas. The 'Free Gas' button will appear automatically when your gas is not enough.",
         "learnMore": "Learn More",
         "goToSwap": "Go to Swap",
@@ -1522,8 +1522,8 @@
         "noCode": "You haven’t activated claim code for this address",
         "freeGasNoCode": "Please click the button below to visit DeBank and get the claim code using your current address first.",
         "learnMoreOnDebank": "Learn more on DeBank",
-        "rabbyValuedUserNo": "TxCity Valued User No.{{num}}",
-        "rabbyFreeGasUserNo": "TxCity Free Gas User No.{{num}}",
+        "rabbyValuedUserNo": "Rabby Valued User No.{{num}}",
+        "rabbyFreeGasUserNo": "Rabby Free Gas User No.{{num}}",
         "claimSuccess": "Claim Success",
         "viewOnDebank": "View on DeBank"
       },
@@ -1559,16 +1559,16 @@
         "clearPendingTip1": "This action removes the pending transaction from your interface, helping resolve issues caused by long pending durations on the network.",
         "clearPendingTip2": "It does not affect your account balances or require re-entering your seed phrase. All assets and account details remain secure.",
         "autoLockTime": "Auto lock time",
-        "claimRabbyBadge": "Claim TxCity Badge!",
+        "claimRabbyBadge": "Claim Rabby Badge!",
         "cancel": "Cancel",
         "enableWhitelist": "Enable Whitelist",
         "disableWhitelist": "Disable Whitelist",
-        "enableWhitelistTip": "Once enabled, you can only send assets to the addresses in the whitelist using TxCity.",
+        "enableWhitelistTip": "Once enabled, you can only send assets to the addresses in the whitelist using Rabby.",
         "disableWhitelistTip": "You can send assets to any address once disabled",
         "warning": "Warning",
         "clearWatchAddressContent": "Do you make sure to delete all Watch Mode address?",
         "updateVersion": {
-          "content": "A new update for TxCity Wallet is available. Click to check how to update manually.",
+          "content": "A new update for AstraSync Wallet is available. Click to check how to update manually.",
           "okText": "See Tutorial",
           "successTip": "You are using the latest version",
           "title": "Update Available"
@@ -1578,8 +1578,8 @@
           "lockWallet": "Lock Wallet",
           "signatureRecord": "Signature Record",
           "manageAddress": "Manage Address",
-          "connectedDapp": "Connected Dapps",
-          "searchDapps": "Search Dapps",
+          "connectedDapp": "Connected Apps",
+          "searchDapps": "Search Apps",
           "gasTopUp": "Gas Top Up",
           "ecosystem": "Ecosystem"
         },
@@ -1587,13 +1587,13 @@
           "label": "Settings",
           "enableWhitelistForSendingAssets": "Enable Whitelist For Sending Assets",
           "customRpc": "Modify RPC URL",
-          "metamaskPreferredDapps": "MetaMask Preferred Dapps",
+          "metamaskPreferredDapps": "MetaMask Preferred Apps",
           "currentLanguage": "Current Language",
           "enableTestnets": "Enable Testnets",
           "toggleThemeMode": "Theme Mode",
           "themeMode": "Theme Mode",
           "customTestnet": "Add Custom Network",
-          "enableDappAccount": "Switch Dapp Address Independently"
+          "enableDappAccount": "Switch App Address Independently"
         },
         "aboutUs": "About us",
         "currentVersion": "Current Version",
@@ -1605,20 +1605,20 @@
         "requestDeBankTestnetGasToken": "Request DeBank Testnet Gas Token",
         "clearPendingWarningTip": "The removed transaction may still be confirmed on-chain unless it is replaced.",
         "DappAccount": {
-          "title": "Switch Dapp Address Independently",
-          "desc": "Once enabled, you can choose which address to connect to each Dapp independently. Switching your main address won't affect the address connected to each Dapp.",
+          "title": "Switch App Address Independently",
+          "desc": "Once enabled, you can choose which address to connect to each App independently. Switching your main address won't affect the address connected to each App.",
           "button": "Enable"
         },
         "rateModalTriggerOnHome": {
-          "description": "How do you rate TxCity Wallet ?"
+          "description": "How do you rate AstraSync Wallet ?"
         },
         "rateModal": {
-          "thxDesc": "If you like TxCity, a quick rating on the Chrome Store would mean a lot.",
+          "thxDesc": "If you like Rabby, a quick rating on the Chrome Store would mean a lot.",
           "thxTitle": "Thank you!",
           "rateOnChromeStoreButton": "Rate on Chrome Web Store",
           "feedbackDesc": "Have feedback? We’re listening.",
           "submitFeedbackButton": "Submit",
-          "feedbackPlaceholder": "TxCity values your feedback!",
+          "feedbackPlaceholder": "Rabby values your feedback!",
           "feedbackSuccess": "Thank you for your feedback!"
         }
       },
@@ -1626,14 +1626,14 @@
         "noIssuer": "No issuer information available",
         "NoListedBy": "No listing information available",
         "NoSupportedExchanges": "No supported exchanges available",
-        "customizedHasAddedTips": "The token is not listed by TxCity. You've added it to the token list manually.",
+        "customizedHasAddedTips": "The token is not listed by Rabby. You've added it to the token list manually.",
         "AddToMyTokenList": "Add to my token list",
         "maybeScamTips": "This is a low-quality token and may be a scam",
         "verifyScamTips": "This is a scam token",
         "blockedTip": "Blocked token will not be shown in token list",
         "blocked": "Blocked",
-        "selectedCustom": "The token is not listed by TxCity. You've added it to the token list manually.",
-        "notSelectedCustom": "Token is not listed by TxCity. It will be added to the token list if you switch on.",
+        "selectedCustom": "The token is not listed by Rabby. You've added it to the token list manually.",
+        "notSelectedCustom": "Token is not listed by Rabby. It will be added to the token list if you switch on.",
         "customized": "Customized",
         "scamTx": "Scam tx",
         "txFailed": "Failed",
@@ -1705,13 +1705,12 @@
           "summaryTips": "Asset value divided by total net worth",
           "summaryDescription": "All assets in protocols (e.g. LP tokens) are resolved to the underlying assets for statistical calculations",
           "noMatch": "No Match",
-          "noTokens": "No Tokens",
           "lowValueDescription": "Low value assets will be shown here",
           "lowValueAssets_0": "{{count}} low value token",
           "lowValueAssets_one": "{{count}} low value token",
           "lowValueAssets_other": "{{count}} low value tokens"
         },
-        "noAssets": "No assets",
+        "noAssets": "No agents",
         "blockLinkText": "Search address to block token",
         "blockDescription": "Token blocked by you will be shown here",
         "unfoldChain": "Unfold 1 chain",
@@ -1739,8 +1738,6 @@
         },
         "TestnetAssetListContainer": {
           "add": "Token",
-          "addNetwork": "Add Network",
-          "addToken": "Add Token",
           "addTestnet": "Network"
         },
         "noTestnetAssets": "No Custom Network Assets",
@@ -1790,9 +1787,9 @@
       },
       "MetamaskModePopup": {
         "title": "MetaMask Mode",
-        "desc": "If you can’t connect TxCity on a Dapp, enable MetaMask Mode and connect by selecting the MetaMask option.",
-        "footerText": "Add more Dapps to MetaMask Mode in More > MetaMask Mode",
-        "enableDesc": "Enable if Dapp only works with MetaMask",
+        "desc": "If you can’t connect Rabby on a App, enable MetaMask Mode and connect by selecting the MetaMask option.",
+        "footerText": "Add more Apps to MetaMask Mode in More > MetaMask Mode",
+        "enableDesc": "Enable if App only works with MetaMask",
         "toastSuccess": "Enabled. Refresh the page to reconnect."
       },
       "offlineChain": {
@@ -1800,25 +1797,25 @@
         "tips": "{{chain}} Chain will not be integrated on {{date}}. Your assets won’t be affected but won’t be included in your total balance. To access them, you may add it as a custom network in “More”."
       },
       "recentConnectionGuide": {
-        "title": "Switch address for Dapp connection here",
+        "title": "Switch address for App connection here",
         "button": "Got it"
       },
       "rabbyPointsPopup": {
-        "title": "TxCity Points",
-        "desc": "Check your points in TxCity Mobile.",
+        "title": "Rabby Points",
+        "desc": "Check your points in Rabby Mobile.",
         "downloadIntro": "Don’t have the app yet? Download now."
       }
     },
     "nft": {
       "floorPrice": "/ Floor Price:",
-      "title": "NFT",
+      "title": "Agents",
       "all": "All",
       "starred": "Starred ({{count}})",
       "empty": {
-        "title": "No Starred NFT",
-        "description": "You can select NFT from \"All\" and add to \"Starred\""
+        "title": "No Starred Agents",
+        "description": "You can select Agents from \"All\" and add to \"Starred\""
       },
-      "noNft": "No NFT"
+      "noNft": "No Agents"
     },
     "newAddress": {
       "title": "Add an Address",
@@ -1857,14 +1854,14 @@
           "answer": "A 12, 18, or 24-word phrase used to control your assets."
         },
         "isItSafeToImportItInRabby": {
-          "question": "Is it safe to import it in TxCity?",
+          "question": "Is it safe to import it in Rabby?",
           "answer": "Yes, it will be stored locally on your browser and only accessible to you."
         },
         "importError": "[CreateMnemonics] unexpected step {{0}}",
         "importQuestion1": "If I lose or share my seed phrase, I’ll lose access to my assets permanently",
-        "importQuestion2": "My seed phrase is only stored on my device. TxCity can’t access it",
-        "importQuestion3": "If I uninstall TxCity without backing up my seed phrase, it cannot be recovered by TxCity",
-        "importQuestion4": "If I uninstall TxCity without backing up the seed phrase, TxCity cannot retrieve it for me.",
+        "importQuestion2": "My seed phrase is only stored on my device. Rabby can’t access it",
+        "importQuestion3": "If I uninstall Rabby without backing up my seed phrase, it cannot be recovered by Rabby",
+        "importQuestion4": "If I uninstall Rabby without backing up the seed phrase, Rabby cannot retrieve it for me.",
         "riskTips": "Before you start, please read and keep the following security tips in mind.",
         "showSeedPhrase": "Show Seed Phrase",
         "backup": "Backup Seed Phrase",
@@ -1893,12 +1890,12 @@
       },
       "metamask": {
         "step1": " Export seed phrase or private key from MetaMask <br /> <1>Click to view tutorial <1/></1>",
-        "step2": "Import the seed phrase or private key in TxCity",
+        "step2": "Import the seed phrase or private key in Rabby",
         "step3": "Import is completed and all your assets will <br /> appear automatically",
         "how": "How to import my MetaMask Account?",
         "step": "Step",
         "importSeedPhrase": "Import the seed phrase or private key",
-        "importSeedPhraseTips": "It will only be stored locally on the browser. TxCity will never have access to your private information.",
+        "importSeedPhraseTips": "It will only be stored locally on the browser. Rabby will never have access to your private information.",
         "tips": "Tips:",
         "tipsDesc": "Your seed phrase/private key does not belong to MetaMask or any specific wallet; it only belongs to you."
       },
@@ -1914,7 +1911,7 @@
           "question": "Do you want to switch to this address?"
         },
         "isItSafeToImportItInRabby": {
-          "question": "Is it safe to import it in TxCity?",
+          "question": "Is it safe to import it in Rabby?",
           "answer": "Yes, it will be stored locally on your browser and only accessible to you."
         },
         "isItPossibleToImportKeystore": {
@@ -1926,9 +1923,9 @@
       "importedSuccessfully": "Imported Successfully",
       "ledger": {
         "title": "Connect Ledger",
-        "cameraPermissionTitle": "Allow TxCity to access the camera",
-        "cameraPermission1": "Allow TxCity to access the camera in the browser pop-up",
-        "allowRabbyPermissionsTitle": "Allow TxCity permissions to:",
+        "cameraPermissionTitle": "Allow Rabby to access the camera",
+        "cameraPermission1": "Allow Rabby to access the camera in the browser pop-up",
+        "allowRabbyPermissionsTitle": "Allow Rabby permissions to:",
         "ledgerPermission1": "Connect to an HID device",
         "ledgerPermissionTip": "Please click \"Allow\" below and authorize access to your Ledger in the following pop-up window.",
         "permissionsAuthorized": "Permissions Authorized",
@@ -1947,19 +1944,19 @@
       },
       "keystone": {
         "title": "Connect Keystone",
-        "allowRabbyPermissionsTitle": "Allow TxCity permissions to:",
+        "allowRabbyPermissionsTitle": "Allow Rabby permissions to:",
         "keystonePermission1": "Connect to an USB device",
         "keystonePermissionTip": "Please click \"Allow\" below to authorize access to your Keystone in the following pop-up window, and ensure your Keystone 3 Pro is on the homepage.",
         "noDeviceFoundError": "Plug in a single Keystone",
         "deviceIsLockedError": "Enter password to unlock",
-        "deviceRejectedExportAddress": "Approve connection to TxCity",
+        "deviceRejectedExportAddress": "Approve connection to Rabby",
         "deviceIsBusy": "Device is busy",
         "exportAddressJustAllowedOnHomePage": "Export address just allowed on home page",
         "unknowError": "Unknown error, please try again"
       },
       "onekey": {
         "onekeyPermission1": "Connect to an USB device",
-        "allowRabbyPermissionsTitle": "Allow TxCity permissions to:",
+        "allowRabbyPermissionsTitle": "Allow Rabby permissions to:",
         "onekeyPermissionTip": "Please click \"Allow\" below to authorize access to your OneKey in the following pop-up window. If OneKey doesn't appear in the popup, please check if your device is properly connected to the computer.",
         "whyOneKey": "Why OneKey?",
         "buyOneKey": "Buy OneKey",
@@ -2007,14 +2004,14 @@
       },
       "hd": {
         "tooltip": {
-          "removed": "The address is removed from TxCity",
-          "added": "The address is added to TxCity",
+          "removed": "The address is removed from Rabby",
+          "added": "The address is added to Rabby",
           "connectError": "Connect has stopped. Please refresh the page to connect again.",
           "disconnected": "Unable to connect to Hardware wallet. Please try to re-connect."
         },
         "waiting": "Waiting",
         "clickToGetInfo": "Click to get the information on-chain",
-        "addToRabby": "Add to TxCity",
+        "addToRabby": "Add to AstraSync",
         "basicInformation": "Basic information",
         "addresses": "Addresses",
         "loadingAddress": "Loading {{0}}/{{1}} addresses",
@@ -2126,7 +2123,7 @@
         "manageNgraveZero": "Manage NGRAVE ZERO",
         "done": "Done",
         "addressesIn": "Addresses in {{0}}",
-        "addressesInRabby": "Addresses in TxCity{{0}}",
+        "addressesInRabby": "Addresses in AstraSync{{0}}",
         "qrCode": {
           "switch": {
             "title": "Switch to a new {{0}} device",
@@ -2168,40 +2165,40 @@
         "placeholder": "Enter the Password to Unlock",
         "error": "incorrect password"
       },
-      "title": "TxCity Wallet",
-      "description": "Wallet for your Agents",
+      "title": "AstraSync Wallet",
+      "description": "Your AstraSync AI Agent Wallet",
       "btnForgotPassword": "Forgot Password?"
     },
     "addToken": {
       "noTokenFound": "No token found",
-      "tokenSupported": "Token has been supported on TxCity",
+      "tokenSupported": "Token has been supported on Rabby",
       "tokenCustomized": "Current token has already been added to customized",
       "tokenNotFound": "Token not found from this contract address",
-      "title": "Add custom token to TxCity",
+      "title": "Add custom token to Rabby",
       "balance": "Balance",
       "tokenOnMultiChains": "Token address on multiple chains. Please choose one",
       "noTokenFoundOnThisChain": "No token found on this chain",
       "hasAdded": "You have been added this token."
     },
     "switchChain": {
-      "title": "Add Custom Network to TxCity",
-      "chainNotSupport": "The requested chain is not supported by TxCity yet",
+      "title": "Add Custom Network to Rabby",
+      "chainNotSupport": "The requested chain is not supported by Rabby yet",
       "testnetTip": "Please turn on \"Enable Testnets\" under \"More\" before connecting to testnets",
-      "chainNotSupportYet": "The requested chain is not supported by TxCity yet",
+      "chainNotSupportYet": "The requested chain is not supported by Rabby yet",
       "chainId": "Chain ID:",
       "unknownChain": "Unknown chain",
       "requestsReceived": "1 request received",
       "requestsReceivedPlural": "{{count}} requests received",
-      "requestRabbyToSupport": "Request TxCity to Support",
-      "chainNotSupportAddChain": "The requested chain is not Integrated by TxCity yet You can add it as a Custom Testnet",
+      "requestRabbyToSupport": "Request Rabby to Support",
+      "chainNotSupportAddChain": "The requested chain is not Integrated by Rabby yet You can add it as a Custom Testnet",
       "addChain": "Add Testnet",
-      "desc": "The requested network is not Integrated by TxCity yet You can add it as a custom network manually"
+      "desc": "The requested network is not Integrated by Rabby yet You can add it as a custom network manually"
     },
     "signText": {
       "title": "Sign Text",
       "message": "Text Message",
       "createKey": {
-        "interactDapp": "Interact Dapp",
+        "interactDapp": "Interact App",
         "description": "Description"
       },
       "sameSafeMessageAlert": "The same message is confirmed; no additional signature is required."
@@ -2228,15 +2225,15 @@
       "listedBy": "Listed by",
       "sitePopularity": "Site popularity",
       "myMark": "My Mark",
-      "flagByRabby": "Flagged by TxCity",
+      "flagByRabby": "Flagged by Rabby",
       "flagByMM": "Flagged by MetaMask",
       "flagByScamSniffer": "Flagged by ScamSniffer",
-      "verifiedByRabby": "Verified by TxCity",
+      "verifiedByRabby": "Verified by Rabby",
       "foundForbiddenRisk": "Found forbidden risks. Connection is blocked.",
       "markAsTrustToast": "Mark as \"Trusted\"",
       "markAsBlockToast": "Mark as \"Blocked\"",
       "markRemovedToast": "Mark removed",
-      "title": "Connect to Dapp",
+      "title": "Connect to App",
       "selectChainToConnect": "Select a chain to connect for",
       "markRuleText": "My mark",
       "connectBtn": "Connect",
@@ -2274,7 +2271,7 @@
       "backup-seed-phrase": "Backup Seed Phrase",
       "delete-address": "Delete address",
       "delete-desc": "Before you delete, keep the following points in mind to understand how to protect your assets.",
-      "direct-delete-desc": "This address is a {{renderBrand}} address, TxCity does not store the private key or seed phrase for this address, you can just delete it",
+      "direct-delete-desc": "This address is a {{renderBrand}} address, Rabby does not store the private key or seed phrase for this address, you can just delete it",
       "admins": "Admins",
       "tx-requires": "Any transaction requires <2>{{num}}</2> confirmations",
       "edit-memo-title": "Edit address note",
@@ -2293,18 +2290,18 @@
       "manage-addresses-under": "Manage addresses under this {{brand}}"
     },
     "preferMetamaskDapps": {
-      "title": "MetaMask Preferred Dapps",
-      "desc": "The following dapps will remain connected through MetaMask, regardless           of the wallet you've flipped to",
+      "title": "MetaMask Preferred Apps",
+      "desc": "The following Apps will remain connected through MetaMask, regardless           of the wallet you've flipped to",
       "howToAdd": "How to Add",
       "howToAddDesc": "Right click on the website and find this option",
-      "empty": "No dapps"
+      "empty": "No Apps"
     },
     "customRpc": {
       "opened": "Opened",
       "closed": "Closed",
       "empty": "No custom RPC URL",
       "title": "Modify RPC URL",
-      "desc": "Once modified, the custom RPC will replace TxCity's node. To continue using TxCity's node, delete the custom RPC.",
+      "desc": "Once modified, the custom RPC will replace Rabby's node. To continue using Rabby's node, delete the custom RPC.",
       "add": "Modify RPC URL",
       "EditRPCModal": {
         "invalidRPCUrl": "Invalid RPC URL",
@@ -2321,9 +2318,9 @@
     },
     "requestDebankTestnetGasToken": {
       "title": "Request DeBank Testnet Gas Token",
-      "mintedTip": "TxCity Badge holders can request once a day",
-      "notMintedTip": "Request available for TxCity Badge holders only",
-      "claimBadgeBtn": "Claim TxCity Badge",
+      "mintedTip": "Rabby Badge holders can request once a day",
+      "notMintedTip": "Request available for Rabby Badge holders only",
+      "claimBadgeBtn": "Claim Rabby Badge",
       "time": "Per day",
       "requested": "You have requested today",
       "requestBtn": "Request"
@@ -2378,7 +2375,7 @@
       "clickToShowQr": "Click to show private key QR Code"
     },
     "ethSign": {
-      "alert": "Signing with 'eth_sign' can lead to asset loss. For your safety,             TxCity does not support this method."
+      "alert": "Signing with 'eth_sign' can lead to asset loss. For your safety,             Rabby does not support this method."
     },
     "createPassword": {
       "title": "Set Password",
@@ -2392,8 +2389,8 @@
     },
     "welcome": {
       "step1": {
-        "title": "Access All Dapps",
-        "desc": "TxCity connects to all Dapps that MetaMask supports"
+        "title": "Access All Apps",
+        "desc": "Rabby connects to all Apps that MetaMask supports"
       },
       "step2": {
         "title": "Self-custodial",
@@ -2497,19 +2494,19 @@
     "dappSearch": {
       "selectChain": "Select Chain",
       "searchResult": {
-        "foundDapps": "Found <2>{{count}}</2> Dapps",
-        "totalDapps": "Total <2>{{count}}</2> Dapps"
+        "foundDapps": "Found <2>{{count}}</2> Apps",
+        "totalDapps": "Total <2>{{count}}</2> Apps"
       },
       "expand": "Expand",
-      "emptyFavorite": "No Favorite Dapp",
+      "emptyFavorite": "No Favorite App",
       "favorite": "Favorites",
-      "emptySearch": "No Dapp Found",
-      "listBy": "Dapp has been list by",
-      "searchPlaceholder": "Search Dapp name",
+      "emptySearch": "No App Found",
+      "listBy": "App has been list by",
+      "searchPlaceholder": "Search App name",
       "searchButton": "Search"
     },
     "rabbyPoints": {
-      "title": "TxCity Points",
+      "title": "Rabby Points",
       "out-of-x-current-total-points": "Out of {{total}} Total Distributed Points",
       "share-on": "Share on",
       "referral-code-copied": "Referral code copied",
@@ -2529,9 +2526,9 @@
         "claim": "Claim",
         "addressBalance": "Wallet balance",
         "MetaMaskSwap": "MetaMask Swap",
-        "rabbyUser": "TxCity Active User",
-        "rabbyValuedUserBadge": "TxCity Valued User Badge",
-        "rabbyDesktopGenesisNft": "TxCity Desktop Genesis NFT",
+        "rabbyUser": "Rabby Active User",
+        "rabbyValuedUserBadge": "Rabby Valued User Badge",
+        "rabbyDesktopGenesisNft": "Rabby Desktop Genesis Agents",
         "walletBalance": "Wallet Balance",
         "activeStats": "Active Status",
         "referral-code": "Referral Code",
@@ -2560,12 +2557,12 @@
       },
       "code-set-successfully": "Referral code set successfully",
       "initialPointsClaimEnded": "Initial Points claim ended",
-      "firstRoundEnded": "🎉 The first round of TxCity Points has ended",
-      "secondRoundEnded": "🎉 The second round of TxCity Points has ended"
+      "firstRoundEnded": "🎉 The first round of Rabby Points has ended",
+      "secondRoundEnded": "🎉 The second round of Rabby Points has ended"
     },
     "customTestnet": {
       "title": "Custom Network",
-      "desc": "TxCity cannot verify the security of custom networks. Please add trusted networks only.",
+      "desc": "Rabby cannot verify the security of custom networks. Please add trusted networks only.",
       "add": "Add Custom Network",
       "empty": "No Custom Network",
       "currency": "Currency",
@@ -2587,19 +2584,19 @@
         "empty": "No chains found",
         "tips": {
           "added": "You've already added this chain",
-          "supported": "Chain already integrated by TxCity Wallet"
+          "supported": "Chain already integrated by AstraSync Wallet"
         }
       },
       "signTx": {
         "title": "Transaction Data"
       },
       "ConfirmModifyRpcModal": {
-        "desc": "The chain is already integrated by TxCity. Do you need to modify its RPC URL?"
+        "desc": "The chain is already integrated by Rabby. Do you need to modify its RPC URL?"
       }
     },
     "addChain": {
-      "title": "Add Custom Network to TxCity",
-      "desc": "TxCity cannot verify the security of custom networks. Please add trusted networks only."
+      "title": "Add Custom Network to Rabby",
+      "desc": "Rabby cannot verify the security of custom networks. Please add trusted networks only."
     },
     "sign": {
       "transactionSpeed": "Transaction Speed"
@@ -2746,9 +2743,9 @@
         "title2": "How to use Gas Account",
         "desc2": "Add funds to your GasAccount and use it for any transaction. When signing, choose to pay gas with native tokens or GasAccount, switch anytime.",
         "title3": "Does GasAccount have extra fees",
-        "desc3": "TxCity Wallet charges no extra fees. You only pay the gas for your transaction and a small amount of gas for sending that gas from GasAccount to your address.",
+        "desc3": "AstraSync Wallet charges no extra fees. You only pay the gas for your transaction and a small amount of gas for sending that gas from GasAccount to your address.",
         "title4": "Is GasAccount safe",
-        "desc4": "GasAccount requires no contract approvals or permissions. You deposit to Rabby’s GasAccount address, and TxCity sends gas to your address when needed. Fully secure by design."
+        "desc4": "GasAccount requires no contract approvals or permissions. You deposit to Rabby’s GasAccount address, and Rabby sends gas to your address when needed. Fully secure by design."
       },
       "loginConfirmModal": {
         "title": "Select an address to log in",
@@ -2765,7 +2762,7 @@
       },
       "depositPopup": {
         "title": "Deposit",
-        "desc": "Make a deposit to TxCity's DeBank L2 Account with no extra fees—withdraw anytime.",
+        "desc": "Make a deposit to Rabby's DeBank L2 Account with no extra fees—withdraw anytime.",
         "invalidAmount": "Must be under 500",
         "amount": "Amount",
         "token": "Token",
@@ -2816,7 +2813,7 @@
     },
     "newUserImport": {
       "guide": {
-        "title": "Welcome to TxCity Wallet",
+        "title": "AstraSync",
         "desc": "Wallet for your Agents",
         "createNewAddress": "Create a new address",
         "importAddress": "I already have an address"
@@ -2825,8 +2822,8 @@
         "title": "Before You Start",
         "desc": "Please read and keep the following security tips in mind",
         "tip1": "If I lose or share my seed phrase, I’ll lose access to my assets permanently",
-        "tip2": "My seed phrase is only stored on my device. TxCity can’t access it",
-        "tip3": "If I uninstall TxCity without backing up my seed phrase, it cannot be recovered by TxCity",
+        "tip2": "My seed phrase is only stored on my device. Rabby can’t access it",
+        "tip3": "If I uninstall Rabby without backing up my seed phrase, it cannot be recovered by Rabby",
         "showSeedPhrase": "Show Seed Phrase"
       },
       "importList": {
@@ -2863,13 +2860,13 @@
         "addMoreFrom": "Add more addresses from {{name}}"
       },
       "readyToUse": {
-        "title": "Your TxCity Wallet is Ready !",
-        "desc": "Find TxCity Wallet and Pin it",
-        "pin": "Pin TxCity Wallet",
+        "title": "Your AstraSync Wallet is Ready !",
+        "desc": "Find AstraSync Wallet and Pin it",
+        "pin": "Pin AstraSync Wallet",
         "extensionTip": "Click <1/> and then <3/>",
         "guides": {
           "step1": "Click the browser extension icon",
-          "step2": "Pin TxCity Wallet"
+          "step2": "Pin AstraSync Wallet"
         }
       },
       "importSeedPhrase": {
@@ -2934,19 +2931,19 @@
       }
     },
     "metamaskModeDapps": {
-      "title": "Manage Allowed Dapps",
-      "desc": "MetaMask Mode enabled for the following Dapps. You can connect TxCity by selecting the MetaMask option."
+      "title": "Manage Allowed Apps",
+      "desc": "MetaMask Mode enabled for the following Apps. You can connect Rabby by selecting the MetaMask option."
     },
     "forgotPassword": {
       "home": {
         "title": "Forgot Password",
-        "description": "TxCity Wallet doesn't store your password and can't help you retrieve it. Reset your wallet to set up a new one.",
+        "description": "AstraSync Wallet doesn't store your password and can't help you retrieve it. Reset your wallet to set up a new one.",
         "button": "Begin Reset Process",
-        "descriptionNoData": "TxCity Wallet doesn't store your password and can't help you retrieve it. Set a new password if you forgot",
+        "descriptionNoData": "AstraSync Wallet doesn't store your password and can't help you retrieve it. Set a new password if you forgot",
         "buttonNoData": "Set Password"
       },
       "reset": {
-        "title": "Reset TxCity Wallet",
+        "title": "Reset AstraSync Wallet",
         "button": "Confirm Reset",
         "alert": {
           "title": "Data will be deleted and unrecoverable:",
@@ -2964,7 +2961,7 @@
         "confirm": "Type <1>RESET</1> in the box to confirm and proceed"
       },
       "tip": {
-        "title": "TxCity Wallet Reset Completed",
+        "title": "AstraSync Wallet Reset Completed",
         "description": "Create a new password to continue",
         "button": "Set Password",
         "descriptionNoData": "Add your address to get started",
@@ -2972,7 +2969,7 @@
       },
       "success": {
         "title": "Password Successfully Set",
-        "description": "You're all set to use TxCity Wallet",
+        "description": "You're all set to use AstraSync Wallet",
         "button": "Done"
       }
     },
@@ -2980,24 +2977,24 @@
       "alert": "EIP-7702 is not supported yet"
     },
     "metamaskModeDappsGuide": {
-      "title": "Connect TxCity by Disguising as MetaMask",
-      "alert": "Can't connect to a Dapp because it doesn't show TxCity Wallet as an option?",
+      "title": "Connect Rabby by Disguising as MetaMask",
+      "alert": "Can't connect to a App because it doesn't show AstraSync Wallet as an option?",
       "step1": "Step 1",
-      "step1Desc": "Allow TxCity to disguise as MetaMask on the current Dapp",
+      "step1Desc": "Allow Rabby to disguise as MetaMask on the current App",
       "step2": "Step 2",
       "step2Desc": "Refresh and connect via MetaMask",
-      "manage": "Manage Allowed Dapps",
-      "noDappFound": "No Dapp found",
+      "manage": "Manage Allowed Apps",
+      "noDappFound": "No App found",
       "toast": {
-        "enabled": "Disguise enabled. Refresh the Dapp to reconnect.",
-        "disabled": "Disguise disabled. Refresh the Dapp."
+        "enabled": "Disguise enabled. Refresh the App to reconnect.",
+        "disabled": "Disguise disabled. Refresh the App."
       }
     },
     "syncToMobile": {
-      "title": "Sync Wallet Address from TxCity Extension to Mobile",
+      "title": "Sync Wallet Address from Rabby Extension to Mobile",
       "description": "Your address data stays fully offline, encrypted, and securely           transferred via a QR code.",
-      "steps1": "1. Download TxCity Mobile",
-      "steps2": "2. Scan with TxCity Mobile",
+      "steps1": "1. Download Rabby Mobile",
+      "steps2": "2. Scan with Rabby Mobile",
       "steps2Description": " *Your QR code contains sensitive data. Keep it private and never             share it with anyone.",
       "downloadGooglePlay": "Google Play",
       "downloadAppleStore": "App Store",
@@ -3016,7 +3013,7 @@
       "sectionHeader": {
         "token": "Tokens",
         "Defi": "DeFi",
-        "NFT": "NFT",
+        "NFT": "Agents",
         "AllChains": "All Chains"
       },
       "header": {
@@ -3037,12 +3034,6 @@
         "title": "All Results",
         "searching": "Results for",
         "searchTips": "Search the web"
-      }
-    },
-    "desktopProfile": {
-      "CurveModal": {
-        "appChainTips": "Hyperliquid & Polymarket Account not included",
-        "netWorth": "Net Worth"
       }
     },
     "selectToAddress": {
@@ -3103,15 +3094,15 @@
   "component": {
     "externalSwapBrideDappPopup": {
       "noQuotesForChain": "No quotes available for this chain yet",
-      "thirdPartyDappToProceed": "Please use a third-party Dapp to proceed",
-      "viewDappOptions": "View Dapp Options",
-      "selectADapp": "Select a Dapp",
-      "noDapp": "No Dapps available",
+      "thirdPartyDappToProceed": "Please use a third-party App to proceed",
+      "viewDappOptions": "View App Options",
+      "selectADapp": "Select a App",
+      "noDapp": "No Apps available",
       "help": "Please contact the official team of this chain for support",
       "chainNotSupported": "Not supported on this chain",
-      "noDapps": "No Dapp available on this chain",
-      "swapOnDapp": "Swap on Dapp",
-      "bridgeOnDapp": "Bridge on Dapp"
+      "noDapps": "No App available on this chain",
+      "swapOnDapp": "Swap on App",
+      "bridgeOnDapp": "Bridge on App"
     },
     "TokenChart": {
       "price": "Price",
@@ -3253,8 +3244,8 @@
       }
     },
     "signPermissionCheckModal": {
-      "title": "You only allow this Dapp to sign on testnets",
-      "reconnect": "Reconnect Dapp"
+      "title": "You only allow this App to sign on testnets",
+      "reconnect": "Reconnect App"
     },
     "testnetCheckModal": {
       "title": "Please turn on \"Enable Testnets\" under \"More\" before sign on testnets"
@@ -3264,7 +3255,7 @@
     },
     "EcologyNoticeModal": {
       "title": "Notice",
-      "desc": "The following services will be provided directly by third party Ecosystem Partner. TxCity Wallet does not assume responsibility for the security of these services.",
+      "desc": "The following services will be provided directly by third party Ecosystem Partner. AstraSync Wallet does not assume responsibility for the security of these services.",
       "notRemind": "Don't remind me again"
     },
     "ReserveGasPopup": {
@@ -3275,8 +3266,8 @@
       "doNotReserve": "Don't reserve Gas"
     },
     "OpenExternalWebsiteModal": {
-      "title": "You're Leaving TxCity Wallet",
-      "content": "You're about to visit an external website. TxCity Wallet is not responsible for the content or security of this site.",
+      "title": "You're Leaving AstraSync Wallet",
+      "content": "You're about to visit an external website. AstraSync Wallet is not responsible for the content or security of this site.",
       "button": "Continue"
     },
     "AccountSelectorModal": {
@@ -3293,21 +3284,15 @@
       "title": "Risk Detected"
     },
     "DappActions": {
-      "__skip_translation": [
-        "withdraw",
-        "claim"
-      ],
+      "__skip_translation": ["withdraw", "claim"],
       "withdraw": "Withdraw",
       "claim": "Claim",
       "queueDescription": "Current withdrawal​ will enter a waiting queue. Once processed, it can be ​withdrawn​ to your wallet."
-    },
-    "DesktopChainSelector": {
-      "allChains": "All Chains"
     }
   },
   "global": {
-    "appName": "TxCity Wallet",
-    "appDescription": "Wallet for your Agents",
+    "appName": "AstraSync Wallet",
+    "appDescription": "Your AstraSync AI Agent Wallet",
     "copied": "Copied",
     "confirm": "Confirm",
     "next": "Next",
